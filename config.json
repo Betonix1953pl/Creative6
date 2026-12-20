@@ -3,7 +3,7 @@
   "min_znakow": 30,
   "kanaly": {
     "L": { "nazwa": "Ligoria", "kanal_id": "WKLEJ_ID_KANALU_LIGORII", "autorzy": [] },
-    "A": { "nazwa": "Autaria", "kanal_id": "WKLEJ_ID_KANALU_AUTARII", "autorzy": [] },
+    "A": { "nazwa": "Autaria", "kanal_id": "1503684122910920794", "autorzy": [] },
     "B": { "nazwa": "BRLD",    "kanal_id": "1498310972803383346",    "autorzy": [] }
   }
 }
