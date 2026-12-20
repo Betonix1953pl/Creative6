@@ -1,6 +1,16 @@
 {
- "updated": "20.12.2026, 21:10",
+ "updated": "20.12.2026, 21:39",
  "items": [
+  {
+   "id": "1584306438623203530",
+   "k": "A",
+   "date": "2026-12-20",
+   "time": "21:28",
+   "title": "Komunikat testowy",
+   "text": "To jest komunikat testowy Autarii. Sprawdzamy, czy wiadomości z tego kanału trafiają do kroniki na stronie serwera creative6: betonix1953pl.github.io/Creative6. Wpis powinien pojawić się na stronie w ciągu 15–30 minut.",
+   "images": [],
+   "src": "discord"
+  },
   {
    "id": "1584299728747757724",
    "k": "B",
