@@ -127,7 +127,7 @@ def main():
                 znane.add(msg["id"])
             if len(partia) < 100:
                 break
-        print(f"{kan['nazwa']}: sprawdzone")
+        print(f"{kan['nazwa']}: sprawdzone; ostatnia partia: {len(partia or [])} wiad., dlugosci tresci: {[len(m.get('content', '')) for m in (partia or [])]}, typy: {[m.get('type') for m in (partia or [])]}")
 
     if not nowe:
         print("Brak nowych komunikatów.")
