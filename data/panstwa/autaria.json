@@ -57,7 +57,8 @@
  "firmy": [
   { "nazwa": "OptiMed", "opis": "Apteki; pierwsza firma w Autarii" },
   { "nazwa": "Safar", "opis": "Sklepy spożywcze" },
-  { "nazwa": "Mordownia GYM", "opis": "Siłownia w Biernie" }
+  { "nazwa": "Mordownia GYM", "opis": "Siłownia w Biernie" },
+  { "nazwa": "Sekret Berlina", "opis": "Kebaby; spółka brocicko-autarska" }
  ],
  "symbole": {
   "Flaga": "Poziome pasy: czarny, biały i czerwony, z pomarańczowym klinem przy drzewcu",
