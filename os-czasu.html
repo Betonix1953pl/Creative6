@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oś czasu · creative6</title>
+<meta name="description" content="Wspólna historia państw serwera Minecraft creative6: Ligorii, Autarii i BRLD, od Republiki Brocitu po dziś.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#12151c);--ink:light-dark(#1b1d22,#eceae4);--soft:light-dark(#5b5e66,#a9acb4);--card:light-dark(#fff,#1b1f28);--line:light-dark(#ddd8cc,#2a2f3a);--night:#16233b;--br:#c8202b;--au:#e8730c;--li:#2563c9;--gold:#f2b632;--c:var(--gold)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Pixelify Sans",Rubik,sans-serif;line-height:1.05;margin:0;font-weight:700}
+h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:12px}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--soft);max-width:62ch;margin:0 0 28px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:#0f1a2e;color:#fff;border-bottom:4px solid #0a1220}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px)}
+.logo{font:700 22px "Pixelify Sans",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto;flex:none;white-space:nowrap}
+.logo i{display:flex;gap:3px}
+.logo i{align-items:center}.logo i img{height:12px;width:21px;object-fit:fill}
+.logo:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+nav .links{display:flex;gap:4px;flex-wrap:nowrap;overflow-x:auto}
+nav .links a{text-decoration:none;padding:10px 12px;font-weight:500;border-radius:4px;flex:none;white-space:nowrap}
+nav .links a:hover{background:#ffffff1f}
+nav .links a:focus-visible{background:#ffffff1f;outline:3px solid var(--gold);outline-offset:-3px}
+@media(max-width:760px){nav .wrap{gap:10px;padding-inline:12px 0}.logo{font-size:18px;gap:7px}.logo i img{height:10px;width:17px}nav .links{scrollbar-width:none;padding-right:28px;mask-image:linear-gradient(to right,#000 calc(100% - 32px),#0000)}nav .links::-webkit-scrollbar{display:none}nav .links a{padding:10px 9px}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="index.html"><i><img src="flagi/ligoria.png" alt=""><img src="flagi/autaria.png" alt=""><img src="flagi/brld.png" alt=""></i>creative6</a>
+  <div class="links">
+    <a href="index.html#start">Start</a><a href="index.html#panstwa">Państwa</a><a href="index.html#mapa">Mapa</a><a href="index.html#kronika">Kronika</a><a href="os-czasu.html" aria-current="page">Oś czasu</a><a href="index.html#dyplomacja">Dyplomacja</a><a href="index.html#prasa">Prasa</a>
+  </div>
+</div></nav>
+
+<style>
+.hero{background:linear-gradient(#0f1a2e,#1d3357 70%,#24406a);color:#fff;border-bottom:6px solid var(--gold)}
+.hero h1{font-size:clamp(38px,5.6vw,60px)}
+.hero .lede{color:#cfd8e8;margin:12px 0 22px}
+.filtry{display:flex;flex-wrap:wrap;gap:8px}
+.filtry button{display:flex;align-items:center;gap:9px;min-height:44px;padding:8px 14px;font:500 15px Rubik,sans-serif;color:#fff;background:#ffffff14;border:2px solid #ffffff2a;cursor:pointer}
+.filtry button img{width:24px;height:14px;object-fit:fill}
+.filtry button[aria-pressed=true]{background:#fff;color:#0f1a2e;border-color:#fff}
+.filtry button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.os{max-width:900px}
+.rok{position:relative;margin:0 0 8px}
+.rok>h2{position:sticky;top:64px;z-index:2;background:var(--bg);padding:10px 0 8px;margin:0;font-size:clamp(28px,4vw,40px)}
+.zd{display:grid;grid-template-columns:150px minmax(0,1fr);gap:0 22px;position:relative}
+.zd .kiedy{padding:16px 0;font-weight:600;color:var(--soft);text-align:right;font-size:15px}
+.zd .co{position:relative;padding:12px 0 12px 26px;border-left:3px solid var(--line)}
+.zd .co::before{content:"";position:absolute;left:-9px;top:20px;width:15px;height:15px;background:var(--gold);border:3px solid var(--bg);box-sizing:content-box;transform:translateX(-3px)}
+.wpis{display:block;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);padding:10px 14px;margin:0 0 8px;text-decoration:none;box-shadow:3px 3px 0 #0000000f}
+.wpis:last-child{margin-bottom:0}
+.wpis:hover{border-color:var(--c)}
+.wpis:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.wpis .kraj{display:flex;align-items:center;gap:8px;font:700 13px Rubik,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--c);margin-bottom:3px}
+.wpis .kraj img{width:22px;height:12px;object-fit:fill;border:1px solid var(--line)}
+.wpis p{margin:0}
+.puste{color:var(--soft)}
+@media(max-width:640px){.zd{grid-template-columns:1fr}.zd .kiedy{text-align:left;padding:14px 0 4px 26px;border-left:3px solid var(--line)}.zd .co{padding-top:4px}.zd .co::before{top:-14px}}
+footer{background:#0f1a2e;color:#b7c3d8;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+footer strong{color:#fff;font:700 18px "Pixelify Sans",sans-serif}
+</style>
+<header class="hero band"><div class="wrap">
+  <h1>Oś czasu serwera</h1>
+  <p class="lede">Wspólna historia Ligorii, Autarii i BRLD na jednej linii, od powstania Republiki Brocitu do dziś. Kliknij wpis, żeby przejść do historii danego państwa.</p>
+  <div class="filtry" role="group" aria-label="Pokaż państwa">
+    <button type="button" data-k="all" aria-pressed="true">Wszystkie</button>
+    <button type="button" data-k="L" aria-pressed="false"><img src="flagi/ligoria.png" alt="">Ligoria</button>
+    <button type="button" data-k="A" aria-pressed="false"><img src="flagi/autaria.png" alt="">Autaria</button>
+    <button type="button" data-k="B" aria-pressed="false"><img src="flagi/brld.png" alt="">BRLD</button>
+  </div>
+</div></header>
+<main class="band"><div class="wrap os" id="os"><p class="puste">Wczytywanie…</p></div></main>
+<footer class="band" style="padding-block:28px"><div class="wrap">
+  <strong>creative6</strong>
+  <span>Oś czasu składa się sama z zakładek „Historia” wszystkich państw.</span>
+</div></footer>
+<script src="panstwa.js"></script>
+<script>
+{
+  const MIES = {stycz:1, lut:2, mar:3, kwie:4, maj:5, czerw:6, lip:7, sierp:8, wrze:9, "październik":10, "października":10, listopad:11, grud:12};
+  const PORY = {wiosna:4, lato:7, "jesień":10, zima:1};
+  const miesiac = s => {
+    s = s.toLowerCase();
+    for (const [k, v] of Object.entries(MIES)) if (s.startsWith(k)) return v;
+    for (const [k, v] of Object.entries(PORY)) if (s.startsWith(k)) return v;
+    return 0;
+  };
+  // "3 marca 2024", "Lato 2023", "2022", "Przed 2022", "Do stycznia 2026", "Styczeń – maj 2026" -> klucz do sortowania
+  function klucz(tekst) {
+    const t = String(tekst || "").trim();
+    const lata = t.match(/\d{4}/g);
+    if (!lata) return null;
+    const rok = +lata[lata.length - 1];
+    let s = t.split(/\s[–-]\s/)[0].trim();
+    let ofs = 0, przed = false;
+    const m0 = s.match(/^(przed|do|od)\s+/i);
+    if (m0) { const w = m0[1].toLowerCase(); if (w === "przed") przed = true; else if (w === "do") ofs = -0.5; s = s.slice(m0[0].length); }
+    if (przed) return {rok: rok - 1, grupa: "Przed " + rok, n: (rok - 1) * 10000 - 1};
+    const czesci = s.split(/\s+/);
+    let dzien = 0, mies = 0;
+    if (/^\d{1,2}$/.test(czesci[0])) { dzien = +czesci[0]; mies = miesiac(czesci[1] || ""); }
+    else if (!/^\d{4}$/.test(czesci[0])) mies = miesiac(czesci[0]);
+    return {rok, grupa: String(rok), n: rok * 10000 + mies * 100 + dzien + ofs};
+  }
+
+  const os = document.getElementById("os");
+  let wpisy = [];
+  Promise.allSettled(PANSTWA.map(wczytajPanstwo)).then(wyniki => {
+    wyniki.forEach((w, i) => {
+      if (w.status !== "fulfilled") return;
+      const p = w.value, id = PANSTWA[i];
+      (p.historia || []).forEach((h, j) => {
+        const k = klucz(h.data);
+        if (k) wpisy.push({...k, data: h.data, tekst: h.tekst, k: p.k, id, nazwa: p.nazwa, kol: j});
+      });
+    });
+    wpisy.sort((a, b) => a.n - b.n || a.kol - b.kol);
+    rysuj("all");
+  });
+
+  function rysuj(filtr) {
+    const widoczne = wpisy.filter(w => filtr === "all" || w.k === filtr);
+    if (!widoczne.length) { os.replaceChildren(el("p", {class: "puste"}, "Brak wpisów.")); return; }
+    const lata = new Map();
+    for (const w of widoczne) {
+      if (!lata.has(w.grupa)) lata.set(w.grupa, new Map());
+      const dni = lata.get(w.grupa), kd = w.n + "|" + w.data;
+      if (!dni.has(kd)) dni.set(kd, []);
+      dni.get(kd).push(w);
+    }
+    os.replaceChildren(...[...lata].map(([rok, dni]) => el("section", {class: "rok"},
+      el("h2", {}, rok),
+      [...dni.values()].map(grupa => el("div", {class: "zd"},
+        el("div", {class: "kiedy"}, grupa[0].data),
+        el("div", {class: "co"}, grupa.map(w => el("a", {class: "wpis", href: `panstwo.html?p=${w.id}#historia`, style: `--c:${kolor(w.k)}`},
+          el("span", {class: "kraj"}, el("img", {src: `flagi/${w.id}.png`, alt: ""}), w.nazwa),
+          el("p", {}, w.tekst)))))))));
+  }
+
+  const przyciski = [...document.querySelectorAll(".filtry button")];
+  przyciski.forEach(b => b.addEventListener("click", () => {
+    przyciski.forEach(x => x.setAttribute("aria-pressed", x === b));
+    rysuj(b.dataset.k);
+  }));
+}
+</script>
+</body>
+</html>
