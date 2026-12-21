@@ -195,6 +195,7 @@
   }
  ],
  "konstytucja": {
+  "pdf": "konstytucje/brld.pdf",
   "wstep": "My, ludzie pracy Brocitu, którzy własnymi rękami wznosimy bloki, drogi i zakłady,\npamiętając o rewolucji z 31 stycznia 2026 roku, która zmieniła ustrój Republiki Brocitu, oraz o ogłoszeniu Brocickiej Republiki Ludowo-Demokratycznej 1 lutego 2026 roku,\nwidząc, jak od rewolucji nasze państwo rosło dzięki pracy jego obywateli i pragnąc, by rozwijało się dalej,\nustanawiamy tę Konstytucję jako najwyższe prawo Brocickiej Republiki Ludowo-Demokratycznej.",
   "rozdzialy": [
    {
@@ -445,7 +446,7 @@
      },
      {
       "nr": "Art. 43.",
-      "tekst": "Świętami państwowymi są w szczególności: 31 stycznia — Dzień Rewolucji Brocickiej, 1 lutego — Dzień Powstania BRLD, 1 maja — Święto Pracy, 5 maja — Dzień Sił Zbrojnych BRLD oraz 23 grudnia — Dzień Państwowości Brocickiej, upamiętniające powstanie Republiki Brocitu, pierwszego państwa narodu brocickiego. Pozostałe dni wolne określa ustawa."
+      "tekst": "Świętami państwowymi są w szczególności: 31 stycznia — Dzień Rewolucji Brocickiej, 1 lutego — Dzień Powstania BRLD, 1 maja — Święto Pracy, 5 maja — Dzień Sił Zbrojnych BRLD oraz 23 grudnia — Dzień Państwowości Brocickiej, upamiętniający powstanie Republiki Brocitu, pierwszego państwa narodu brocickiego. Pozostałe dni wolne określa ustawa."
      }
     ]
    },
