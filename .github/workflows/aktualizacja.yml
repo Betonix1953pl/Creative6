@@ -4,6 +4,11 @@ on:
   schedule:
     - cron: "*/15 * * * *"   # co 15 minut (GitHub potrafi to opóźnić o kilka minut)
   workflow_dispatch:          # przycisk „Run workflow” do ręcznego uruchomienia
+    inputs:
+      od_daty:
+        description: "Jednorazowo pobierz historię od tej daty (RRRR-MM-DD). Puste = normalna aktualizacja"
+        required: false
+        type: string
   push:
     branches: [main]
 
@@ -32,6 +37,7 @@ jobs:
       - name: Pobierz nowe komunikaty z Discorda
         env:
           DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
+          BACKFILL_OD: ${{ github.event.inputs.od_daty }}
         run: |
           pip install --quiet requests pillow
           python scripts/pobierz_komunikaty.py

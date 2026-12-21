@@ -72,6 +72,7 @@ Od teraz wszystko dzieje się samo co 15 minut. Każdą zmianę w plikach (np. w
 
 - **Opóźnienie:** GitHub uruchamia zadania „co 15 minut”, ale w praktyce bywa to 15–30 minut.
 - **Edycja i usuwanie:** jeśli ktoś poprawi albo usunie wiadomość na Discordzie, w kronice zostaje pierwsza wersja. Poprawisz ją ręcznie w `data/news.json`, przyciskiem z ołówkiem na GitHubie.
+- **Nic nie znika samo:** skrypt tylko dopisuje nowe wpisy i dopina obrazki. Usunięta wiadomość, zbanowane konto, skasowany kanał ani błąd Discorda niczego ze strony nie usuną. Wpisy w `data/news.json` i zdjęcia w `obrazy/` usuwa się tylko ręcznie.
 - **Tytuł wpisu:** jeśli pierwsza linia wiadomości jest krótka (do 90 znaków), zostaje tytułem. Tak jak w komunikatach Ligorii: „Remont DK2”, a pod spodem treść.
 - **Zdjęcia:** do 4 zdjęć z wiadomości zapisuje się w folderze `obrazy/`, pomniejszone do 1200 px.
 - **60 dni ciszy:** GitHub wyłącza zaplanowane zadania w repozytorium, w którym przez 60 dni nic się nie zmieniło. Jeśli na żadnym kanale nie będzie nowych komunikatów przez 2 miesiące, wejdź w **Actions** i kliknij **Enable workflow**.
