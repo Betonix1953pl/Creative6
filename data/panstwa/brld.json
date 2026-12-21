@@ -11,7 +11,7 @@
   "Waluta": "Brocicki Nowy Ceton (BCN)",
   "Język": "Polski",
   "Motto": null,
-  "Powstanie": "23 grudnia 2021 – państwo brocickie; 1 lutego 2026 – BRLD, po rewolucji 31 stycznia",
+  "Powstanie": "23 grudnia 2021 – Republika Brocitu, pierwsze państwo narodu brocickiego; 1 lutego 2026 – BRLD, po rewolucji 31 stycznia",
   "Ludność": null,
   "Miejscowości": "Bratoszyce, Białomsk, Rodzynkowo, Betkowice Zamorskie",
   "Kody": "ISO BC / BCT / 421 · domena .bc · auta BCT · tel. +391",
@@ -91,7 +91,7 @@
  "historia": [
   {
    "data": "23 grudnia 2021",
-   "tekst": "Powstaje państwo brocickie, by wspierać Acuxowice w walce z I Republiką Kierowcowic. Rocznica jest obchodzona jako Święto Istnienia Państwa Brocickiego."
+   "tekst": "Powstaje Republika Brocitu – pierwsze państwo narodu brocickiego – by wspierać Acuxowice w walce z I Republiką Kierowcowic. Rocznica jest obchodzona jako Święto Istnienia Państwa Brocickiego."
   },
   {
    "data": "2022",
@@ -445,7 +445,7 @@
      },
      {
       "nr": "Art. 43.",
-      "tekst": "Świętami państwowymi są w szczególności 1 maja — Święto Pracy oraz 5 maja — Dzień Sił Zbrojnych BRLD. Pozostałe dni wolne określa ustawa."
+      "tekst": "Świętami państwowymi są w szczególności 23 grudnia — Święto Istnienia Państwa Brocickiego, upamiętniające powstanie Republiki Brocitu, pierwszego państwa narodu brocickiego, 1 maja — Święto Pracy oraz 5 maja — Dzień Sił Zbrojnych BRLD. Pozostałe dni wolne określa ustawa."
      }
     ]
    },
