@@ -73,6 +73,7 @@
   { "data": "8 grudnia 2026", "tekst": "Ogłoszenie Konstytucji Autarii." }
  ],
  "konstytucja": {
+  "pdf": "konstytucje/autaria.pdf",
   "wstep": "My, Naród Autarii, pomni pokojowego oderwania się od Republiki Brocitu, dokonanego bez rozlewu krwi na konferencji granicznej, w sprzeciwie wobec współpracy z III Republiką Kierowcowic, ogłosiwszy niepodległość dnia 5 października 2023 roku pod przewodnictwem Henryka Sokołowskiego, w trosce o porządek, bezpieczeństwo i dobrobyt Państwa, ustanawiamy niniejszą Konstytucję jako najwyższe prawo Autarii.",
   "rozdzialy": [
    {
