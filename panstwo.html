@@ -319,10 +319,11 @@ footer strong{color:#fff;font:700 18px "Pixelify Sans",sans-serif}
         const rozdz = [...box.querySelectorAll("details")];
         if (rozdz.length < 2) { przycisk.hidden = true; przycisk.parentElement.hidden = true; }
         // Przycisk do pliku PDF konstytucji (data/panstwa/*.json -> konstytucja.pdf); pokazuje się tylko, gdy plik istnieje.
-        if (typeof k.pdf === "string" && /^konstytucje\/[a-z0-9-]+\.pdf$/.test(k.pdf)) {
-          fetch(k.pdf, {method: "HEAD", cache: "no-cache"}).then(r => {
+        if (typeof k.pdf === "string" && /^konstytucje\/[^\/\\]+\.pdf$/i.test(k.pdf)) {
+          const pdf = "konstytucje/" + encodeURIComponent(k.pdf.slice(12));
+          fetch(pdf, {method: "HEAD", cache: "no-cache"}).then(r => {
             if (!r.ok) return;
-            przycisk.before(el("a", {href: k.pdf, target: "_blank", rel: "noopener"}, "Otwórz PDF"));
+            przycisk.before(el("a", {href: pdf, target: "_blank", rel: "noopener"}, "Otwórz PDF"));
             przycisk.parentElement.hidden = false;
           }).catch(() => {});
         }
