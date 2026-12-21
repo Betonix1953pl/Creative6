@@ -18,5 +18,403 @@
   "Święta": "12 lutego – Święto Niepodległości",
   "Dawne nazwy": "Wielkie Księstwo Berwii, Republika Acuxowic",
   "Flaga": "Trzy poziome pasy: niebieski, czerwony i czarny"
+ },
+ "wladze": [
+  {
+   "osoby": {
+    "Prezydent": "Witold Rębecki (Acux6)"
+   }
+  },
+  {
+   "grupa": "Organy władzy",
+   "osoby": {
+    "Prezydent": "Wydaje dekrety z mocą ustawy; Republika nie ma parlamentu",
+    "Ministrowie": "Powołuje i odwołuje ich Prezydent",
+    "Burmistrzowie i wójtowie": "Wybierani przez mieszkańców gmin na 4 lata",
+    "Sąd Republiki Ligorii": "Sędziów powołuje Prezydent"
+   }
+  }
+ ],
+ "miejscowosci": [
+  {
+   "nazwa": "Kostonia",
+   "typ": "stolica",
+   "ludnosc": 1144
+  },
+  {
+   "nazwa": "Magikowice",
+   "typ": "miasto",
+   "ludnosc": 244
+  },
+  {
+   "nazwa": "Wódka",
+   "typ": "wieś",
+   "ludnosc": 85
+  },
+  {
+   "nazwa": "Strzemieszyce",
+   "typ": "wieś",
+   "ludnosc": 34
+  },
+  {
+   "nazwa": "Ałucko",
+   "typ": "wieś",
+   "ludnosc": 28
+  },
+  {
+   "nazwa": "Strzemieszyce-Kolonia",
+   "typ": "wieś",
+   "ludnosc": 12
+  },
+  {
+   "nazwa": "Złocień Duży",
+   "typ": "wieś",
+   "ludnosc": 10
+  },
+  {
+   "nazwa": "Piaski",
+   "typ": "wieś",
+   "ludnosc": 9
+  },
+  {
+   "nazwa": "Złocień Rępnowski",
+   "typ": "wieś",
+   "ludnosc": 8
+  },
+  {
+   "nazwa": "Złocień Mały",
+   "typ": "wieś",
+   "ludnosc": 4
+  },
+  {
+   "nazwa": "Rępno",
+   "typ": "wieś, siedziba gminy w rozbudowie"
+  }
+ ],
+ "firmy": [
+  {
+   "nazwa": "Koleje Ligorskie (KL)",
+   "opis": "Kolej pasażerska w całym kraju"
+  },
+  {
+   "nazwa": "Kostońskie Przedsiębiorstwo Komunikacyjne (KPK)",
+   "opis": "Autobusy w Kostonii i okolicach"
+  },
+  {
+   "nazwa": "Ligorski Urząd Pocztowy S.A.",
+   "opis": "Państwowa sieć placówek pocztowych"
+  },
+  {
+   "nazwa": "Ligorska Telekomunikacja S.A.",
+   "opis": "Sieć komórkowa Eleecom"
+  },
+  {
+   "nazwa": "Galeria River",
+   "opis": "Pierwsze centrum handlowe w kraju, w Kostonii"
+  },
+  {
+   "nazwa": "Wnęka",
+   "opis": "Sieć kiosków w Kostonii, Magikowicach i Strzemieszycach"
+  }
+ ],
+ "symbole": {
+  "Flaga": "Trzy poziome pasy: niebieski, czerwony i czarny",
+  "Godło": "brak",
+  "Hymn": "brak"
+ },
+ "historia": [
+  {
+   "data": "Przed 2022",
+   "tekst": "Państwo istnieje jako Wielkie Księstwo Berwii, a potem Republika Acuxowic."
+  },
+  {
+   "data": "12 lutego 2022",
+   "tekst": "Dzień niepodległości, obchodzony co roku jako Święto Niepodległości."
+  },
+  {
+   "data": "3 września 2023",
+   "tekst": "Powrót na serwer: ustawy i aktualności zostają zresetowane, świat pozostaje."
+  },
+  {
+   "data": "30 listopada 2023",
+   "tekst": "Nowy ustrój: władzę sprawuje wybierany prezydent, bez rządu i parlamentu."
+  },
+  {
+   "data": "3 grudnia 2023",
+   "tekst": "Pakt o nieagresji z Republiką Brocitu, podpisany w Strzemieszycach."
+  },
+  {
+   "data": "Luty 2024",
+   "tekst": "Pierwsze przejście graniczne z Autarią i ambasady w Garnku i Bratoszycach; otwarcie Galerii River."
+  },
+  {
+   "data": "3 marca 2024",
+   "tekst": "Pakt obronny z Brocitem i Autarią."
+  },
+  {
+   "data": "5 maja 2024",
+   "tekst": "Atak III Republiki Kierowcowic, zakończony tego samego dnia; zniszczenia odbudowano."
+  },
+  {
+   "data": "14 stycznia 2025",
+   "tekst": "Koniec poprzedniego serwera."
+  },
+  {
+   "data": "Styczeń – maj 2026",
+   "tekst": "Powrót do budowy i ogólnokrajowa przebudowa dróg i kolei, ukończona 18 maja."
+  },
+  {
+   "data": "4 października 2026",
+   "tekst": "Otwarcie przejścia granicznego Miszewo–Bierno z Autarią."
+  }
+ ],
+ "konstytucja": {
+  "wstep": "My, obywatele Republiki Ligorii, spadkobiercy dawnej Republiki Acuxowic, pamiętając o trudnej drodze naszego państwa i troszcząc się o jego przyszłość, ustanawiamy tę Konstytucję jako najwyższe prawo Republiki.",
+  "rozdzialy": [
+   {
+    "tytul": "Rozdział I",
+    "podtytul": "Podstawy ustroju",
+    "artykuly": [
+     {
+      "nr": "Art. 1.",
+      "tekst": "Republika Ligorii jest demokratyczną republiką prezydencką. Republika nie ma parlamentu."
+     },
+     {
+      "nr": "Art. 2.",
+      "tekst": "Władza zwierzchnia należy do obywateli. Sprawują ją przez Prezydenta wybieranego w wyborach powszechnych, przez referendum oraz przez samorząd gminny."
+     },
+     {
+      "nr": "Art. 3.",
+      "tekst": "Terytorium Republiki obejmuje wszystkie ziemie i wody pozostające pod jej władzą."
+     },
+     {
+      "nr": "Art. 4.",
+      "tekst": "Stolicą Republiki Ligorii jest Kostonia."
+     },
+     {
+      "nr": "Art. 5.",
+      "tekst": "Konstytucja jest najwyższym prawem Republiki. Dekrety i inne akty prawne muszą być z nią zgodne."
+     },
+     {
+      "nr": "Art. 6.",
+      "tekst": "Językiem urzędowym jest język polski."
+     },
+     {
+      "nr": "Art. 7.",
+      "tekst": "Republika dzieli się na regiony, powiaty i gminy. Podział terytorialny określa dekret."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział II",
+    "podtytul": "Prawa i obowiązki obywateli",
+    "artykuly": [
+     {
+      "nr": "Art. 8.",
+      "tekst": "Obywatelstwo Republiki nadaje Prezydent. Zasady nadawania i utraty obywatelstwa określa dekret."
+     },
+     {
+      "nr": "Art. 9.",
+      "tekst": "Wszyscy obywatele są równi wobec prawa."
+     },
+     {
+      "nr": "Art. 10.",
+      "tekst": "Obywatele mają prawo do wolności słowa, zgromadzeń i zrzeszania się."
+     },
+     {
+      "nr": "Art. 11.",
+      "tekst": "Republika chroni własność prywatną. Wywłaszczenie jest dopuszczalne tylko na cele publiczne i za słusznym odszkodowaniem."
+     },
+     {
+      "nr": "Art. 12.",
+      "tekst": "Obywatele mają prawo wybierać i być wybieranymi na urząd Prezydenta oraz burmistrza lub wójta."
+     },
+     {
+      "nr": "Art. 13.",
+      "tekst": "Obywatele mają prawo do nauki i ochrony zdrowia na zasadach określonych dekretami."
+     },
+     {
+      "nr": "Art. 14.",
+      "tekst": "Obywatele mają prawo zażądać referendum na zasadach określonych w Konstytucji."
+     },
+     {
+      "nr": "Art. 15.",
+      "tekst": "Obywatele mają obowiązek przestrzegać Konstytucji i prawa, płacić podatki oraz bronić Republiki."
+     },
+     {
+      "nr": "Art. 16.",
+      "tekst": "Niszczenie cudzej zabudowy i mienia publicznego jest przestępstwem."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział III",
+    "podtytul": "Prezydent",
+    "artykuly": [
+     {
+      "nr": "Art. 17.",
+      "tekst": "Prezydent jest głową państwa, najwyższym organem władzy wykonawczej i ustawodawczej oraz zwierzchnikiem Armii Ligorii."
+     },
+     {
+      "nr": "Art. 18.",
+      "tekst": "Prezydenta wybierają obywatele w wyborach powszechnych, równych i tajnych na 4 lata. Kandydatem może być każdy obywatel Republiki."
+     },
+     {
+      "nr": "Art. 19.",
+      "tekst": "Prezydent:",
+      "punkty": [
+       "wydaje dekrety z mocą ustawy;",
+       "powołuje i odwołuje ministrów;",
+       "reprezentuje Republikę na zewnątrz i zawiera umowy międzynarodowe;",
+       "mianuje ambasadorów i przyjmuje ambasadorów innych państw;",
+       "nadaje obywatelstwo, ordery i odznaczenia;",
+       "stosuje prawo łaski;",
+       "w razie zagrożenia wprowadza stan wyjątkowy na okres nie dłuższy niż 30 dni."
+      ]
+     },
+     {
+      "nr": "Art. 20.",
+      "tekst": "Dekret wchodzi w życie z dniem ogłoszenia, chyba że sam stanowi inaczej. Dekret nie może naruszać Konstytucji."
+     },
+     {
+      "nr": "Art. 21.",
+      "tekst": "Na wniosek co najmniej 1/10 obywateli zarządza się referendum w sprawie uchylenia dekretu. Dekret traci moc, jeżeli większość głosujących opowie się za jego uchyleniem."
+     },
+     {
+      "nr": "Art. 22.",
+      "tekst": "Na wniosek co najmniej 1/4 obywateli zarządza się referendum w sprawie odwołania Prezydenta. Prezydent zostaje odwołany, jeżeli opowie się za tym większość głosujących."
+     },
+     {
+      "nr": "Art. 23.",
+      "tekst": "Gdy urząd Prezydenta zostanie opróżniony, wybory nowego Prezydenta przeprowadza się w ciągu 30 dni. Do czasu wyboru bieżącymi sprawami państwa kieruje burmistrz stolicy, który nie może wydawać dekretów."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział IV",
+    "podtytul": "Ministrowie",
+    "artykuly": [
+     {
+      "nr": "Art. 24.",
+      "tekst": "Ministrowie kierują powierzonymi im działami administracji. Powołuje i odwołuje ich Prezydent."
+     },
+     {
+      "nr": "Art. 25.",
+      "tekst": "Ministrowie odpowiadają przed Prezydentem i wykonują jego dekrety."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział V",
+    "podtytul": "Samorząd gminny",
+    "artykuly": [
+     {
+      "nr": "Art. 26.",
+      "tekst": "Podstawową jednostką samorządu jest gmina."
+     },
+     {
+      "nr": "Art. 27.",
+      "tekst": "Gminą miejską kieruje burmistrz, a gminą wiejską wójt. Wybierają ich mieszkańcy gminy w wyborach powszechnych na 4 lata."
+     },
+     {
+      "nr": "Art. 28.",
+      "tekst": "Gmina zarządza sprawami lokalnymi, w szczególności drogami gminnymi, porządkiem, zabudową i wsiami na swoim terenie."
+     },
+     {
+      "nr": "Art. 29.",
+      "tekst": "Sprawami regionów i powiatów zarządza Prezydent lub wyznaczony przez niego minister."
+     },
+     {
+      "nr": "Art. 30.",
+      "tekst": "Nowe gminy, miasta i wsie tworzy Prezydent dekretem."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział VI",
+    "podtytul": "Gospodarka",
+    "artykuly": [
+     {
+      "nr": "Art. 31.",
+      "tekst": "Gospodarka Republiki opiera się na wolności działalności gospodarczej i własności prywatnej. Sektory strategiczne, określone dekretem, pozostają własnością państwa."
+     },
+     {
+      "nr": "Art. 32.",
+      "tekst": "Walutą Republiki jest złoty (zł, RLN)."
+     },
+     {
+      "nr": "Art. 33.",
+      "tekst": "Podatki i budżet państwa ustala Prezydent dekretem."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział VII",
+    "podtytul": "Sądy",
+    "artykuly": [
+     {
+      "nr": "Art. 34.",
+      "tekst": "Wymiar sprawiedliwości sprawuje Sąd Republiki Ligorii. Sędziów powołuje Prezydent."
+     },
+     {
+      "nr": "Art. 35.",
+      "tekst": "Sędziowie są niezawiśli i podlegają tylko Konstytucji i prawu. Każdy ma prawo do obrony przed sądem."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział VIII",
+    "podtytul": "Obrona i polityka zagraniczna",
+    "artykuly": [
+     {
+      "nr": "Art. 36.",
+      "tekst": "Armia Ligorii strzeże niepodległości i granic Republiki. Jej zwierzchnikiem jest Prezydent."
+     },
+     {
+      "nr": "Art. 37.",
+      "tekst": "Republika utrzymuje stosunki z innymi państwami przez ambasady. Ambasady wydają wizy na zasadach określonych dekretem."
+     },
+     {
+      "nr": "Art. 38.",
+      "tekst": "Prezydent zawiera umowy międzynarodowe w imieniu Republiki."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział IX",
+    "podtytul": "Symbole",
+    "artykuly": [
+     {
+      "nr": "Art. 39.",
+      "tekst": "Symbolami Republiki są flaga, godło i hymn. Ich wzór określa dekret."
+     },
+     {
+      "nr": "Art. 40.",
+      "tekst": "Święta państwowe określa dekret."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział X",
+    "podtytul": "Przepisy końcowe",
+    "artykuly": [
+     {
+      "nr": "Art. 41.",
+      "tekst": "Zmianę Konstytucji proponuje Prezydent. Zmiana wchodzi w życie, jeżeli zatwierdzi ją w referendum większość głosujących."
+     },
+     {
+      "nr": "Art. 42.",
+      "tekst": "Dotychczasowe prawo pozostaje w mocy, o ile nie jest sprzeczne z Konstytucją."
+     },
+     {
+      "nr": "Art. 43.",
+      "tekst": "Konstytucja wchodzi w życie z dniem ogłoszenia."
+     }
+    ]
+   }
+  ],
+  "podpis": [
+   "Kostonia, dnia 12 grudnia 2026 roku"
+  ]
  }
 }
