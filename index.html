@@ -27,19 +27,21 @@ a{color:inherit}
 
 <style>
 nav{position:sticky;top:0;z-index:5;background:#0f1a2e;color:#fff;border-bottom:4px solid #0a1220}
-nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px);flex-wrap:wrap}
-.logo{font:700 22px "Pixelify Sans",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px)}
+.logo{font:700 22px "Pixelify Sans",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto;flex:none;white-space:nowrap}
 .logo i{display:flex;gap:3px}
 .logo i{align-items:center}.logo i img{height:12px;width:21px;object-fit:fill}
-nav .links{display:flex;gap:4px;flex-wrap:wrap}
-nav .links a{text-decoration:none;padding:10px 12px;font-weight:500;border-radius:4px}
-nav .links a:hover,nav .links a:focus-visible{background:#ffffff1f;outline:none}
-@media(max-width:600px){nav .links{width:100%;overflow-x:auto;flex-wrap:nowrap}nav .links a{flex:none}}
+.logo:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+nav .links{display:flex;gap:4px;flex-wrap:nowrap;overflow-x:auto}
+nav .links a{text-decoration:none;padding:10px 12px;font-weight:500;border-radius:4px;flex:none;white-space:nowrap}
+nav .links a:hover{background:#ffffff1f}
+nav .links a:focus-visible{background:#ffffff1f;outline:3px solid var(--gold);outline-offset:-3px}
+@media(max-width:760px){nav .wrap{gap:10px;padding-inline:12px 0}.logo{font-size:18px;gap:7px}.logo i img{height:10px;width:17px}nav .links{scrollbar-width:none;padding-right:28px;mask-image:linear-gradient(to right,#000 calc(100% - 32px),#0000)}nav .links::-webkit-scrollbar{display:none}nav .links a{padding:10px 9px}}
 </style>
 <nav><div class="wrap">
   <a class="logo" href="#start"><i><img src="flagi/ligoria.png" alt=""><img src="flagi/autaria.png" alt=""><img src="flagi/brld.png" alt=""></i>creative6</a>
   <div class="links">
-    <a href="#panstwa">Państwa</a><a href="#mapa">Mapa</a><a href="#kronika">Kronika</a><a href="#dyplomacja">Dyplomacja</a>
+    <a href="#start">Start</a><a href="#panstwa">Państwa</a><a href="#mapa">Mapa</a><a href="#kronika">Kronika</a><a href="#dyplomacja">Dyplomacja</a><a href="#prasa">Prasa</a>
   </div>
 </div></nav>
 
@@ -50,7 +52,8 @@ nav .links a:hover,nav .links a:focus-visible{background:#ffffff1f;outline:none}
 .hero p{color:#cfd8e8;font-size:17px;max-width:46ch;margin:18px 0 26px}
 .flags{display:flex;flex-wrap:wrap;gap:10px}
 .flags a{display:flex;align-items:center;gap:10px;padding:10px 14px;background:#ffffff14;border:2px solid #ffffff2a;text-decoration:none;font-weight:500;min-height:44px}
-.flags a:hover,.flags a:focus-visible{background:#ffffff26;outline:none}
+.flags a:hover,.flags a:focus-visible{background:#ffffff26;border-color:#ffffff66}
+.flags a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .flags img{height:20px;width:36px;object-fit:fill;border:1px solid #fff5}
 .mapbox{background:#0b1424;border:4px solid #0a1220;box-shadow:8px 8px 0 #0a122099;padding:8px}
 .mapbox svg{display:block;width:100%;height:auto;image-rendering:pixelated}
@@ -65,9 +68,9 @@ nav .links a:hover,nav .links a:focus-visible{background:#ffffff1f;outline:none}
       <h1>Trzy państwa, jeden świat</h1>
       <p>Na serwerze Minecraft creative6 sąsiadują ze sobą Republika Ligorii, Autaria i Brocicka Republika Ludowo-Demokratyczna. Tu znajdziesz ich mapę, podstawowe dane, kronikę wydarzeń i stan stosunków.</p>
       <div class="flags">
-        <a href="#ligoria"><img src="flagi/ligoria.png" alt="">Ligoria</a>
-        <a href="#autaria"><img src="flagi/autaria.png" alt="">Autaria</a>
-        <a href="#brld"><img src="flagi/brld.png" alt="">BRLD</a>
+        <a href="panstwo.html?p=ligoria"><img src="flagi/ligoria.png" alt="">Ligoria</a>
+        <a href="panstwo.html?p=autaria"><img src="flagi/autaria.png" alt="">Autaria</a>
+        <a href="panstwo.html?p=brld"><img src="flagi/brld.png" alt="">BRLD</a>
       </div>
     </div>
     <figure class="mapbox" style="margin:0">
@@ -80,7 +83,10 @@ nav .links a:hover,nav .links a:focus-visible{background:#ffffff1f;outline:none}
 <style>
 .cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
 .state{background:var(--card);border:3px solid var(--line);display:flex;flex-direction:column}
-.state header{padding:20px 22px;color:#fff;display:flex;align-items:center;gap:14px}
+.state header{color:#fff}
+.state header a{padding:20px 22px;color:inherit;display:flex;align-items:center;gap:14px;text-decoration:none}
+.state header a:hover,.state header a:focus-visible{background:#0000002a}
+.state header a:focus-visible{outline:3px solid #fff;outline-offset:-7px}
 .state .flag{display:block;width:calc(100% - 44px);aspect-ratio:16/9;height:auto;object-fit:fill;margin:20px 22px 6px;border:3px solid var(--line);box-shadow:5px 5px 0 #0002}
 .state h3{font-size:26px}
 .state header p{margin:2px 0 0;font-size:14px;opacity:.9}
@@ -89,80 +95,15 @@ nav .links a:hover,nav .links a:focus-visible{background:#ffffff1f;outline:none}
 .state dd{margin:0}
 .state dd.na{color:var(--soft);font-style:italic}
 .state .note{margin:auto 22px 22px;padding:12px 14px;background:light-dark(#f4f1ea,#232835);font-size:14px;color:var(--soft)}
+.state .more{margin:auto 22px 22px;align-self:flex-start;display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:10px 18px;background:light-dark(#16233b,#2a3550);color:#fff;font-weight:600;text-decoration:none;border-bottom:4px solid var(--c)}
+.state .more:hover{background:light-dark(#24406a,#36446a)}
+.state .more:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
 @media(max-width:900px){.cards{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band" id="panstwa"><div class="wrap">
   <h2>Państwa serwera</h2>
   <p class="lede">Od zachodu na wschód. Dane pochodzą od władz poszczególnych państw.</p>
-  <div class="cards">
-
-    <article class="state" id="ligoria">
-      <header style="background:var(--li)">
-        <div><h3>Ligoria</h3><p>Republika Ligorii</p></div>
-      </header>
-      <img class="flag" src="flagi/ligoria.png" alt="Flaga Republiki Ligorii">
-      <dl>
-        <dt>Stolica</dt><dd>Kostonia</dd>
-        <dt>Ustrój</dt><dd>Demokratyczny; republika prezydencka bezparlamentarna</dd>
-        <dt>Głowa państwa</dt><dd>Prezydent Witold Rębecki (Acux6)</dd>
-        <dt>Waluta</dt><dd>Złoty (zł, RLN)</dd>
-        <dt>Język</dt><dd>Polski</dd>
-        <dt>Motto</dt><dd>„Trzeba myśleć o przyszłości”</dd>
-        <dt>Powstanie</dt><dd>12 lutego 2022</dd>
-        <dt>Ludność</dt><dd>1566 mieszkańców</dd>
-        <dt>Miejscowości</dt><dd>Kostonia, Magikowice, Wódka, Strzemieszyce, Rępno, Ałucko, Złocień i inne</dd>
-        <dt>Kody</dt><dd>ISO RL / LIG / 420 · domeny .ra, .rl · auta LIG · tel. +384</dd>
-        <dt>Święta</dt><dd>12 lutego – Święto Niepodległości</dd>
-        <dt>Dawne nazwy</dt><dd>Wielkie Księstwo Berwii, Republika Acuxowic</dd>
-        <dt>Flaga</dt><dd>Trzy poziome pasy: niebieski, czerwony i czarny</dd>
-      </dl>
-    </article>
-
-    <article class="state" id="autaria">
-      <header style="background:var(--au)">
-        <div><h3>Autaria</h3><p>Autaria</p></div>
-      </header>
-      <img class="flag" src="flagi/autaria.png" alt="Flaga Autarii">
-      <dl>
-        <dt>Stolica</dt><dd>Bierno</dd>
-        <dt>Ustrój</dt><dd>Autorytaryzm; autokracja</dd>
-        <dt>Głowa państwa</dt><dd>Kanclerz Henryk Sokołowski (Optiblur)</dd>
-        <dt>Waluta</dt><dd>Korona Autarska (AAK)</dd>
-        <dt>Język</dt><dd>Polski</dd>
-        <dt>Motto</dt><dd class="na">brak danych</dd>
-        <dt>Powstanie</dt><dd>5 października 2023, pokojowe odłączenie od Republiki Brocitu</dd>
-        <dt>Ludność</dt><dd>1123 mieszkańców</dd>
-        <dt>Miejscowości</dt><dd>Bierno, Garnek</dd>
-        <dt>Kody</dt><dd>ISO AA / AUA / 422 · domena .aa · auta AA · tel. +392</dd>
-        <dt>Święta</dt><dd>5 października – Święto Niepodległości</dd>
-        <dt>Dawne nazwy</dt><dd>Brak – wcześniej część Republiki Brocitu</dd>
-        <dt>Flaga</dt><dd>Pasy czarny, biały i czerwony z pomarańczowym trójkątem przy drzewcu</dd>
-      </dl>
-    </article>
-
-    <article class="state" id="brld">
-      <header style="background:var(--br)">
-        <div><h3>BRLD</h3><p>Brocicka Republika Ludowo-Demokratyczna</p></div>
-      </header>
-      <img class="flag" src="flagi/brld.png" alt="Flaga BRLD">
-      <dl>
-        <dt>Stolica</dt><dd>Bratoszyce</dd>
-        <dt>Ustrój</dt><dd>Demokracja ludowa; socjalizm rynkowy, kooperatywizm, betonizm, umiarkowany syndykalizm</dd>
-        <dt>Głowa państwa</dt><dd>Naczelny Wódz Andrzej Betonowski i Rada Robotnicza Bratoszyc</dd>
-        <dt>Waluta</dt><dd>Brocicki Nowy Ceton (BCN)</dd>
-        <dt>Język</dt><dd>Polski</dd>
-        <dt>Motto</dt><dd class="na">brak danych</dd>
-        <dt>Powstanie</dt><dd>1 lutego 2026, po rewolucji 31 stycznia</dd>
-        <dt>Ludność</dt><dd class="na">brak danych</dd>
-        <dt>Miejscowości</dt><dd>Bratoszyce, Białomsk, Rodzynkowo, Betkowice Zamorskie</dd>
-        <dt>Kody</dt><dd>ISO BC / BCT / 421 · domena .bc · auta BCT · tel. +391</dd>
-        <dt>Święta</dt><dd>1 maja – Święto Pracy; 5 maja – Dzień Sił Zbrojnych</dd>
-        <dt>Dawne nazwy</dt><dd>Republika Brocitu</dd>
-        <dt>Flaga</dt><dd>Czerwony płat, białe koło z betonowozem</dd>
-      </dl>
-    </article>
-
-  </div>
+  <div class="cards" id="karty"><p class="lede">Wczytuję państwa…</p></div>
 </div></section>
 
 <style>
@@ -238,6 +179,23 @@ nav .links a:hover,nav .links a:focus-visible{background:#ffffff1f;outline:none}
 </div></section>
 
 <style>
+.press{background:var(--card);border:3px solid var(--line);padding:18px 22px;max-width:560px}
+.press a{font:700 24px "Pixelify Sans",Rubik,sans-serif;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px}
+.press a:hover{color:var(--au)}
+.press a:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.press p{margin:4px 0 0;color:var(--soft);display:flex;align-items:center;gap:10px}
+.press .dot{flex:none}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%);white-space:nowrap}
+</style>
+<section class="band" id="prasa"><div class="wrap">
+  <h2>Prasa</h2>
+  <div class="press">
+    <a href="https://kurier-biernienski.autaria.workers.dev" target="_blank" rel="noopener">Kurier Biernieński<span aria-hidden="true">&nbsp;↗</span><span class="sr"> (otwiera się w nowej karcie)</span></a>
+    <p><span class="dot" style="background:var(--au)"></span>Autaria · prasa prywatna, nie wyraża stanowiska władz</p>
+  </div>
+</div></section>
+
+<style>
 footer{background:#0f1a2e;color:#b7c3d8;font-size:14px}
 footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
 footer strong{color:#fff;font:700 18px "Pixelify Sans",sans-serif}
@@ -247,6 +205,16 @@ footer strong{color:#fff;font:700 18px "Pixelify Sans",sans-serif}
   <span>Strona fanowska serwera. Treści o każdym państwie pochodzą od jego władz; kronika aktualizuje się z Discorda.</span>
 </div></footer>
 
+<script src="panstwa.js"></script>
+<script>
+{
+  const karty=document.getElementById("karty");
+  Promise.allSettled(PANSTWA.map(wczytajPanstwo)).then(wyniki=>{
+    karty.replaceChildren(...wyniki.map((w,i)=>w.status==="fulfilled"?kartaPanstwa(PANSTWA[i],w.value):el("p",{class:"lede"},"Nie udało się wczytać danych państwa.")));
+    doKotwicy();
+  });
+}
+</script>
 <script>
 {
   // [nazwa, x, y, stolica, państwo] – punkty potwierdzone przez użytkownika
@@ -289,7 +257,7 @@ footer strong{color:#fff;font:700 18px "Pixelify Sans",sans-serif}
   };
   tl.innerHTML='<p class="gap" style="margin:0">Wczytuję kronikę…</p>';
   fetch("data/news.json",{cache:"no-store"}).then(r=>r.json()).then(d=>{
-    ev=d.items.sort((a,b)=>(b.date+(b.time||"")).localeCompare(a.date+(a.time||"")));render();
+    ev=d.items.sort((a,b)=>(b.date+(b.time||"")).localeCompare(a.date+(a.time||"")));render();doKotwicy();
     const u=document.getElementById("upd");if(u&&d.updated)u.textContent=`Ostatni nowy komunikat dodany ${d.updated}.`;
   }).catch(()=>{tl.innerHTML='<p class="gap" style="margin:0">Nie udało się wczytać kroniki.</p>'});
   document.getElementById("chips").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;document.querySelectorAll("#chips button").forEach(x=>x.setAttribute("aria-pressed",x===b));filtr=b.dataset.k;render()});

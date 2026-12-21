@@ -1,0 +1,74 @@
+{
+ "k": "A",
+ "nazwa": "Autaria",
+ "pelna_nazwa": "Autaria",
+ "miejscownik": "Autarii",
+ "flaga_alt": "Flaga Autarii",
+ "dane": {
+  "Stolica": "Bierno",
+  "Ustrój": "Autorytaryzm; autokracja",
+  "Głowa państwa": "Kanclerz Henryk Sokołowski (Optiblur)",
+  "Waluta": "Korona Autarska (AAK)",
+  "Język": "Polski",
+  "Motto": "brak",
+  "Powstanie": "5 października 2023, pokojowe odłączenie od Republiki Brocitu",
+  "Ludność": "1123 mieszkańców",
+  "Miejscowości": "Bierno, Garnek",
+  "Kody": "ISO AA / AUA / 422 · domena .aa · auta AA · tel. +392",
+  "Święta": "5 października – Święto Niepodległości",
+  "Dawne nazwy": "Brak – wcześniej część Republiki Brocitu",
+  "Flaga": "Pasy czarny, biały i czerwony z pomarańczowym trójkątem przy drzewcu"
+ },
+ "wladze": [
+  {
+   "osoby": {
+    "Kanclerz": "Henryk Sokołowski",
+    "Szef Służby Bezpieczeństwa Narodowego (SBN)": "Bogdan Kurowski"
+   }
+  },
+  {
+   "grupa": "Rada Kanclerska (ministrowie)",
+   "osoby": {
+    "Minister Finansów": "Elżbieta Wrona",
+    "Minister Spraw Zagranicznych": "Tomasz Lipiński",
+    "Minister Obrony Narodowej": "Jerzy Sadowski",
+    "Minister Infrastruktury i Transportu": "Paweł Kmieć",
+    "Minister Zdrowia": "Agnieszka Malinowska",
+    "Minister Edukacji": "Katarzyna Rybak",
+    "Minister Gospodarki": "Andrzej Pietrzak"
+   }
+  },
+  {
+   "grupa": "Osobiści doradcy Kanclerza",
+   "osoby": {
+    "Bezpieczeństwo": "Wiesław Grabowski",
+    "Gospodarka": "Monika Szulc",
+    "Sprawy zagraniczne": "Krzysztof Bednarek",
+    "Prawo": "Danuta Kowalczyk",
+    "Rozwój i budownictwo": "Rafał Jasiński",
+    "Informacja": "Joanna Sikora"
+   }
+  }
+ ],
+ "miejscowosci": [
+  { "nazwa": "Bierno", "typ": "stolica", "ludnosc": 971 },
+  { "nazwa": "Garnek", "typ": "wieś", "ludnosc": 152 }
+ ],
+ "firmy": [
+  { "nazwa": "OptiMed", "opis": "Apteki; pierwsza firma w Autarii" },
+  { "nazwa": "Safar", "opis": "Sklepy spożywcze" },
+  { "nazwa": "Mordownia GYM", "opis": "Siłownia w Biernie" }
+ ],
+ "symbole": {
+  "Flaga": "Poziome pasy: czarny, biały i czerwony, z pomarańczowym klinem przy drzewcu",
+  "Godło": "brak",
+  "Hymn": "brak"
+ },
+ "historia": [
+  { "data": "5 października 2023", "tekst": "Garnek pokojowo odłącza się od Republiki Brocitu; granicę ustalono na konferencji, bez rozlewu krwi. Henryk Sokołowski zostaje Kanclerzem." },
+  { "data": "2024", "tekst": "Powstaje Bierno. Autaria walczy po stronie Brocitu i Ligorii w wojnie z III Republiką Kierowcowic, bez strat." },
+  { "data": "Do stycznia 2026", "tekst": "Okres zastoju." },
+  { "data": "Od stycznia 2026", "tekst": "Szybka rozbudowa Bierna." },
+  { "data": "8 grudnia 2026", "tekst": "Ogłoszenie Konstytucji Autarii." }
+ ]
+}
