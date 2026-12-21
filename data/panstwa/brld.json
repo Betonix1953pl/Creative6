@@ -90,6 +90,26 @@
  },
  "historia": [
   {
+   "data": "2022",
+   "tekst": "Powstaje państwo brocickie, by wspierać Acuxowice w walce z I Republiką Kierowcowic."
+  },
+  {
+   "data": "2022",
+   "tekst": "Brocit udziela azylu politycznego Jarosławowi Kaczmarkowi, wiceprezydentowi Kierowcowic. Na krótko powstaje Zjednoczone Królestwo Kierowcowic i Brocitu ze stolicą w Świerkowcu: Kaczmarek zostaje królem, a Andrzej Betonowski prezesem rady ministrów."
+  },
+  {
+   "data": "2022",
+   "tekst": "Przewrót Brzeski – nieudany szturm Brocitu na I Republikę Kierowcowic."
+  },
+  {
+   "data": "Lato 2022",
+   "tekst": "Po powrocie Kaczmarka do kraju Królestwo zostaje rozwiązane i ponownie powstaje Republika Brocitu, z prezydentem Andrzejem Betonowskim i wiceprezydentem Henrykiem Sokołowskim."
+  },
+  {
+   "data": "Lato 2023",
+   "tekst": "Ligoria przyłącza się do Republiki Brocitu. Rozkwit gospodarki: kopalnie, wydobycie ropy i autostrady w stolicy; premierem zostaje Dawid D. Państwo zmaga się z wysoką inflacją BCN."
+  },
+  {
    "data": "5 października 2023",
    "tekst": "Wieś Garnek pokojowo odłącza się od Republiki Brocitu; powstaje Autaria."
   },
@@ -98,8 +118,32 @@
    "tekst": "Republika Brocitu podpisuje pakt o nieagresji z Ligorią."
   },
   {
+   "data": "6 stycznia 2024",
+   "tekst": "Rozmowy pokojowe w III Republice Kierowcowic: Brocit zobowiązuje się nie uznawać II Republiki Zabidy i zbudować w Kierowcowicach sieć kebabów Atatürk."
+  },
+  {
+   "data": "14 stycznia 2024",
+   "tekst": "Otwarcie Ambasady Republiki Brocitu w III Republice Kierowcowic."
+  },
+  {
+   "data": "16 lutego 2024",
+   "tekst": "Na prośbę Andrzeja Betonowskiego Kierowcowice tworzą misję pokojową Brocit–Ligoria. Spór o wzgórze z Ligorią kończy się rezygnacją Brocitu z roszczeń."
+  },
+  {
    "data": "3 marca 2024",
    "tekst": "W Bratoszycach Brocit, Ligoria i Autaria podpisują pakt obronny."
+  },
+  {
+   "data": "19 marca 2024",
+   "tekst": "Otwarcie Terminalu Paliwowego koncernu Floel S.A. na wybrzeżu; dziś to opuszczony obiekt."
+  },
+  {
+   "data": "6 kwietnia 2024",
+   "tekst": "Po starciach wokół terminalu Floel S.A. i ambasady III RK w Bratoszycach Brocit zrywa stosunki dyplomatyczne z III Republiką Kierowcowic."
+  },
+  {
+   "data": "5 maja 2024",
+   "tekst": "Specjalna Operacja Wojskowa III RK przeciw Brocitowi i Ligorii; cywile Brocitu nie ucierpieli."
   },
   {
    "data": "31 stycznia 2026",
@@ -115,18 +159,26 @@
   },
   {
    "data": "Kwiecień 2026",
-   "tekst": "Odbudowa Brocickiej Akademii Nauk i stacja paliw w Bratoszycach."
+   "tekst": "Odbudowa Brocickiej Akademii Nauk, stacja paliw w Bratoszycach i powstanie spółki LT Brocit S.A."
   },
   {
    "data": "17 maja 2026",
    "tekst": "Otwarcie ambasad: Autarii w Bratoszycach i BRLD w Biernie."
   },
   {
-   "data": "Lipiec 2026",
+   "data": "5 czerwca 2026",
+   "tekst": "Otwarcie Szkoły Podstawowej nr 1 im. Czwartka Kościckiego."
+  },
+  {
+   "data": "6 lipca 2026",
    "tekst": "Otwarcie nowego szpitala w Bratoszycach."
   },
   {
-   "data": "Wrzesień 2026",
+   "data": "16 sierpnia 2026",
+   "tekst": "BRLD potępia pomnik taczki i miejsce pamięci Taczkolandii w Ligorii."
+  },
+  {
+   "data": "6 września 2026",
    "tekst": "Koniec remontu dróg w zachodniej BRLD i otwarcie granicy z Autarią."
   },
   {
