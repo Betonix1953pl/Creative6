@@ -66,11 +66,17 @@
   "Hymn": "brak"
  },
  "historia": [
-  { "data": "5 października 2023", "tekst": "Garnek pokojowo odłącza się od Republiki Brocitu; granicę ustalono na konferencji, bez rozlewu krwi. Henryk Sokołowski zostaje Kanclerzem." },
-  { "data": "2024", "tekst": "Powstaje Bierno. Autaria walczy po stronie Brocitu i Ligorii w wojnie z III Republiką Kierowcowic, bez strat." },
+  { "data": "5 października 2023", "tekst": "Garnek pokojowo odłącza się od Republiki Brocitu; granicę ustalono na konferencji, bez rozlewu krwi. Henryk Sokołowski zostaje Kanclerzem, a Garnek pierwszą stolicą." },
+  { "data": "2024", "tekst": "Powstaje Bierno, które później zastępuje Garnek jako stolica." },
+  { "data": "3 marca 2024", "tekst": "W Bratoszycach Autaria, Brocit i Ligoria podpisują pakt obronny." },
+  { "data": "5 maja 2024", "tekst": "Atak III Republiki Kierowcowic na Autarię, Brocit i Ligorię, zakończony tego samego dnia. Autaria walczy u boku sojuszników i nie ponosi strat." },
   { "data": "Do stycznia 2026", "tekst": "Okres zastoju." },
   { "data": "Od stycznia 2026", "tekst": "Szybka rozbudowa Bierna." },
-  { "data": "8 grudnia 2026", "tekst": "Ogłoszenie Konstytucji Autarii." }
+  { "data": "13 maja 2026", "tekst": "Ligoria przenosi ambasadę z Garnka do Bierna." },
+  { "data": "6 września 2026", "tekst": "BRLD otwiera granicę z Autarią." },
+  { "data": "4 października 2026", "tekst": "Otwarcie przejścia granicznego Miszewo–Bierno z Ligorią." },
+  { "data": "8 grudnia 2026", "tekst": "Ogłoszenie Konstytucji Autarii." },
+  { "data": "11 grudnia 2026", "tekst": "Traktat Bratoszyce–Bierno z BRLD: przyjaźń, współpraca i nieagresja do 1 stycznia 2028." }
  ],
  "konstytucja": {
   "pdf": "konstytucje/Konstytucja Autarii.pdf",
