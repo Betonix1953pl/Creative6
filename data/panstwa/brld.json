@@ -15,7 +15,7 @@
   "Ludność": null,
   "Miejscowości": "Bratoszyce, Białomsk, Rodzynkowo, Betkowice Zamorskie",
   "Kody": "ISO BC / BCT / 421 · domena .bc · auta BCT · tel. +391",
-  "Święta": "31 stycznia – Dzień Rewolucji Brocickiej; 1 lutego – Dzień Powstania BRLD; 1 maja – Święto Pracy; 5 maja – Dzień Sił Zbrojnych; 23 grudnia – Święto Istnienia Państwa Brocickiego",
+  "Święta": "31 stycznia – Dzień Rewolucji Brocickiej; 1 lutego – Dzień Powstania BRLD; 1 maja – Święto Pracy; 5 maja – Dzień Sił Zbrojnych; 23 grudnia – Dzień Państwowości Brocickiej",
   "Dawne nazwy": "Republika Brocitu",
   "Flaga": "Czerwony płat, białe koło z betonowozem"
  },
@@ -91,7 +91,7 @@
  "historia": [
   {
    "data": "23 grudnia 2021",
-   "tekst": "Powstaje Republika Brocitu – pierwsze państwo narodu brocickiego – by wspierać Acuxowice w walce z I Republiką Kierowcowic. Rocznica jest obchodzona jako Święto Istnienia Państwa Brocickiego."
+   "tekst": "Powstaje Republika Brocitu – pierwsze państwo narodu brocickiego – by wspierać Acuxowice w walce z I Republiką Kierowcowic. Rocznica jest obchodzona jako Dzień Państwowości Brocickiej."
   },
   {
    "data": "2022",
@@ -445,7 +445,7 @@
      },
      {
       "nr": "Art. 43.",
-      "tekst": "Świętami państwowymi są w szczególności: 31 stycznia — Dzień Rewolucji Brocickiej, 1 lutego — Dzień Powstania BRLD, 1 maja — Święto Pracy, 5 maja — Dzień Sił Zbrojnych BRLD oraz 23 grudnia — Święto Istnienia Państwa Brocickiego, upamiętniające powstanie Republiki Brocitu, pierwszego państwa narodu brocickiego. Pozostałe dni wolne określa ustawa."
+      "tekst": "Świętami państwowymi są w szczególności: 31 stycznia — Dzień Rewolucji Brocickiej, 1 lutego — Dzień Powstania BRLD, 1 maja — Święto Pracy, 5 maja — Dzień Sił Zbrojnych BRLD oraz 23 grudnia — Dzień Państwowości Brocickiej, upamiętniające powstanie Republiki Brocitu, pierwszego państwa narodu brocickiego. Pozostałe dni wolne określa ustawa."
      }
     ]
    },
