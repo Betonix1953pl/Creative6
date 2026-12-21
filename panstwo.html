@@ -138,10 +138,13 @@ main{padding-bottom:clamp(36px,5vw,72px)}
 
 <style>
 .konst{max-width:860px}
-.konst .tools{display:flex;justify-content:flex-end;margin:0 0 10px}
+.konst .tools{display:flex;justify-content:flex-end;flex-wrap:wrap;gap:8px;margin:0 0 10px}
 .konst .tools button{font:500 15px Rubik,sans-serif;min-height:44px;padding:8px 16px;background:var(--card);color:var(--ink);border:2px solid var(--line);cursor:pointer}
 .konst .tools button:hover{border-color:var(--soft)}
 .konst .tools button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.konst .tools a{display:inline-flex;align-items:center;font:500 15px Rubik,sans-serif;min-height:44px;padding:8px 16px;background:var(--card);color:var(--ink);border:2px solid var(--line);text-decoration:none}
+.konst .tools a:hover{border-color:var(--soft)}
+.konst .tools a:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
 .wstep{margin:0 0 16px;padding:16px 20px;background:var(--card);border:3px solid var(--line)}
 .wstep h3{font:600 16px Rubik,sans-serif;margin:0 0 6px}
 .wstep p{margin:0;font-style:italic;white-space:pre-line}
@@ -314,7 +317,15 @@ footer strong{color:#fff;font:700 18px "Pixelify Sans",sans-serif}
         if (!pusty(k.podpis)) box.append(el("div", {class: "podpis"}, tekst(k.podpis)));
         const przycisk = $("konst-wszystko");
         const rozdz = [...box.querySelectorAll("details")];
-        if (rozdz.length < 2) przycisk.parentElement.hidden = true;
+        if (rozdz.length < 2) { przycisk.hidden = true; przycisk.parentElement.hidden = true; }
+        // Przycisk do pliku PDF konstytucji (data/panstwa/*.json -> konstytucja.pdf); pokazuje się tylko, gdy plik istnieje.
+        if (typeof k.pdf === "string" && /^konstytucje\/[a-z0-9-]+\.pdf$/.test(k.pdf)) {
+          fetch(k.pdf, {method: "HEAD", cache: "no-cache"}).then(r => {
+            if (!r.ok) return;
+            przycisk.before(el("a", {href: k.pdf, target: "_blank", rel: "noopener"}, "Otwórz PDF"));
+            przycisk.parentElement.hidden = false;
+          }).catch(() => {});
+        }
         const odswiez = () => {
           const wszystkie = rozdz.every(d => d.open);
           przycisk.textContent = wszystkie ? "Zwiń wszystko" : "Rozwiń wszystko";
