@@ -142,7 +142,9 @@ main{padding-bottom:clamp(36px,5vw,72px)}
 .konst .tools button{font:500 15px Rubik,sans-serif;min-height:44px;padding:8px 16px;background:var(--card);color:var(--ink);border:2px solid var(--line);cursor:pointer}
 .konst .tools button:hover{border-color:var(--soft)}
 .konst .tools button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
-.wstep{margin:0 0 16px;padding:16px 20px;background:var(--card);border:3px solid var(--line);font-style:italic;white-space:pre-line}
+.wstep{margin:0 0 16px;padding:16px 20px;background:var(--card);border:3px solid var(--line)}
+.wstep h3{font:600 16px Rubik,sans-serif;margin:0 0 6px}
+.wstep p{margin:0;font-style:italic;white-space:pre-line}
 .rozdz{background:var(--card);border:3px solid var(--line);margin-bottom:10px}
 .rozdz summary{list-style:none;cursor:pointer;display:flex;align-items:center;gap:12px;min-height:56px;padding:12px 18px;font-weight:600}
 .rozdz summary::-webkit-details-marker{display:none}
@@ -153,8 +155,17 @@ main{padding-bottom:clamp(36px,5vw,72px)}
 .rozdz summary small{display:block;font-weight:400;color:var(--soft);font-size:14px}
 .rozdz[open] summary{border-bottom:3px solid var(--line)}
 .art{padding:14px 18px 4px;max-width:72ch}
-.art h4{margin:0 0 6px;font:600 16px Rubik,sans-serif;color:var(--c)}
+.art h4{margin:0 0 6px;font:600 16px Rubik,sans-serif}
 .art p{margin:0 0 10px;white-space:pre-line}
+.art ol{margin:0 0 10px;padding-left:1.7em}
+.art li{margin-bottom:6px;padding-left:2px}
+.art table{border-collapse:collapse;margin:0 0 12px;font-size:15px;width:100%;max-width:440px}
+.art th,.art td{border:1px solid var(--line);padding:7px 10px;text-align:left;vertical-align:top}
+.art th{color:var(--soft);font-weight:500;font-size:14px}
+.art td:last-child{white-space:nowrap}
+@media(max-width:420px){.art table{font-size:14px}.art th,.art td{padding:6px 7px}}
+.podpis{margin:16px 0 0;color:var(--soft);font-style:italic}
+.podpis p{margin:0}
 .rozdz .art:last-child{padding-bottom:12px}
 </style>
   <section class="band sec" id="konstytucja" hidden><div class="wrap konst">
@@ -278,11 +289,29 @@ footer strong{color:#fff;font:700 18px "Pixelify Sans",sans-serif}
       if (k && !pusty(k.rozdzialy)) {
         if (k.opis) { $("konst-opis").textContent = k.opis; $("konst-opis").hidden = false; }
         const tekst = t => (Array.isArray(t) ? t : [t]).filter(x => x != null && x !== "").map(x => el("p", {}, String(x)));
+        const tabela = t => el("table", {},
+          Array.isArray(t.naglowki) ? el("thead", {}, el("tr", {}, t.naglowki.map(h => el("th", {scope: "col"}, String(h))))) : null,
+          el("tbody", {}, (t.wiersze || []).map(w => el("tr", {}, w.map(c => el("td", {}, String(c)))))));
+        const artykul = a => el("div", {class: "art"},
+          a.nr ? el("h4", {}, a.nr) : null,
+          tekst(a.tekst),
+          Array.isArray(a.punkty) && a.punkty.length ? el("ol", {}, a.punkty.map(x => el("li", {}, String(x)))) : null,
+          a.tabela ? tabela(a.tabela) : null);
+        // „Art. 1.” … „Art. 5.” -> „art. 1–5”, żeby na telefonie było widać, co jest w rozdziale
+        const zakres = arts => {
+          const n = arts.map(a => String(a.nr || "").replace(/^Art\.\s*/, "").replace(/\.$/, "")).filter(Boolean);
+          return n.length ? `art. ${n[0]}${n.length > 1 ? `–${n[n.length - 1]}` : ""}` : "";
+        };
         const box = $("konstytucja-box");
-        if (k.wstep) box.append(el("div", {class: "wstep"}, k.wstep));
-        box.append(...k.rozdzialy.map(r => el("details", {class: "rozdz"},
-          el("summary", {}, el("span", {}, r.tytul, r.podtytul ? el("small", {}, r.podtytul) : null)),
-          (r.artykuly || []).map(a => el("div", {class: "art"}, a.nr ? el("h4", {}, a.nr) : null, tekst(a.tekst))))));
+        if (k.wstep) box.append(el("div", {class: "wstep"}, el("h3", {}, "Preambuła"), el("p", {}, k.wstep)));
+        box.append(...k.rozdzialy.map(r => {
+          const arts = r.artykuly || [];
+          const pod = [r.podtytul, zakres(arts)].filter(Boolean).join(" · ");
+          return el("details", {class: "rozdz"},
+            el("summary", {}, el("span", {}, r.tytul, pod ? el("small", {}, pod) : null)),
+            arts.map(artykul));
+        }));
+        if (!pusty(k.podpis)) box.append(el("div", {class: "podpis"}, tekst(k.podpis)));
         const przycisk = $("konst-wszystko");
         const rozdz = [...box.querySelectorAll("details")];
         if (rozdz.length < 2) przycisk.parentElement.hidden = true;

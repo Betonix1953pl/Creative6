@@ -70,5 +70,395 @@
   { "data": "Do stycznia 2026", "tekst": "Okres zastoju." },
   { "data": "Od stycznia 2026", "tekst": "Szybka rozbudowa Bierna." },
   { "data": "8 grudnia 2026", "tekst": "Ogłoszenie Konstytucji Autarii." }
- ]
+ ],
+ "konstytucja": {
+  "wstep": "My, Naród Autarii, pomni pokojowego oderwania się od Republiki Brocitu, dokonanego bez rozlewu krwi na konferencji granicznej, w sprzeciwie wobec współpracy z III Republiką Kierowcowic, ogłosiwszy niepodległość dnia 5 października 2023 roku pod przewodnictwem Henryka Sokołowskiego, w trosce o porządek, bezpieczeństwo i dobrobyt Państwa, ustanawiamy niniejszą Konstytucję jako najwyższe prawo Autarii.",
+  "rozdzialy": [
+   {
+    "tytul": "Rozdział I",
+    "podtytul": "Zasady ustroju",
+    "artykuly": [
+     {
+      "nr": "Art. 1.",
+      "punkty": [
+       "Autaria jest suwerennym, niepodległym i niepodzielnym państwem.",
+       "Zakazuje się zawierania sojuszu z III Republiką Kierowcowic."
+      ]
+     },
+     {
+      "nr": "Art. 2.",
+      "punkty": [
+       "Ustrojem politycznym Autarii jest autorytaryzm.",
+       "Formą rządów Autarii jest autokracja. Pełnia władzy państwowej skupiona jest w osobie Kanclerza."
+      ]
+     },
+     {
+      "nr": "Art. 3.",
+      "punkty": [
+       "Władza ustawodawcza, wykonawcza i sądownicza należy do Kanclerza.",
+       "Kanclerz może powierzać wykonywanie części swoich kompetencji organom i urzędnikom państwowym, zachowując nad nimi pełne zwierzchnictwo."
+      ]
+     },
+     {
+      "nr": "Art. 4.",
+      "punkty": [
+       "Konstytucja jest najwyższym prawem Autarii.",
+       "Źródłami prawa są: Konstytucja, dekrety Kanclerza oraz zarządzenia wydane na podstawie dekretów.",
+       "Akt sprzeczny z Konstytucją lub dekretem Kanclerza jest nieważny."
+      ]
+     },
+     {
+      "nr": "Art. 5.",
+      "punkty": [
+       "Terytorium Autarii jest nienaruszalne.",
+       "Terytorium Autarii dzieli się na dwie jednostki terytorialne: Bierno i Garnek.",
+       "Biernem zarządza Prezydent Miasta, a Garnkiem Wójt. Obu mianuje i odwołuje Kanclerz.",
+       "Zmiana granic Państwa oraz zmiana podziału terytorialnego następuje wyłącznie dekretem Kanclerza."
+      ]
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział II",
+    "podtytul": "Państwo i jego oznaczenia",
+    "artykuly": [
+     {
+      "nr": "Art. 6.",
+      "tekst": "Pełna nazwa Państwa brzmi: Autaria."
+     },
+     {
+      "nr": "Art. 7.",
+      "punkty": [
+       "Autaria powstała dnia 5 października 2023 roku.",
+       "Dzień 5 października jest Świętem Niepodległości Autarii."
+      ]
+     },
+     {
+      "nr": "Art. 8.",
+      "punkty": [
+       "Stolicą Autarii jest Bierno.",
+       "Przeniesienie stolicy następuje dekretem Kanclerza."
+      ]
+     },
+     {
+      "nr": "Art. 9.",
+      "tekst": "Językiem urzędowym Autarii jest język polski."
+     },
+     {
+      "nr": "Art. 10.",
+      "tekst": "Walutą Autarii jest Korona Autarska (AAK). Emisję waluty i politykę pieniężną określa Kanclerz w drodze dekretu."
+     },
+     {
+      "nr": "Art. 11.",
+      "tekst": "Autaria posługuje się następującymi oznaczeniami międzynarodowymi:",
+      "tabela": {
+       "naglowki": [
+        "Oznaczenie",
+        "Wartość"
+       ],
+       "wiersze": [
+        [
+         "Kod ISO 3166-1 alfa-2",
+         "AA"
+        ],
+        [
+         "Kod ISO 3166-1 alfa-3",
+         "AUA"
+        ],
+        [
+         "Kod ISO 3166-1 numeryczny",
+         "422"
+        ],
+        [
+         "Domena internetowa",
+         ".aa"
+        ],
+        [
+         "Kod samochodowy",
+         "AA"
+        ],
+        [
+         "Kod telefoniczny",
+         "+392 (MCC 225)"
+        ]
+       ]
+      }
+     },
+     {
+      "nr": "Art. 12.",
+      "punkty": [
+       "Symbolem Autarii jest flaga.",
+       "Flagą Autarii jest trójbarwa o poziomych pasach: od góry czarnym, białym i czerwonym, z pomarańczowym klinem przy drzewcu.",
+       "Dokładny wzór flagi określa dekret Kanclerza.",
+       "Hymn Autarii może zostać ustanowiony dekretem Kanclerza."
+      ]
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział III",
+    "podtytul": "Kanclerz",
+    "artykuly": [
+     {
+      "nr": "Art. 13.",
+      "punkty": [
+       "Kanclerz jest głową Państwa, najwyższym zwierzchnikiem władzy państwowej, Służby Bezpieczeństwa Narodowego oraz Sił Zbrojnych Autarii.",
+       "Kanclerz kieruje Siłami Zbrojnymi Autarii i SBN przy pomocy mianowanych przez siebie dowódców i funkcjonariuszy."
+      ]
+     },
+     {
+      "nr": "Art. 14.",
+      "punkty": [
+       "Kanclerz sprawuje urząd dożywotnio.",
+       "Pierwszym Kanclerzem Autarii jest Henryk Sokołowski."
+      ]
+     },
+     {
+      "nr": "Art. 15.",
+      "tekst": "Kanclerz w szczególności:",
+      "punkty": [
+       "wydaje dekrety mające moc prawa powszechnie obowiązującego,",
+       "mianuje i odwołuje ministrów, doradców Kanclerza, Szefa Służby Bezpieczeństwa Narodowego oraz urzędników państwowych,",
+       "reprezentuje Państwo wobec innych państw i zawiera umowy międzynarodowe,",
+       "nadaje i odbiera obywatelstwo Autarii,",
+       "wprowadza i znosi stan wyjątkowy oraz stan wojenny,",
+       "rozstrzyga spory jako najwyższa i ostateczna instancja,",
+       "stosuje prawo łaski."
+      ]
+     },
+     {
+      "nr": "Art. 16.",
+      "punkty": [
+       "Kanclerz wskazuje swojego następcę w pisemnym akcie sukcesji.",
+       "Kanclerz może zmienić lub odwołać akt sukcesji w każdym czasie.",
+       "Treść aktu sukcesji może pozostać tajna do chwili opróżnienia urzędu."
+      ]
+     },
+     {
+      "nr": "Art. 17.",
+      "tekst": "Urząd Kanclerza zostaje opróżniony wyłącznie w razie:",
+      "punkty": [
+       "śmierci Kanclerza,",
+       "zrzeczenia się urzędu przez Kanclerza."
+      ]
+     },
+     {
+      "nr": "Art. 18.",
+      "punkty": [
+       "W razie opróżnienia urzędu Kanclerza władzę obejmuje niezwłocznie osoba wskazana w akcie sukcesji.",
+       "Jeżeli Kanclerz nie pozostawił aktu sukcesji albo osoba w nim wskazana nie może objąć urzędu, urząd Kanclerza obejmuje Szef SBN."
+      ]
+     },
+     {
+      "nr": "Art. 19.",
+      "tekst": "Kanclerz nie ponosi odpowiedzialności prawnej za swoje czyny przed żadnym organem."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział IV",
+    "podtytul": "Rada Kanclerska i doradcy Kanclerza",
+    "artykuly": [
+     {
+      "nr": "Art. 20.",
+      "punkty": [
+       "Rada Kanclerska jest organem doradczym Kanclerza.",
+       "W skład Rady Kanclerskiej wchodzą ministrowie."
+      ]
+     },
+     {
+      "nr": "Art. 21.",
+      "punkty": [
+       "Ministrów mianuje i odwołuje Kanclerz.",
+       "Liczbę ministrów i zakres ich resortów określa Kanclerz.",
+       "Ministrem może być wyłącznie obywatel Autarii, który złożył przysięgę wierności Kanclerzowi i Państwu."
+      ]
+     },
+     {
+      "nr": "Art. 22.",
+      "punkty": [
+       "Radę Kanclerską zwołuje Kanclerz i on przewodniczy jej obradom.",
+       "Opinie i rekomendacje Rady Kanclerskiej nie są wiążące dla Kanclerza."
+      ]
+     },
+     {
+      "nr": "Art. 23.",
+      "punkty": [
+       "Kanclerz ma sześciu osobistych doradców, których mianuje i odwołuje.",
+       "Doradcy Kanclerza nie wchodzą w skład Rady Kanclerskiej i odpowiadają wyłącznie przed Kanclerzem."
+      ]
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział V",
+    "podtytul": "Służba Bezpieczeństwa Narodowego",
+    "artykuly": [
+     {
+      "nr": "Art. 24.",
+      "punkty": [
+       "Służba Bezpieczeństwa Narodowego, zwana dalej „SBN”, jest państwową służbą ochrony bezpieczeństwa Autarii.",
+       "Siedzibą SBN jest Bierno."
+      ]
+     },
+     {
+      "nr": "Art. 25.",
+      "punkty": [
+       "SBN podlega wyłącznie Kanclerzowi.",
+       "Na czele SBN stoi Szef SBN, mianowany i odwoływany przez Kanclerza i odpowiedzialny wyłącznie przed nim."
+      ]
+     },
+     {
+      "nr": "Art. 26.",
+      "tekst": "Do zadań SBN należy:",
+      "punkty": [
+       "kontrwywiad oraz przeciwdziałanie obcym wpływom na terytorium Autarii,",
+       "ochrona granic Państwa,",
+       "ochrona osobista Kanclerza,",
+       "ochrona budynków i obiektów państwowych,",
+       "utrzymanie porządku publicznego na zasadach określonych w art. 28."
+      ]
+     },
+     {
+      "nr": "Art. 27.",
+      "punkty": [
+       "Funkcjonariusze SBN mają prawo zatrzymywać obywateli Autarii oraz cudzoziemców bez zgody innego organu.",
+       "O dalszym losie osoby zatrzymanej rozstrzyga Szef SBN, a w sprawach wagi państwowej Kanclerz.",
+       "Maksymalny czas zatrzymania określa dekret Kanclerza."
+      ]
+     },
+     {
+      "nr": "Art. 28.",
+      "tekst": "Do czasu utworzenia policji dekretem Kanclerza SBN pełni tymczasowo funkcję policji i wykonuje wszystkie jej zadania."
+     },
+     {
+      "nr": "Art. 29.",
+      "tekst": "Szczegółową organizację, stopnie służbowe i tryb działania SBN określa dekret Kanclerza."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział VI",
+    "podtytul": "Gospodarka",
+    "artykuly": [
+     {
+      "nr": "Art. 30.",
+      "punkty": [
+       "Podstawą ustroju gospodarczego Autarii jest gospodarka mieszana o charakterze korporacyjnym, łącząca własność prywatną z kierowniczą rolą Państwa.",
+       "W Autarii obowiązują podatek od zakupów oraz podatek od dochodu, każdy w wysokości 10%. Stawka jest jednakowa dla obywateli, cudzoziemców i przedsiębiorstw.",
+       "Podatki pobiera Minister Finansów."
+      ]
+     },
+     {
+      "nr": "Art. 31.",
+      "punkty": [
+       "Autaria chroni własność prywatną i swobodę działalności gospodarczej w granicach prawa.",
+       "Ograniczenie własności lub działalności gospodarczej jest dopuszczalne dekretem Kanclerza, gdy wymaga tego interes Państwa."
+      ]
+     },
+     {
+      "nr": "Art. 32.",
+      "punkty": [
+       "Przedsiębiorstwa o znaczeniu strategicznym dla Państwa działają na podstawie koncesji udzielanej przez Kanclerza.",
+       "Wykaz dziedzin strategicznych określa dekret Kanclerza."
+      ]
+     },
+     {
+      "nr": "Art. 33.",
+      "punkty": [
+       "Państwo może tworzyć przedsiębiorstwa państwowe oraz obejmować udziały w przedsiębiorstwach prywatnych.",
+       "Państwo może finansować powstanie przedsiębiorstw prywatnych, w szczególności tych, które rozwijają działalność poza granicami Autarii. Finansowanie ma charakter początkowy i nie daje Państwu udziałów w przedsiębiorstwie.",
+       "Przedsiębiorstwo, które otrzymało finansowanie, o którym mowa w ust. 2, ma obowiązek posiadać siedzibę na terytorium Autarii i odprowadzać podatki w Autarii."
+      ]
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział VII",
+    "podtytul": "Obywatele, ich prawa i obowiązki",
+    "artykuly": [
+     {
+      "nr": "Art. 34.",
+      "tekst": "Obywatelstwo Autarii nadaje i odbiera Kanclerz."
+     },
+     {
+      "nr": "Art. 35.",
+      "tekst": "Obywatel Autarii ma prawo do:",
+      "punkty": [
+       "ochrony życia i bezpieczeństwa ze strony Państwa,",
+       "posiadania własności,",
+       "prowadzenia działalności gospodarczej na zasadach określonych w Rozdziale VI,",
+       "zwracania się z petycjami do Kanclerza."
+      ]
+     },
+     {
+      "nr": "Art. 36.",
+      "tekst": "Obywatel Autarii ma obowiązek:",
+      "punkty": [
+       "wierności Autarii i Kanclerzowi,",
+       "przestrzegania Konstytucji i dekretów,",
+       "obrony Państwa,",
+       "podporządkowania się poleceniom funkcjonariuszy SBN,",
+       "płacenia podatków na zasadach określonych w art. 30."
+      ]
+     },
+     {
+      "nr": "Art. 37.",
+      "tekst": "Cudzoziemcy przebywający na terytorium Autarii podlegają jej prawu."
+     },
+     {
+      "nr": "Art. 38.",
+      "tekst": "W czasie stanu wyjątkowego lub wojennego Kanclerz może ograniczyć lub zawiesić prawa określone w art. 35."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział VIII",
+    "podtytul": "Sąd Kanclerski",
+    "artykuly": [
+     {
+      "nr": "Art. 39.",
+      "tekst": "Sąd Kanclerski sprawuje wymiar sprawiedliwości w imieniu Kanclerza."
+     },
+     {
+      "nr": "Art. 40.",
+      "tekst": "Sędziów Sądu Kanclerskiego mianuje i odwołuje Kanclerz."
+     },
+     {
+      "nr": "Art. 41.",
+      "punkty": [
+       "Od wyroku Sądu Kanclerskiego przysługuje odwołanie do Kanclerza.",
+       "Kanclerz może z własnej inicjatywy zmienić lub uchylić każdy wyrok Sądu Kanclerskiego."
+      ]
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział IX",
+    "podtytul": "Przepisy końcowe",
+    "artykuly": [
+     {
+      "nr": "Art. 42.",
+      "tekst": "Zmiana Konstytucji następuje wyłącznie dekretem konstytucyjnym Kanclerza, wydanym po zasięgnięciu opinii Rady Kanclerskiej."
+     },
+     {
+      "nr": "Art. 43.",
+      "tekst": "Wykładni Konstytucji dokonuje Kanclerz. Jego wykładnia jest ostateczna."
+     },
+     {
+      "nr": "Art. 44.",
+      "tekst": "Akty wydane przez Kanclerza od dnia 5 października 2023 roku do dnia wejścia w życie Konstytucji zachowują moc."
+     },
+     {
+      "nr": "Art. 45.",
+      "tekst": "Konstytucja wchodzi w życie z dniem ogłoszenia."
+     }
+    ]
+   }
+  ],
+  "podpis": [
+   "Bierno, dnia 8 grudnia 2026 roku",
+   "Kanclerz Autarii Henryk Sokołowski"
+  ]
+ }
 }
