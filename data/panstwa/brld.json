@@ -18,5 +18,394 @@
   "Święta": "1 maja – Święto Pracy; 5 maja – Dzień Sił Zbrojnych",
   "Dawne nazwy": "Republika Brocitu",
   "Flaga": "Czerwony płat, białe koło z betonowozem"
+ },
+ "wladze": [
+  {
+   "osoby": {
+    "Naczelny Wódz": "Andrzej Betonowski"
+   }
+  },
+  {
+   "grupa": "Organy władzy",
+   "osoby": {
+    "Rada Robotnicza Bratoszyc": "Najwyższy organ ustawodawczy i rada stolicy; 3–5 członków wybieranych na 4 lata",
+    "Rady chłopskie": "Białomsk, Rodzynkowo i Betkowice Zamorskie",
+    "Ministrowie": "Przemysłu, Infrastruktury oraz Rolnictwa; powołuje ich Naczelny Wódz",
+    "Sąd Najwyższy BRLD": "Sędziów wybiera Rada Robotnicza Bratoszyc"
+   }
+  }
+ ],
+ "miejscowosci": [
+  {
+   "nazwa": "Bratoszyce",
+   "typ": "stolica"
+  },
+  {
+   "nazwa": "Białomsk",
+   "typ": "wieś, ośrodek przemysłu budowlanego"
+  },
+  {
+   "nazwa": "Rodzynkowo",
+   "typ": "wieś rolnicza nad zatoką"
+  },
+  {
+   "nazwa": "Betkowice Zamorskie",
+   "typ": "osada na wyspie, z przystanią"
+  }
+ ],
+ "firmy": [
+  {
+   "nazwa": "Okręgowy Kombinat Betonowy „Fundament”",
+   "opis": "Produkcja betonu w Białomsku; otwarty 24 października 2026"
+  },
+  {
+   "nazwa": "Okręgowa Kopalnia Odkrywkowa „Żwirek”",
+   "opis": "Wydobycie kruszywa w Białomsku; otwarta 13 listopada 2026"
+  },
+  {
+   "nazwa": "LT Brocit S.A.",
+   "opis": "Spółka działająca w Brocicie od kwietnia 2026"
+  },
+  {
+   "nazwa": "Hupix",
+   "opis": "Brocicka sieć marketów spożywczych, obecna także w Ligorii"
+  },
+  {
+   "nazwa": "Bank Centralny BRLD",
+   "opis": "Emituje Brocickiego Nowego Cetona (BCN)"
+  }
+ ],
+ "symbole": {
+  "Flaga": "Czerwony płat z białym kołem pośrodku, w którym umieszczony jest betonowóz",
+  "Godło": "Czerwony betonowóz w białym kole, otoczony wieńcem w kształcie koła zębatego",
+  "Hymn": "brak – określi go ustawa"
+ },
+ "historia": [
+  {
+   "data": "5 października 2023",
+   "tekst": "Wieś Garnek pokojowo odłącza się od Republiki Brocitu; powstaje Autaria."
+  },
+  {
+   "data": "3 grudnia 2023",
+   "tekst": "Republika Brocitu podpisuje pakt o nieagresji z Ligorią."
+  },
+  {
+   "data": "3 marca 2024",
+   "tekst": "W Bratoszycach Brocit, Ligoria i Autaria podpisują pakt obronny."
+  },
+  {
+   "data": "31 stycznia 2026",
+   "tekst": "Rady robotnicze przejmują władzę w Republice Brocitu."
+  },
+  {
+   "data": "1 lutego 2026",
+   "tekst": "Ogłoszenie Brocickiej Republiki Ludowo-Demokratycznej."
+  },
+  {
+   "data": "8 lutego 2026",
+   "tekst": "Andrzej Betonowski zostaje Naczelnym Wodzem."
+  },
+  {
+   "data": "Kwiecień 2026",
+   "tekst": "Odbudowa Brocickiej Akademii Nauk i stacja paliw w Bratoszycach."
+  },
+  {
+   "data": "17 maja 2026",
+   "tekst": "Otwarcie ambasad: Autarii w Bratoszycach i BRLD w Biernie."
+  },
+  {
+   "data": "Lipiec 2026",
+   "tekst": "Otwarcie nowego szpitala w Bratoszycach."
+  },
+  {
+   "data": "Wrzesień 2026",
+   "tekst": "Koniec remontu dróg w zachodniej BRLD i otwarcie granicy z Autarią."
+  },
+  {
+   "data": "Październik – listopad 2026",
+   "tekst": "Powstają kombinat „Fundament” i kopalnia „Żwirek” w Białomsku."
+  },
+  {
+   "data": "7 grudnia 2026",
+   "tekst": "Ogłoszenie Konstytucji BRLD."
+  },
+  {
+   "data": "11 grudnia 2026",
+   "tekst": "Traktat Bratoszyce–Bierno z Autarią: przyjaźń, współpraca i nieagresja do 1 stycznia 2028."
+  }
+ ],
+ "konstytucja": {
+  "wstep": "My, ludzie pracy Brocitu, którzy własnymi rękami wznosimy bloki, drogi i zakłady,\npamiętając o rewolucji z 31 stycznia 2026 roku, która zmieniła ustrój Republiki Brocitu, oraz o ogłoszeniu Brocickiej Republiki Ludowo-Demokratycznej 1 lutego 2026 roku,\nwidząc, jak od rewolucji nasze państwo rosło dzięki pracy jego obywateli i pragnąc, by rozwijało się dalej,\nustanawiamy tę Konstytucję jako najwyższe prawo Brocickiej Republiki Ludowo-Demokratycznej.",
+  "rozdzialy": [
+   {
+    "tytul": "Rozdział I",
+    "podtytul": "Podstawy ustroju",
+    "artykuly": [
+     {
+      "nr": "Art. 1.",
+      "tekst": "Brocicka Republika Ludowo-Demokratyczna (BRLD, Brocit) jest państwem ludzi pracy."
+     },
+     {
+      "nr": "Art. 2.",
+      "tekst": "Władzę w BRLD sprawują Naczelny Wódz, Rada Robotnicza Bratoszyc, rady robotnicze oraz rady chłopskie."
+     },
+     {
+      "nr": "Art. 3.",
+      "tekst": "Terytorium BRLD obejmuje wszystkie ziemie i wody pozostające pod jej władzą."
+     },
+     {
+      "nr": "Art. 4.",
+      "tekst": "Stolicą BRLD są Bratoszyce. Są one siedzibą Naczelnego Wodza i Rady Robotniczej Bratoszyc, która zarządza miastem bezpośrednio."
+     },
+     {
+      "nr": "Art. 5.",
+      "tekst": "Konstytucja jest najwyższym prawem BRLD. BRLD jest następczynią prawną Republiki Brocitu."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział II",
+    "podtytul": "Prawa i obowiązki obywateli",
+    "artykuly": [
+     {
+      "nr": "Art. 6.",
+      "tekst": "Obywatelstwo BRLD nadaje Rada Robotnicza Bratoszyc."
+     },
+     {
+      "nr": "Art. 7.",
+      "tekst": "Wszyscy obywatele są równi wobec prawa."
+     },
+     {
+      "nr": "Art. 8.",
+      "tekst": "Obywatele mają prawo do pracy, godziwej płacy, płatnego urlopu oraz mieszkania, które państwo zapewnia przez budownictwo społeczne."
+     },
+     {
+      "nr": "Art. 9.",
+      "tekst": "Obywatele mają prawo do bezpłatnej nauki i bezpłatnej opieki zdrowotnej. Nauka w szkole podstawowej i średniej jest obowiązkowa."
+     },
+     {
+      "nr": "Art. 10.",
+      "tekst": "Obywatele mają prawo do wolności słowa i zrzeszania się, w tym w syndykatach, oraz do strajku na zasadach określonych ustawą."
+     },
+     {
+      "nr": "Art. 11.",
+      "tekst": "Obywatele mają prawo wybierać i być wybieranymi do Rady Robotniczej Bratoszyc, rad robotniczych oraz rad chłopskich."
+     },
+     {
+      "nr": "Art. 12.",
+      "tekst": "Obywatele mają obowiązek:",
+      "punkty": [
+       "przestrzegać Konstytucji i ustaw;",
+       "pracować na rzecz kraju i uczestniczyć w jego budowie;",
+       "płacić podatki;",
+       "brać udział w wyborach."
+      ]
+     },
+     {
+      "nr": "Art. 13.",
+      "tekst": "BRLD udziela azylu cudzoziemcom prześladowanym za działalność polityczną."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział III",
+    "podtytul": "Naczelny Wódz",
+    "artykuly": [
+     {
+      "nr": "Art. 14.",
+      "tekst": "Naczelny Wódz jest głową państwa i zwierzchnikiem Sił Zbrojnych BRLD."
+     },
+     {
+      "nr": "Art. 15.",
+      "tekst": "Naczelnego Wodza wybiera Rada Robotnicza Bratoszyc spośród swoich członków na 5 lat."
+     },
+     {
+      "nr": "Art. 16.",
+      "tekst": "Naczelny Wódz:",
+      "punkty": [
+       "reprezentuje BRLD na zewnątrz i przyjmuje ambasadorów;",
+       "podpisuje ustawy;",
+       "powołuje i odwołuje ministrów;",
+       "otwiera i zamyka granice;",
+       "w razie zagrożenia wprowadza stan wyjątkowy na nie dłużej niż 14 dni."
+      ]
+     },
+     {
+      "nr": "Art. 17.",
+      "tekst": "Rada Robotnicza Bratoszyc może odwołać Naczelnego Wodza większością 2/3 głosów."
+     },
+     {
+      "nr": "Art. 18.",
+      "tekst": "Gdy Naczelny Wódz ustąpi, zostanie odwołany lub nie może pełnić urzędu, jego obowiązki wykonuje Rada Robotnicza Bratoszyc do czasu wyboru nowego Wodza."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział IV",
+    "podtytul": "Rada Robotnicza Bratoszyc",
+    "artykuly": [
+     {
+      "nr": "Art. 19.",
+      "tekst": "Rada Robotnicza Bratoszyc jest najwyższym organem ustawodawczym BRLD i zarazem radą stolicy."
+     },
+     {
+      "nr": "Art. 20.",
+      "tekst": "Rada liczy od 3 do 5 członków wybieranych przez obywateli w wyborach powszechnych i tajnych na 4 lata."
+     },
+     {
+      "nr": "Art. 21.",
+      "tekst": "Rada Robotnicza Bratoszyc:",
+      "punkty": [
+       "uchwala i ogłasza ustawy oraz budżet;",
+       "nadaje obywatelstwo;",
+       "wybiera Naczelnego Wodza i sędziów;",
+       "decyduje o wojnie i pokoju na wniosek Naczelnego Wodza;",
+       "wydaje pozwolenia na budowę w Bratoszycach."
+      ]
+     },
+     {
+      "nr": "Art. 22.",
+      "tekst": "Projekt ustawy może złożyć członek Rady, Naczelny Wódz, minister, rada robotnicza, rada chłopska lub grupa co najmniej 5 obywateli."
+     },
+     {
+      "nr": "Art. 23.",
+      "tekst": "Ustawy zapadają zwykłą większością głosów. Wchodzą w życie po 30 dniach od ogłoszenia przez Radę."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział V",
+    "podtytul": "Rady robotnicze, rady chłopskie i ministrowie",
+    "artykuly": [
+     {
+      "nr": "Art. 24.",
+      "tekst": "W miastach poza stolicą władzę lokalną sprawują rady robotnicze, a we wsiach rady chłopskie. Rady te wybierają mieszkańcy."
+     },
+     {
+      "nr": "Art. 25.",
+      "tekst": "Rada robotnicza i rada chłopska zarządzają sprawami swojej miejscowości, dbają o jej drogi, budynki i rozwój oraz wydają pozwolenia na budowę na swoim terenie."
+     },
+     {
+      "nr": "Art. 26.",
+      "tekst": "Ministrów powołuje i odwołuje Naczelny Wódz. Ministrowie odpowiadają przed nim i składają sprawozdania Radzie Robotniczej Bratoszyc."
+     },
+     {
+      "nr": "Art. 27.",
+      "tekst": "Gdzie ustawy mówią o Premierze lub Rządzie BRLD, rozumie się przez to Naczelnego Wodza."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział VI",
+    "podtytul": "Gospodarka i praca",
+    "artykuly": [
+     {
+      "nr": "Art. 28.",
+      "tekst": "Gospodarka BRLD opiera się na własności publicznej, spółdzielczej i prywatnej. Sektory strategiczne pozostają własnością państwa."
+     },
+     {
+      "nr": "Art. 29.",
+      "tekst": "Pracownicy zrzeszają się w syndykatach, które tworzą Konfederację Syndykatów Brocitu. Zakładami pracy zarządzają rady zakładowe wybierane przez załogi."
+     },
+     {
+      "nr": "Art. 30.",
+      "tekst": "BRLD dąży do samodzielności budowlanej. Państwo rozwija własne kombinaty i kopalnie, aby nie zależeć od zagranicznych dostaw materiałów."
+     },
+     {
+      "nr": "Art. 31.",
+      "tekst": "Tydzień pracy wynosi najwyżej 40 godzin. Pracodawca zapewnia bezpieczne warunki pracy."
+     },
+     {
+      "nr": "Art. 32.",
+      "tekst": "Walutą BRLD jest Brocicki Nowy Ceton (BCN)."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział VII",
+    "podtytul": "Budownictwo",
+    "artykuly": [
+     {
+      "nr": "Art. 33.",
+      "tekst": "Na każdą budowę potrzebne jest pozwolenie. W Bratoszycach wydaje je Rada Robotnicza Bratoszyc, w innych miastach właściwa rada robotnicza, a we wsiach właściwa rada chłopska."
+     },
+     {
+      "nr": "Art. 34.",
+      "tekst": "Niszczenie cudzej zabudowy oraz mienia społecznego jest przestępstwem."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział VIII",
+    "podtytul": "Sądy",
+    "artykuly": [
+     {
+      "nr": "Art. 35.",
+      "tekst": "Wymiar sprawiedliwości sprawuje Sąd Najwyższy BRLD. Sędziów wybiera Rada Robotnicza Bratoszyc."
+     },
+     {
+      "nr": "Art. 36.",
+      "tekst": "Sędziowie podlegają tylko prawu. Każdy ma prawo do obrony przed sądem."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział IX",
+    "podtytul": "Obrona i dyplomacja",
+    "artykuly": [
+     {
+      "nr": "Art. 37.",
+      "tekst": "Siły Zbrojne BRLD strzegą granic i bezpieczeństwa państwa. Służba w nich jest dobrowolna."
+     },
+     {
+      "nr": "Art. 38.",
+      "tekst": "BRLD jest państwem neutralnym. Nie przystępuje do sojuszy wojskowych i prowadzi politykę pokoju."
+     },
+     {
+      "nr": "Art. 39.",
+      "tekst": "BRLD utrzymuje stosunki z innymi państwami przez ambasady. Wizy wydają ambasady BRLD na zasadach określonych ustawą."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział X",
+    "podtytul": "Symbole i święta",
+    "artykuly": [
+     {
+      "nr": "Art. 40.",
+      "tekst": "Flagą BRLD jest czerwony płat z białym kołem pośrodku, w którym umieszczony jest betonowóz. Czerwień symbolizuje ruch robotniczy, a betonowóz budownictwo i pracę robotników."
+     },
+     {
+      "nr": "Art. 41.",
+      "tekst": "Godłem BRLD jest czerwony betonowóz w białym kole, otoczony wieńcem w kształcie koła zębatego."
+     },
+     {
+      "nr": "Art. 42.",
+      "tekst": "Hymn BRLD określa ustawa. Językiem urzędowym jest język polski."
+     },
+     {
+      "nr": "Art. 43.",
+      "tekst": "Świętami państwowymi są w szczególności 1 maja — Święto Pracy oraz 5 maja — Dzień Sił Zbrojnych BRLD. Pozostałe dni wolne określa ustawa."
+     }
+    ]
+   },
+   {
+    "tytul": "Rozdział XI",
+    "podtytul": "Przepisy końcowe",
+    "artykuly": [
+     {
+      "nr": "Art. 44.",
+      "tekst": "Konstytucję zmienia Rada Robotnicza Bratoszyc większością 2/3 głosów za zgodą Naczelnego Wodza."
+     },
+     {
+      "nr": "Art. 45.",
+      "tekst": "Dotychczasowe ustawy pozostają w mocy, o ile nie są sprzeczne z Konstytucją. Konstytucja wchodzi w życie z dniem ogłoszenia."
+     }
+    ]
+   }
+  ],
+  "podpis": [
+   "Bratoszyce, dnia 7 grudnia 2026 roku"
+  ]
  }
 }
