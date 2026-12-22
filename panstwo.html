@@ -205,9 +205,6 @@ main{padding-bottom:clamp(36px,5vw,72px)}
   <h2>Galeria</h2>
   <p class="lede" id="gal-opis"></p>
   <div class="gal" id="galeria-box"></div>
-  <h3 class="gal-h" id="gal-ogl-h" hidden>Z ogłoszeń</h3>
-  <div class="gal" id="galeria-ogl"></div>
-  <button type="button" class="gal-wiecej" id="gal-wiecej" hidden>Pokaż wszystkie</button>
 </div></section>
 <dialog class="lb" id="lb" aria-label="Podgląd zdjęcia">
   <figure><img id="lb-img" src="data:," alt=""><figcaption id="lb-pod"></figcaption></figure>
@@ -389,25 +386,25 @@ footer strong{color:#fff;font:700 18px "Pixelify Sans",sans-serif}
     });
   }
 
-  // Galeria: zdjęcia z kanału „galeria” (data/galeria.json) oraz zdjęcia z ogłoszeń w kronice (data/news.json).
+  // Galeria: wyłącznie zdjęcia wrzucone na kanał „galeria” na Discordzie (data/galeria.json).
   function galeria(p) {
     const M3 = d => { const [y, m, dd] = d.split("-"); return `${+dd} ${M[m - 1]} ${y}`; };
     const ok = src => typeof src === "string" && /^obrazy\/[\w.-]+$/.test(src);
-    const pobierz = url => fetch(url, {cache: "no-store"}).then(r => r.ok ? r.json() : {items: []}).catch(() => ({items: []}));
-    return Promise.all([pobierz("data/galeria.json"), pobierz("data/news.json")]).then(([g, n]) => {
+    return fetch("data/galeria.json", {cache: "no-store"}).then(r => r.ok ? r.json() : {items: []}).catch(() => ({items: []})).then(g => {
       const sort = (a, b) => (b.date + (b.time || "")).localeCompare(a.date + (a.time || ""));
-      const wlasne = (g.items || []).filter(e => e.k === p.k).sort(sort)
+      const zdjecia = (g.items || []).filter(e => e.k === p.k).sort(sort)
         .flatMap(e => (e.images || []).filter(ok).map(src => ({src, pod: e.caption || "", data: e.date})));
-      const zOgl = (n.items || []).filter(e => typeof e.k === "string" && e.k.includes(p.k)).sort(sort)
-        .flatMap(e => (e.images || []).filter(ok).map(src => ({src, pod: e.title || (e.text || "").slice(0, 80), data: e.date})));
-      if (!wlasne.length && !zOgl.length) return;
-      const wszystkie = [...wlasne, ...zOgl];
+      if (!zdjecia.length) {
+        $("gal-opis").textContent = `Galeria ${p.miejscownik || p.nazwa} jest jeszcze pusta. Zdjęcia wrzucone przez władze na kanał galerii na Discordzie pojawią się tu same.`;
+        pokaz("galeria", "Galeria");
+        return;
+      }
       const lb = $("lb"); let biez = 0;
       const pokazLb = i => {
-        biez = (i + wszystkie.length) % wszystkie.length;
-        const z = wszystkie[biez];
+        biez = (i + zdjecia.length) % zdjecia.length;
+        const z = zdjecia[biez];
         Object.assign($("lb-img"), {src: z.src, alt: z.pod || "Zdjęcie z galerii"});
-        $("lb-pod").replaceChildren(z.pod, el("small", {}, `${M3(z.data)} · ${biez + 1} z ${wszystkie.length}`));
+        $("lb-pod").replaceChildren(z.pod, el("small", {}, `${M3(z.data)} · ${biez + 1} z ${zdjecia.length}`));
         if (!lb.open) lb.showModal();
       };
       $("lb-prev").onclick = () => pokazLb(biez - 1);
@@ -422,18 +419,8 @@ footer strong{color:#fff;font:700 18px "Pixelify Sans",sans-serif}
         b.addEventListener("click", () => pokazLb(i));
         return b;
       };
-      $("galeria-box").replaceChildren(...wlasne.map((z, i) => kafel(z, i)));
-      const LIMIT = 24, oglKafle = zOgl.map((z, i) => kafel(z, wlasne.length + i));
-      $("galeria-ogl").replaceChildren(...oglKafle.slice(0, LIMIT));
-      if (oglKafle.length > LIMIT) {
-        $("gal-wiecej").hidden = false;
-        $("gal-wiecej").textContent = `Pokaż wszystkie (${oglKafle.length})`;
-        $("gal-wiecej").onclick = () => { $("galeria-ogl").replaceChildren(...oglKafle); $("gal-wiecej").hidden = true; };
-      }
-      $("gal-ogl-h").hidden = !zOgl.length || !wlasne.length;
-      $("gal-opis").textContent = wlasne.length
-        ? `Zdjęcia z ${p.miejscownik || p.nazwa} wrzucane przez władze na kanał galerii na Discordzie, a niżej zdjęcia z ogłoszeń.`
-        : `Zdjęcia z ogłoszeń o ${p.miejscownik || p.nazwa}. Nowe zdjęcia z kanału galerii na Discordzie pojawią się tu same.`;
+      $("galeria-box").replaceChildren(...zdjecia.map(kafel));
+      $("gal-opis").textContent = `Zdjęcia ${p.miejscownik || p.nazwa} wrzucane przez władze na kanał galerii na Discordzie.`;
       pokaz("galeria", "Galeria");
     });
   }
