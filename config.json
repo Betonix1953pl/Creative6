@@ -3,7 +3,7 @@
   "min_znakow": 30,
   "kanaly": {
     "L": { "nazwa": "Ligoria", "kanal_id": "952241019112521878", "autorzy": [] },
-    "A": { "nazwa": "Autaria", "kanal_id": "1503684122910920794", "autorzy": [] },
+    "A": { "nazwa": "Autaria", "kanal_id": "1503684122910920794", "galeria_id": "1585052784422690887", "autorzy": [] },
     "B": { "nazwa": "BRLD",    "kanal_id": "1498310972803383346", "galeria_id": "1584973650191319180",    "autorzy": [] }
   }
 }
