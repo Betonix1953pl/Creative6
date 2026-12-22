@@ -180,6 +180,41 @@ main{padding-bottom:clamp(36px,5vw,72px)}
 </main>
 
 <style>
+.gal-band{padding-bottom:0}
+.gal{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,220px),1fr));gap:14px;max-width:1100px}
+.gal button{display:block;width:100%;padding:0;border:3px solid var(--line);background:var(--card);cursor:zoom-in;text-align:left;font:inherit;color:inherit}
+.gal button:hover{border-color:var(--c)}
+.gal button:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.gal img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
+.gal .pod{display:block;padding:8px 10px;font-size:14px;line-height:1.35}
+.gal .pod small{display:block;color:var(--soft);font-size:12px;margin-top:2px}
+.gal-h{font-size:22px;margin:28px 0 12px}
+.gal-wiecej{margin-top:14px;min-height:44px;padding:8px 16px;font:500 15px Rubik,sans-serif;background:var(--card);color:var(--ink);border:2px solid var(--line);cursor:pointer}
+.gal-wiecej:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.lb{border:0;padding:0;background:transparent;max-width:min(96vw,1200px);max-height:96vh;color:#fff}
+.lb::backdrop{background:#000d}
+.lb figure{margin:0;display:grid;gap:8px;justify-items:center}
+.lb img{max-width:min(96vw,1200px);max-height:80vh;object-fit:contain;display:block}
+.lb figcaption{text-align:center;font-size:15px;max-width:70ch}
+.lb figcaption small{display:block;color:#b7c3d8}
+.lb .nav{display:flex;gap:10px;justify-content:center;margin-top:8px}
+.lb .nav button{min-width:44px;min-height:44px;padding:6px 14px;font:600 16px Rubik,sans-serif;background:#ffffff1f;color:#fff;border:2px solid #ffffff40;cursor:pointer}
+.lb .nav button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+<section class="band sec gal-band" id="galeria" hidden><div class="wrap">
+  <h2>Galeria</h2>
+  <p class="lede" id="gal-opis"></p>
+  <div class="gal" id="galeria-box"></div>
+  <h3 class="gal-h" id="gal-ogl-h" hidden>Z ogłoszeń</h3>
+  <div class="gal" id="galeria-ogl"></div>
+  <button type="button" class="gal-wiecej" id="gal-wiecej" hidden>Pokaż wszystkie</button>
+</div></section>
+<dialog class="lb" id="lb" aria-label="Podgląd zdjęcia">
+  <figure><img id="lb-img" src="data:," alt=""><figcaption id="lb-pod"></figcaption></figure>
+  <div class="nav"><button type="button" id="lb-prev" aria-label="Poprzednie zdjęcie">←</button><button type="button" id="lb-close">Zamknij</button><button type="button" id="lb-next" aria-label="Następne zdjęcie">→</button></div>
+</dialog>
+
+<style>
 .tl-band{background:var(--night);color:#fff}
 .tl-band .lede{color:#b7c3d8}
 .tl-band .lede a{color:#cfe4ff}
@@ -341,7 +376,7 @@ footer strong{color:#fff;font:700 18px "Pixelify Sans",sans-serif}
         pokaz("konstytucja", "Konstytucja");
       }
 
-      return komunikaty(p).then(() => {
+      return galeria(p).then(() => komunikaty(p)).then(() => {
         if (sekcje.length > 1) {
           $("toc").replaceChildren(...sekcje.map(([s, t]) => el("a", {href: `#${s}`}, t)));
           $("toc").hidden = false;
@@ -351,6 +386,55 @@ footer strong{color:#fff;font:700 18px "Pixelify Sans",sans-serif}
     }).catch(() => {
       $("nazwa").textContent = "Nie udało się wczytać danych";
       $("pelna").textContent = "Spróbuj odświeżyć stronę za chwilę.";
+    });
+  }
+
+  // Galeria: zdjęcia z kanału „galeria” (data/galeria.json) oraz zdjęcia z ogłoszeń w kronice (data/news.json).
+  function galeria(p) {
+    const M3 = d => { const [y, m, dd] = d.split("-"); return `${+dd} ${M[m - 1]} ${y}`; };
+    const ok = src => typeof src === "string" && /^obrazy\/[\w.-]+$/.test(src);
+    const pobierz = url => fetch(url, {cache: "no-store"}).then(r => r.ok ? r.json() : {items: []}).catch(() => ({items: []}));
+    return Promise.all([pobierz("data/galeria.json"), pobierz("data/news.json")]).then(([g, n]) => {
+      const sort = (a, b) => (b.date + (b.time || "")).localeCompare(a.date + (a.time || ""));
+      const wlasne = (g.items || []).filter(e => e.k === p.k).sort(sort)
+        .flatMap(e => (e.images || []).filter(ok).map(src => ({src, pod: e.caption || "", data: e.date})));
+      const zOgl = (n.items || []).filter(e => typeof e.k === "string" && e.k.includes(p.k)).sort(sort)
+        .flatMap(e => (e.images || []).filter(ok).map(src => ({src, pod: e.title || (e.text || "").slice(0, 80), data: e.date})));
+      if (!wlasne.length && !zOgl.length) return;
+      const wszystkie = [...wlasne, ...zOgl];
+      const lb = $("lb"); let biez = 0;
+      const pokazLb = i => {
+        biez = (i + wszystkie.length) % wszystkie.length;
+        const z = wszystkie[biez];
+        Object.assign($("lb-img"), {src: z.src, alt: z.pod || "Zdjęcie z galerii"});
+        $("lb-pod").replaceChildren(z.pod, el("small", {}, `${M3(z.data)} · ${biez + 1} z ${wszystkie.length}`));
+        if (!lb.open) lb.showModal();
+      };
+      $("lb-prev").onclick = () => pokazLb(biez - 1);
+      $("lb-next").onclick = () => pokazLb(biez + 1);
+      $("lb-close").onclick = () => lb.close();
+      lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
+      lb.addEventListener("keydown", e => { if (e.key === "ArrowLeft") pokazLb(biez - 1); if (e.key === "ArrowRight") pokazLb(biez + 1); });
+      const kafel = (z, i) => {
+        const b = el("button", {type: "button"},
+          el("img", {src: z.src, alt: z.pod || "Zdjęcie z galerii", loading: "lazy"}),
+          el("span", {class: "pod"}, z.pod, el("small", {}, M3(z.data))));
+        b.addEventListener("click", () => pokazLb(i));
+        return b;
+      };
+      $("galeria-box").replaceChildren(...wlasne.map((z, i) => kafel(z, i)));
+      const LIMIT = 24, oglKafle = zOgl.map((z, i) => kafel(z, wlasne.length + i));
+      $("galeria-ogl").replaceChildren(...oglKafle.slice(0, LIMIT));
+      if (oglKafle.length > LIMIT) {
+        $("gal-wiecej").hidden = false;
+        $("gal-wiecej").textContent = `Pokaż wszystkie (${oglKafle.length})`;
+        $("gal-wiecej").onclick = () => { $("galeria-ogl").replaceChildren(...oglKafle); $("gal-wiecej").hidden = true; };
+      }
+      $("gal-ogl-h").hidden = !zOgl.length || !wlasne.length;
+      $("gal-opis").textContent = wlasne.length
+        ? `Zdjęcia z ${p.miejscownik || p.nazwa} wrzucane przez władze na kanał galerii na Discordzie, a niżej zdjęcia z ogłoszeń.`
+        : `Zdjęcia z ogłoszeń o ${p.miejscownik || p.nazwa}. Nowe zdjęcia z kanału galerii na Discordzie pojawią się tu same.`;
+      pokaz("galeria", "Galeria");
     });
   }
 
