@@ -342,7 +342,7 @@
    "k": "A",
    "date": "2026-08-07",
    "time": "20:21",
-   "title": "Rozpoczęta budowa pierwszej szkoły podstawowej ##",
+   "title": "Rozpoczęta budowa pierwszej szkoły podstawowej",
    "text": "Z dniem 07.08.2026 rozpoczęto budowę pierwszej szkoły podstawowej w Biernie.",
    "images": [
     "obrazy/A-1535352134852288653-0.jpg",
@@ -517,8 +517,8 @@
    "k": "L",
    "date": "2026-06-05",
    "time": "20:33",
-   "title": "Kanał #kanał",
-   "text": "Powstał kanał #kanał, na którym można spisywać historię całego uniwersum państw Minecraftowych, w celu późniejszego użytku, np. do jakiejś wiki, czy nawet muzeum na serwerze.",
+   "title": "Kanał o historii uniwersum",
+   "text": "Powstał kanał, na którym można spisywać historię całego uniwersum państw Minecraftowych, w celu późniejszego użytku, np. do jakiejś wiki, czy nawet muzeum na serwerze.",
    "images": [],
    "src": "discord"
   },
@@ -561,26 +561,15 @@
    "text": "Oddano ostatni fragment linii kolejowej i nową DK2 między Ałuckiem a Złocieniem Małym.",
    "src": "archiwum",
    "images": [
-    "obrazy/L-1505922419158683818-0.jpg"
-   ],
-   "discord_ids": [
-    "1505922419158683818"
-   ]
-  },
-  {
-   "id": "1505611035174895656",
-   "k": "L",
-   "date": "2026-05-17",
-   "time": "18:40",
-   "title": "Koniec remontu DK2, koniec planu przebudowy dróg w gminie Kostonia",
-   "text": "Remont DK2 między Ałuckiem a Złocieniem Małym został ukończony. Ruch na przejściu granicznym z Autarią został wzmożony. Koniec tego remontu oznacza również wykonanie w całości planu przebudowy dróg w gminie Kostonia, pozostał jeszcze tylko fragment linii kolejowej do wykonania tego planu w całym kraju. Na drodze zastosowano odpowiednie oznakowanie oraz ograniczenia prędkości, dlatego podczas przejazdu należy zdecydowanie uważać. Zezwolony jest ruch pojazdów tylko do 8 ton.",
-   "images": [
+    "obrazy/L-1505922419158683818-0.jpg",
     "obrazy/L-1505611035174895656-0.jpg",
     "obrazy/L-1505611035174895656-1.jpg",
-    "obrazy/L-1505611035174895656-2.jpg",
-    "obrazy/L-1505611035174895656-3.jpg"
+    "obrazy/L-1505611035174895656-2.jpg"
    ],
-   "src": "discord"
+   "discord_ids": [
+    "1505922419158683818",
+    "1505611035174895656"
+   ]
   },
   {
    "id": "1505536597259714670",
