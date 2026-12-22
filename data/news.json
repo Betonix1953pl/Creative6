@@ -1,5 +1,5 @@
 {
- "updated": "22.12.2026, 14:20",
+ "updated": "22.12.2026, 14:28",
  "items": [
   {
    "id": "1584712538258542705",
@@ -40,7 +40,17 @@
    "date": "2026-12-11",
    "title": "Traktat Bratoszyce–Bierno",
    "text": "BRLD i Autaria podpisują traktat o przyjaźni, pokoju i współpracy. Strony nie zaatakują się co najmniej do 1 stycznia 2028 r., z możliwością przedłużenia.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/A-1581050846609805433-0.jpg",
+    "obrazy/A-1581050846609805433-1.jpg",
+    "obrazy/A-1581050846609805433-2.jpg",
+    "obrazy/B-1581022216177590333-0.jpg"
+   ],
+   "discord_ids": [
+    "1581050846609805433",
+    "1581022216177590333"
+   ]
   },
   {
    "id": "arch-1",
@@ -48,7 +58,10 @@
    "date": "2026-12-07",
    "title": "Konstytucja BRLD",
    "text": "Ogłoszono Konstytucję Brocickiej Republiki Ludowo-Demokratycznej; obowiązuje od dnia ogłoszenia.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "discord_ids": [
+    "1579442382691106849"
+   ]
   },
   {
    "id": "arch-2",
@@ -56,7 +69,15 @@
    "date": "2026-11-13",
    "title": "Kopalnia „Żwirek”",
    "text": "W Białomsku otwarto okręgową kopalnię odkrywkową, która taśmociągami zasila pobliską betoniarnię.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/B-1570894660459565267-0.jpg",
+    "obrazy/B-1570894660459565267-1.jpg",
+    "obrazy/B-1570894660459565267-2.jpg"
+   ],
+   "discord_ids": [
+    "1570894660459565267"
+   ]
   },
   {
    "id": "arch-3",
@@ -64,7 +85,13 @@
    "date": "2026-11-08",
    "title": "OSP w Rępnie",
    "text": "Przy ul. Kostońskiej powstała druga w kraju jednostka Ochotniczej Straży Pożarnej.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1568983965073801278-0.jpg"
+   ],
+   "discord_ids": [
+    "1568983965073801278"
+   ]
   },
   {
    "id": "arch-4",
@@ -72,7 +99,13 @@
    "date": "2026-11-07",
    "title": "Rocznica Rewolucji Październikowej",
    "text": "BRLD obchodzi 109. rocznicę rewolucji jako święto ruchu robotniczego.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/B-1568756872360632411-0.jpg"
+   ],
+   "discord_ids": [
+    "1568756872360632411"
+   ]
   },
   {
    "id": "arch-5",
@@ -80,7 +113,14 @@
    "date": "2026-11-04",
    "title": "Strefa 30 km/h w Strzemieszycach",
    "text": "Po remoncie ulic Kolejowej i Poprzecznej działa pierwsza w kraju strefa ograniczenia prędkości.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1567487443907780648-0.jpg",
+    "obrazy/L-1567487443907780648-1.jpg"
+   ],
+   "discord_ids": [
+    "1567487443907780648"
+   ]
   },
   {
    "id": "arch-6",
@@ -88,7 +128,15 @@
    "date": "2026-11-03",
    "title": "OptiMed i nowa apteka",
    "text": "Firma Optitex zmienia nazwę na OptiMed i otwiera aptekę przy ul. Wszemira 15 w Biernie.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/A-1567244945742368848-0.jpg",
+    "obrazy/A-1567244945742368848-1.jpg",
+    "obrazy/A-1567244945742368848-2.jpg"
+   ],
+   "discord_ids": [
+    "1567244945742368848"
+   ]
   },
   {
    "id": "arch-7",
@@ -96,7 +144,16 @@
    "date": "2026-11-01",
    "title": "OSP w Biernie",
    "text": "Działalność rozpoczęła jednostka Ochotniczej Straży Pożarnej z trzema stanowiskami garażowymi.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/A-1566551725530161164-0.jpg",
+    "obrazy/A-1566551725530161164-1.jpg",
+    "obrazy/A-1566551725530161164-2.jpg",
+    "obrazy/A-1566551725530161164-3.jpg"
+   ],
+   "discord_ids": [
+    "1566551725530161164"
+   ]
   },
   {
    "id": "arch-8",
@@ -104,7 +161,14 @@
    "date": "2026-10-24",
    "title": "Kombinat „Fundament”",
    "text": "W Białomsku otwarto Okręgowy Kombinat Betonowy, krok ku niezależności od zagranicznych materiałów.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/B-1563595225006473328-0.jpg",
+    "obrazy/B-1563595225006473328-1.jpg"
+   ],
+   "discord_ids": [
+    "1563595225006473328"
+   ]
   },
   {
    "id": "arch-9",
@@ -112,7 +176,15 @@
    "date": "2026-10-24",
    "title": "Tunel kolejowy w Kostonii",
    "text": "Odcinek Kostonia Północ – Kostonia Kostka biegnie teraz tunelem, a stary wiadukt zburzono.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1563643361263620127-0.jpg",
+    "obrazy/L-1563643361263620127-1.jpg",
+    "obrazy/L-1563643361263620127-2.jpg"
+   ],
+   "discord_ids": [
+    "1563643361263620127"
+   ]
   },
   {
    "id": "arch-10",
@@ -120,7 +192,26 @@
    "date": "2026-10-19",
    "title": "Siłownia „Mordownia GYM”",
    "text": "Przy ul. Wszemira 8 w Biernie otwarto pierwszą siłownię w kraju.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/A-1561804419769835752-0.jpg",
+    "obrazy/A-1561804419769835752-1.jpg",
+    "obrazy/A-1561804419769835752-2.jpg",
+    "obrazy/A-1561804419769835752-3.jpg"
+   ],
+   "discord_ids": [
+    "1561804419769835752"
+   ]
+  },
+  {
+   "id": "1559124784443424780",
+   "k": "L",
+   "date": "2026-10-12",
+   "time": "10:45",
+   "title": "Przebudowa linii kolejowej w Kostonii",
+   "text": "Jak poinformowały Koleje Ligorskie:\n> Z dniem 12.10.2026r. rozpoczynamy przebudowę odcinka Kostonia Północ - Kostonia Kostka. Dotychczasowy wiadukt nad al. O. Z. Kierowcowickich zostanie wyburzony, a cały ten odcinek będzie znajdować się w tunelu.\nUłatwi to końcowo pracę maszynistom na tym odcinku, jak i zapewni większy komfort podróży. Lecz póki co powoduje to niestety niemałe utrudnienia takie jak:\n- zawieszenie i zmiany tras KL, zmiany tras linii KPK,\n- objazd al. Ofiar Zbrodni Kierowcowickich ulicami Łączną i 12 lutego (odcinek od Łącznej do wjazdu na parking przy OZK 4 i od 12 lutego do DK2 pozostają otwarte).\nKoleje Ligorskie przepraszają za utrudnienia.",
+   "images": [],
+   "src": "discord"
   },
   {
    "id": "arch-11",
@@ -128,7 +219,31 @@
    "date": "2026-10-04",
    "title": "Przejście graniczne Miszewo–Bierno",
    "text": "Ligoria i Autaria otwierają drugie przejście graniczne, które pozwala ciężarówkom omijać BRLD.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1556393052069953676-0.jpg",
+    "obrazy/L-1556393052069953676-1.jpg",
+    "obrazy/L-1556395059975422014-0.jpg",
+    "obrazy/L-1556395059975422014-1.jpg"
+   ],
+   "discord_ids": [
+    "1556393052069953676",
+    "1556395059975422014",
+    "1556392831277596764"
+   ]
+  },
+  {
+   "id": "1548685304045510717",
+   "k": "L",
+   "date": "2026-09-13",
+   "time": "15:22",
+   "title": "Nowe przejście graniczne z Autarią",
+   "text": "W Miszewie wybudowano nowe przejście graniczne z Autarią. W budynku znajdują się wszystkie potrzebne pomieszczenia, a dla kierowców są do dyspozycji 2 pasy ruchu w obie strony, co umożliwi szybką i bezproblemową kontrolę dokumentów. Przewidywane jest również dobudowanie hali do kontroli ładunków pojazdów ciężarowych. Otwarcie przejścia granicznego nastąpi w momencie otwarcia przejścia po stronie Autarskiej, w Biernie. Po otwarciu, 90% ruchu ciężarowego do Autarii będzie jeździć trasą do tego przejścia przez Rępno (drogą DR102), dzięki czemu również cały ruch tranzytowy do Autarii nie będzie przebiegał już przez BRLD.\nOd dzisiaj również obowiązuje kolejny odcinek z zakazem ruchu dla pojazdów przekraczających łączną wagę 8 ton - na odcinku Złocień Mały (obok szczytu Segen) - Miszewo (skrzyż. z przej. granicznym).",
+   "images": [
+    "obrazy/L-1548685304045510717-0.jpg",
+    "obrazy/L-1548685304045510717-1.jpg"
+   ],
+   "src": "discord"
   },
   {
    "id": "arch-12",
@@ -136,7 +251,23 @@
    "date": "2026-09-11",
    "title": "Zamknięta granica BRLD–Ligoria",
    "text": "Według Ligorii BRLD nie otworzyła przejścia granicznego i je zabarykadowała, nie informując władz Ligorii. Ruch idzie objazdem przez Autarię.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1548009332581601290-0.jpg"
+   ],
+   "discord_ids": [
+    "1548009332581601290"
+   ]
+  },
+  {
+   "id": "1546146360292544634",
+   "k": "L",
+   "date": "2026-09-06",
+   "time": "15:13",
+   "title": "Objazd do Brocitu dobiegł końca",
+   "text": "Otwarto nowo wyremontowane drogi do przejść granicznych ze Złocieniem Dużym jak i Garnkiem w Brocicie. W związku z tym, stara, dotychczasowa trasa jest już przejezdna.",
+   "images": [],
+   "src": "discord"
   },
   {
    "id": "arch-13",
@@ -144,7 +275,15 @@
    "date": "2026-09-06",
    "title": "Koniec remontu dróg w zachodniej BRLD",
    "text": "BRLD otwiera granicę z Autarią i dojazd do Rodzynkowa. Zapowiedziano kolej i wieś Białomsk.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/B-1546145871119257662-0.jpg",
+    "obrazy/B-1546145871119257662-1.jpg",
+    "obrazy/B-1546145871119257662-2.jpg"
+   ],
+   "discord_ids": [
+    "1546145871119257662"
+   ]
   },
   {
    "id": "arch-14",
@@ -152,7 +291,16 @@
    "date": "2026-08-25",
    "title": "Szkoła Podstawowa nr 1 w Biernie",
    "text": "Po 18 dniach budowy otwarto pierwszą szkołę w kraju, im. Krystiana Dobaczewskiego.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/A-1541872408414392421-0.jpg",
+    "obrazy/A-1541872408414392421-1.jpg",
+    "obrazy/A-1541872408414392421-2.jpg",
+    "obrazy/A-1541872408414392421-3.jpg"
+   ],
+   "discord_ids": [
+    "1541872408414392421"
+   ]
   },
   {
    "id": "arch-15",
@@ -160,7 +308,16 @@
    "date": "2026-08-22",
    "title": "Przebudowa w Garnku",
    "text": "Zburzono zbędny wiadukt i skrócono drogę przy przedszkolu.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/A-1540718622031216770-0.jpg",
+    "obrazy/A-1540718622031216770-1.jpg",
+    "obrazy/A-1540718622031216770-2.jpg",
+    "obrazy/A-1540718622031216770-3.jpg"
+   ],
+   "discord_ids": [
+    "1540718622031216770"
+   ]
   },
   {
    "id": "arch-16",
@@ -168,7 +325,30 @@
    "date": "2026-08-16",
    "title": "Pomnik Taczki",
    "text": "Ligoria otwiera w Złocieniu Małym skwer upamiętniający państwo Taczkolandia. BRLD potępia pomnik i rozważa dalsze zamknięcie granicy.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1538556650133397568-0.jpg",
+    "obrazy/L-1538556650133397568-1.jpg",
+    "obrazy/L-1538556650133397568-2.jpg",
+    "obrazy/L-1538556650133397568-3.jpg"
+   ],
+   "discord_ids": [
+    "1538556650133397568",
+    "1538610556033044550"
+   ]
+  },
+  {
+   "id": "1535352134852288653",
+   "k": "A",
+   "date": "2026-08-07",
+   "time": "20:21",
+   "title": "Rozpoczęta budowa pierwszej szkoły podstawowej ##",
+   "text": "Z dniem 07.08.2026 rozpoczęto budowę pierwszej szkoły podstawowej w Biernie.",
+   "images": [
+    "obrazy/A-1535352134852288653-0.jpg",
+    "obrazy/A-1535352134852288653-1.jpg"
+   ],
+   "src": "discord"
   },
   {
    "id": "arch-17",
@@ -176,7 +356,13 @@
    "date": "2026-07-25",
    "title": "Awaria w Akademii Nauk",
    "text": "Podczas prac konserwacyjnych w Brocickiej Akademii Nauk doszło do awarii prądu.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/B-1530341457142222999-0.jpg"
+   ],
+   "discord_ids": [
+    "1530341457142222999"
+   ]
   },
   {
    "id": "arch-18",
@@ -184,7 +370,36 @@
    "date": "2026-07-24",
    "title": "Stacja benzynowa w Biernie",
    "text": "W stolicy powstała kolejna stacja paliw.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/A-1530254235776848098-0.jpg",
+    "obrazy/A-1530254235776848098-1.jpg"
+   ],
+   "discord_ids": [
+    "1530254235776848098"
+   ]
+  },
+  {
+   "id": "1529871165491773662",
+   "k": "L",
+   "date": "2026-07-23",
+   "time": "17:21",
+   "title": "Mały remont DR101",
+   "text": "Dokonano wygładzenia zakrętu na krótkim odcinku DR101 w Wódce. Był to ostatni taki niebezpiecznie ostry zakręt zachowany po planie przebudowy dróg, z powodu tego, że dawniej w jego miejscu istniało skrzyżowanie.",
+   "images": [
+    "obrazy/L-1529871165491773662-0.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1529841775907176648",
+   "k": "L",
+   "date": "2026-07-23",
+   "time": "15:25",
+   "title": "Brak dojazdu do Brocitu",
+   "text": "Przez remonty dróg w BRLD nie ma aktualnie dojazdu do Brocitu (poza Rodzynkowem) przez przejście graniczne w Złocieniu Dużym. Objazd do Bratoszyc to:\nZłocień Duży - Ałucko (przejście graniczne z Autarią) - Garnek - Bierno (przejście graniczne z BRLD) - Bratoszyce",
+   "images": [],
+   "src": "discord"
   },
   {
    "id": "arch-19",
@@ -192,7 +407,16 @@
    "date": "2026-07-20",
    "title": "Urząd Gminy w Rępnie",
    "text": "Otwarto pierwszy budynek gminy Rępno, początek jej rozbudowy.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1528754803415584788-0.jpg",
+    "obrazy/L-1528754803415584788-1.jpg",
+    "obrazy/L-1528754803415584788-2.jpg",
+    "obrazy/L-1528754803415584788-3.jpg"
+   ],
+   "discord_ids": [
+    "1528754803415584788"
+   ]
   },
   {
    "id": "arch-20",
@@ -200,7 +424,16 @@
    "date": "2026-07-20",
    "title": "Pierwsza przychodnia",
    "text": "W Biernie przy ul. Wszemira otwarto pierwszą przychodnię w kraju.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/A-1528761136319828050-0.jpg",
+    "obrazy/A-1528761136319828050-1.jpg",
+    "obrazy/A-1528761136319828050-2.jpg",
+    "obrazy/A-1528761136319828050-3.jpg"
+   ],
+   "discord_ids": [
+    "1528761136319828050"
+   ]
   },
   {
    "id": "arch-21",
@@ -208,7 +441,15 @@
    "date": "2026-07-06",
    "title": "Szpital w Bratoszycach",
    "text": "Nowy szpital zapewnia podstawową opiekę, diagnostykę i pomoc w nagłych przypadkach.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/B-1523758249365606451-0.jpg",
+    "obrazy/B-1523758249365606451-1.jpg",
+    "obrazy/B-1523758249365606451-2.jpg"
+   ],
+   "discord_ids": [
+    "1523758249365606451"
+   ]
   },
   {
    "id": "arch-22",
@@ -216,7 +457,16 @@
    "date": "2026-06-24",
    "title": "Nowy odcinek DK2",
    "text": "DK2 wydłużono o ok. 500 m do węzła przy ul. Celulozowej; wiadukt przygotowano pod przyszłą kolej do Brocitu.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1519406247974277212-0.jpg",
+    "obrazy/L-1519406247974277212-1.jpg",
+    "obrazy/L-1519406247974277212-2.jpg",
+    "obrazy/L-1519406247974277212-3.jpg"
+   ],
+   "discord_ids": [
+    "1519406247974277212"
+   ]
   },
   {
    "id": "arch-23",
@@ -224,7 +474,14 @@
    "date": "2026-06-22",
    "title": "Park w Biernie",
    "text": "Przy ul. Wszemira otwarto nowy park.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/A-1518632951368122600-0.jpg",
+    "obrazy/A-1518632951368122600-1.jpg"
+   ],
+   "discord_ids": [
+    "1518632951368122600"
+   ]
   },
   {
    "id": "arch-24",
@@ -232,7 +489,38 @@
    "date": "2026-06-18",
    "title": "Droga DR102",
    "text": "Otwarto drogę z Magikowic przez Piaski, Rępno, Miszewo, Złocień Mały i Ałucko do Złocienia Dużego.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1517143503245938698-0.jpg",
+    "obrazy/L-1517143503245938698-1.jpg",
+    "obrazy/L-1517143503245938698-2.jpg",
+    "obrazy/L-1517143503245938698-3.jpg"
+   ],
+   "discord_ids": [
+    "1517143503245938698"
+   ]
+  },
+  {
+   "id": "1516826830324236318",
+   "k": "L",
+   "date": "2026-06-17",
+   "time": "17:28",
+   "title": "Remont ul. Mielnej w Strzemieszycach",
+   "text": "W Strzemieszycach dokonano remontu fragmentu ul. Mielnej. Wykonano poszerzenie drogi, położenie chodnika na całej długości fragmentu, postawienie nowych lamp i utworzenie 5 miejsc parkingowych. Przygotowano również skrzyżowanie do przyszłej nowej ulicy.",
+   "images": [
+    "obrazy/L-1516826830324236318-0.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1512524689056989305",
+   "k": "L",
+   "date": "2026-06-05",
+   "time": "20:33",
+   "title": "Kanał #kanał",
+   "text": "Powstał kanał #kanał, na którym można spisywać historię całego uniwersum państw Minecraftowych, w celu późniejszego użytku, np. do jakiejś wiki, czy nawet muzeum na serwerze.",
+   "images": [],
+   "src": "discord"
   },
   {
    "id": "arch-25",
@@ -240,7 +528,16 @@
    "date": "2026-06-05",
    "title": "Szkoła Podstawowa nr 1",
    "text": "Przy al. Donalda Tuska 7 w Bratoszycach otwarto szkołę im. Czwartka Kościckiego.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/B-1512575534452838602-0.jpg",
+    "obrazy/B-1512575534452838602-1.jpg",
+    "obrazy/B-1512575534452838602-2.jpg",
+    "obrazy/B-1512575534452838602-3.jpg"
+   ],
+   "discord_ids": [
+    "1512575534452838602"
+   ]
   },
   {
    "id": "arch-26",
@@ -248,7 +545,13 @@
    "date": "2026-05-21",
    "title": "Wódka powiększa się",
    "text": "Zachodnia część Piasków trafia do Wódki; gmina Magikowice zyskuje 35 mieszkańców.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1507108687842377759-0.jpg"
+   ],
+   "discord_ids": [
+    "1507108687842377759"
+   ]
   },
   {
    "id": "arch-27",
@@ -256,7 +559,38 @@
    "date": "2026-05-18",
    "title": "Koniec krajowego planu przebudowy",
    "text": "Oddano ostatni fragment linii kolejowej i nową DK2 między Ałuckiem a Złocieniem Małym.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1505922419158683818-0.jpg"
+   ],
+   "discord_ids": [
+    "1505922419158683818"
+   ]
+  },
+  {
+   "id": "1505611035174895656",
+   "k": "L",
+   "date": "2026-05-17",
+   "time": "18:40",
+   "title": "Koniec remontu DK2, koniec planu przebudowy dróg w gminie Kostonia",
+   "text": "Remont DK2 między Ałuckiem a Złocieniem Małym został ukończony. Ruch na przejściu granicznym z Autarią został wzmożony. Koniec tego remontu oznacza również wykonanie w całości planu przebudowy dróg w gminie Kostonia, pozostał jeszcze tylko fragment linii kolejowej do wykonania tego planu w całym kraju. Na drodze zastosowano odpowiednie oznakowanie oraz ograniczenia prędkości, dlatego podczas przejazdu należy zdecydowanie uważać. Zezwolony jest ruch pojazdów tylko do 8 ton.",
+   "images": [
+    "obrazy/L-1505611035174895656-0.jpg",
+    "obrazy/L-1505611035174895656-1.jpg",
+    "obrazy/L-1505611035174895656-2.jpg",
+    "obrazy/L-1505611035174895656-3.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1505536597259714670",
+   "k": "L",
+   "date": "2026-05-17",
+   "time": "13:44",
+   "title": "Dalszy ciąg remontu",
+   "text": "Skrzyżowanie ulic Strzemieszyckiej i Kostońskiej w Ałucku również zostało zamknięte. Droga DR101 jest przejezdna tylko do tego skrzyżowania, więc do Brocitu dojechać można tylko DK2.",
+   "images": [],
+   "src": "discord"
   },
   {
    "id": "arch-28",
@@ -264,7 +598,32 @@
    "date": "2026-05-17",
    "title": "Ambasady w Bratoszycach i Biernie",
    "text": "Otwarto Ambasadę Autarii w Bratoszycach i Ambasadę BRLD w Biernie, z brocicką kawiarnią. BRLD zapowiada pakiet ustaw.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/A-1505510967445028954-0.jpg",
+    "obrazy/A-1505510967445028954-1.jpg",
+    "obrazy/B-1505557960015876180-0.jpg",
+    "obrazy/B-1505557960015876180-1.jpg"
+   ],
+   "discord_ids": [
+    "1505510967445028954",
+    "1505557960015876180",
+    "1505571722328539406",
+    "1505664630532341863"
+   ]
+  },
+  {
+   "id": "1505242873598050305",
+   "k": "L",
+   "date": "2026-05-16",
+   "time": "18:17",
+   "title": "Remont DK2",
+   "text": "Z powodu kompletnej przebudowy DK2 między Ałuckiem a Złocieniem Małym droga zostaje zamknięta. Z tego również powodu przejście graniczne na granicy z Autarią w Złocieniu Małym również zostaje zamknięte, a pojazdy które spróbują przekroczyć granicę zostaną zawrócone do Autarii. Oto trasa objazdu do Autarii:\nZłocień Duży (DR101) - Przejście graniczne Złocień Duży-Rodzynkowo (BRLD) - Rodzynkowo (BRLD) - Przejście graniczne Rodzynkowo-Garnek (Autaria) - Garnek (Autaria).\nWarto również wspomnieć, iż przez nowo wybudowaną drogę nie będą mogły przejeżdzać pojazdy ciężarowe, więc cały ruch tranzytowy do Autarii tymczasowo i tak zostaje skierowany przez Brocit, do czasu wybudowania drogi przez gminę Rępno.\nPrzepraszamy za utrudnienia!",
+   "images": [
+    "obrazy/L-1505242873598050305-0.jpg",
+    "obrazy/L-1505242873598050305-1.jpg"
+   ],
+   "src": "discord"
   },
   {
    "id": "arch-29",
@@ -272,7 +631,14 @@
    "date": "2026-05-13",
    "title": "Ambasada Ligorii w Biernie",
    "text": "Ligoria przenosi ambasadę z Garnka do nowej stolicy Autarii.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1504216621240029244-0.jpg",
+    "obrazy/L-1504216621240029244-1.jpg"
+   ],
+   "discord_ids": [
+    "1504216621240029244"
+   ]
   },
   {
    "id": "arch-30",
@@ -280,7 +646,30 @@
    "date": "2026-05-11",
    "title": "Zasypanie rzeki Strzemieszyckiej",
    "text": "Seria przebudów dróg i torów wokół Strzemieszyc; jezioro przystosowano na kąpielisko.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1503413739142250638-0.jpg",
+    "obrazy/L-1503413739142250638-1.jpg",
+    "obrazy/L-1503413739142250638-2.jpg",
+    "obrazy/L-1503413739142250638-3.jpg"
+   ],
+   "discord_ids": [
+    "1503413739142250638"
+   ]
+  },
+  {
+   "id": "1499720236667244554",
+   "k": "L",
+   "date": "2026-05-01",
+   "time": "12:32",
+   "title": "Ciąg dalszy przebudów",
+   "text": "Już bliżej niż dalej końca przebudów DK2 i DR101! Przebudowano jedne z najważniejszych fragmentów (głównie DK2), w tym najgorszy między Złocieniem Dużym a Ałuckiem. Kolejne przebudowy będą:\n- w Strzemieszycach-Kolonia (DR101)\n- w Ałucku (DK2).\nW związku z tym, na czas przebudowy ostatniego fragmentu DK2 (póki co bez podanej daty) droga do Autarii wraz z przejściem granicznym zostanie zamknięta na dłuższy czas. Przepraszamy za utrudnienia!",
+   "images": [
+    "obrazy/L-1499720236667244554-0.jpg",
+    "obrazy/L-1499720236667244554-1.jpg",
+    "obrazy/L-1499720236667244554-2.jpg"
+   ],
+   "src": "discord"
   },
   {
    "id": "arch-31",
@@ -288,7 +677,13 @@
    "date": "2026-05-01",
    "title": "Święto Pracy",
    "text": "Życzenia dla ludzi pracy z okazji Międzynarodowego Dnia Pracy.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/B-1499722815518146620-0.jpg"
+   ],
+   "discord_ids": [
+    "1499722815518146620"
+   ]
   },
   {
    "id": "arch-32",
@@ -296,7 +691,10 @@
    "date": "2026-04-28",
    "title": "LT Brocit S.A.",
    "text": "Do Brocitu wprowadzono spółkę LT Brocit S.A.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "discord_ids": [
+    "1498758124339855472"
+   ]
   },
   {
    "id": "arch-33",
@@ -304,7 +702,25 @@
    "date": "2026-04-28",
    "title": "Sieć komórkowa Eleecom",
    "text": "Ligorska Telekomunikacja uruchamia pierwsze maszty w Kostonii i Ałucku; planuje wejście do Autarii i Brocitu.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1498775313285386422-0.jpg"
+   ],
+   "discord_ids": [
+    "1498775313285386422"
+   ]
+  },
+  {
+   "id": "1498414559625609266",
+   "k": "L",
+   "date": "2026-04-27",
+   "time": "22:04",
+   "title": "Koniec remontów w Kostonii",
+   "text": "Ulica Łączna (daw. 12 lutego) została przebudowana już w całości. Zostały również pozmieniane adresy budynków na okolicznych ulicach - Łączna, 12 lutego i al. Ofiar Zbrodni Kierowcowickich.",
+   "images": [
+    "obrazy/L-1498414559625609266-0.jpg"
+   ],
+   "src": "discord"
   },
   {
    "id": "arch-34",
@@ -320,7 +736,44 @@
    "date": "2026-04-26",
    "title": "BP i Hupix w Kostonii",
    "text": "Na ul. Celulozowej otwarto stację BP i dyskont brocickiej firmy Hupix. Gmina Magikowice kończy przebudowę dróg.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1497968144764108830-0.jpg",
+    "obrazy/L-1497968144764108830-1.jpg",
+    "obrazy/L-1497968144764108830-2.jpg",
+    "obrazy/L-1498000794002264227-0.jpg"
+   ],
+   "discord_ids": [
+    "1497968144764108830",
+    "1498000794002264227",
+    "1498034060843552898"
+   ]
+  },
+  {
+   "id": "1496473675522768898",
+   "k": "L",
+   "date": "2026-04-22",
+   "time": "13:32",
+   "title": "Nowy fragment ul. Wajdy w Magikowicach",
+   "text": "W Magikowicach (i Wódce) została ukończona budowa ul. Wajdy w całości. Kończy się ona przy wjeździe do wsi Wódka, na skrzyżowaniu z DK1. Między ul. Wajdy a torami kolejowymi planowana jest budowa małej zajezdni kolejowej, reszta terenu zagospodarowana zostanie prawdopodobnie jako budynki mieszkalne.",
+   "images": [
+    "obrazy/L-1496473675522768898-0.jpg",
+    "obrazy/L-1496473675522768898-1.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1492564187225002115",
+   "k": "L",
+   "date": "2026-04-11",
+   "time": "18:37",
+   "title": "Zmiany organizacji ruchu w Magikowicach",
+   "text": "Wykonany został remont DK1 w Magikowicach dzięki któremu usunięto wiadukt, utworzono na jej końcu skrzyżowanie ulic Staromiejskiej, Wajdy i nienazwanej jeszcze zamkniętej ulicy. Również ulica Szpitalna została skrócona i została zmieniona organizacja ruchu na skrzyżowaniu Krzywej i Szpitalnej, ponieważ odwrócono pierwszeństwo.",
+   "images": [
+    "obrazy/L-1492564187225002115-0.jpg",
+    "obrazy/L-1492564187225002115-1.jpg"
+   ],
+   "src": "discord"
   },
   {
    "id": "arch-36",
@@ -328,7 +781,16 @@
    "date": "2026-04-10",
    "title": "Szkoła Podstawowa nr 1 w Kostonii",
    "text": "Otwarto szkołę im. Konrada Kołodziejczaka z 20 salami i salą gimnastyczną.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1492203495904907425-0.jpg",
+    "obrazy/L-1492203495904907425-1.jpg",
+    "obrazy/L-1492203495904907425-2.jpg",
+    "obrazy/L-1492203495904907425-3.jpg"
+   ],
+   "discord_ids": [
+    "1492203495904907425"
+   ]
   },
   {
    "id": "arch-37",
@@ -352,7 +814,17 @@
    "date": "2026-02-04",
    "title": "Remonty w Kostonii i Wódce",
    "text": "Przebudowa DK1 przy przychodni i łagodniejszy zakręt torów w Wódce.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1468382992937259061-0.jpg",
+    "obrazy/L-1468382992937259061-1.jpg",
+    "obrazy/L-1468613376379719721-0.jpg",
+    "obrazy/L-1468613376379719721-1.jpg"
+   ],
+   "discord_ids": [
+    "1468382992937259061",
+    "1468613376379719721"
+   ]
   },
   {
    "id": "arch-40",
@@ -368,7 +840,14 @@
    "date": "2026-01-31",
    "title": "Powrót do budowy",
    "text": "Przebudowa ul. 12 lutego i stacji Kostonia Kostka, która trafia do tunelu.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1467276720125116448-0.jpg",
+    "obrazy/L-1467276720125116448-1.jpg"
+   ],
+   "discord_ids": [
+    "1467276720125116448"
+   ]
   },
   {
    "id": "arch-42",
@@ -376,7 +855,10 @@
    "date": "2025-01-14",
    "title": "Koniec poprzedniego serwera",
    "text": "Prezydent Ligorii ogłasza koniec nieaktywnego od wakacji 2024 serwera i dziękuje sąsiadom.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "discord_ids": [
+    "1328508011135897682"
+   ]
   },
   {
    "id": "arch-43",
@@ -384,7 +866,11 @@
    "date": "2024-05-05",
    "title": "Atak III RK",
    "text": "Ligoria wprowadza stan wojenny po ataku III Republiki Kierowcowic. Tego samego dnia ogłasza koniec walk; zniszczone mosty i lotnisko odbudowano.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "discord_ids": [
+    "1236622145786871861",
+    "1236632144642576394"
+   ]
   },
   {
    "id": "arch-44",
@@ -392,7 +878,38 @@
    "date": "2024-04-27",
    "title": "Siedziba MSZ",
    "text": "W Kostonii, w budynku dawnej ambasady III RK, otwarto Ministerstwo Spraw Zagranicznych.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1233830359481847928-0.jpg",
+    "obrazy/L-1233830359481847928-1.jpg"
+   ],
+   "discord_ids": [
+    "1233830359481847928"
+   ]
+  },
+  {
+   "id": "1228052514222506055",
+   "k": "L",
+   "date": "2024-04-11",
+   "time": "20:42",
+   "title": "Pierwsza stacja BP",
+   "text": "W Złocieniu Małym na miejscu dawnej stacji Floel powstała pierwsza stacja paliw BP. Została ona już otwarta o 20:40. Tankować mogą na niej zwykłe samochody jak i autobusy czy ciężarówki. Posiada ona również parking dla samochodów osobowych.",
+   "images": [
+    "obrazy/L-1228052514222506055-0.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1226828319270371351",
+   "k": "L",
+   "date": "2024-04-08",
+   "time": "11:37",
+   "title": "Drugi Shell w Kostonii",
+   "text": "Pod adresem Magikowicka 2 (dawny Floel) powstała druga już stacja paliw Shell. Otwarcie jej będzie dziś o godz. 12:00. Jest to pierwsza stacja na której tankować i parkować mogą ciężarówki.",
+   "images": [
+    "obrazy/L-1226828319270371351-0.jpg"
+   ],
+   "src": "discord"
   },
   {
    "id": "arch-45",
@@ -400,7 +917,43 @@
    "date": "2024-04-06",
    "title": "Krótki stan wojenny",
    "text": "Po zagrożeniu ze strony III RK wprowadzono stan wojenny, odwołany jeszcze tego samego wieczoru.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "discord_ids": [
+    "1226261789944320000",
+    "1226280201684516956"
+   ]
+  },
+  {
+   "id": "1221439886364512328",
+   "k": "L",
+   "date": "2024-03-24",
+   "time": "13:46",
+   "title": "Zakończenie przebudowy mostu",
+   "text": "Po ukończeniu przebudowy mostu pomiędzy stacjami Kostonia Północ i Strzemieszyce Centrum pociągi Line i Regional wracają na swoje dotychczasowe trasy.",
+   "images": [
+    "obrazy/L-1221439886364512328-0.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1221103529171882094",
+   "k": "L",
+   "date": "2024-03-23",
+   "time": "15:29",
+   "title": "Koniec objazdu drogowego w Strzemieszycach",
+   "text": "Z powodu ukończenia przebudowy wiaduktu na przejazd kolejowy na ul. Wojewódzkiej ruch drogowy na tym fragmencie został wzmożony.",
+   "images": [],
+   "src": "discord"
+  },
+  {
+   "id": "1221090541165608960",
+   "k": "L",
+   "date": "2024-03-23",
+   "time": "14:37",
+   "title": "Remontów ciąg dalszy",
+   "text": "Mimo tego, że bardziej związane z koleją, to kierowcom też utrudnią przejazd przez Strzemieszyce. A mianowicie:\n- Zamknięty odcinek kolejowy pomiędzy stacjami Kostonia Północ i Strzemieszyce (w tym zamknięta stacja Strzemieszyce Centrum) z powodu remontu mostu;\n- Zamknięty fragment ul. Wojewódzkiej w Strzemieszycach (pomiędzy ul. Kolejową i Mielną) z powodu usunięcia wiaduktu i zastąpienia go przejazdem kolejowym.\nAby dowiedzieć się o zmianach w rozkładach KL, zapraszamy tutaj -> #kanał.",
+   "images": [],
+   "src": "discord"
   },
   {
    "id": "arch-46",
@@ -408,7 +961,20 @@
    "date": "2024-03-19",
    "title": "Ponad 1000 mieszkańców",
    "text": "Ligoria liczy 1154 mieszkańców.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "discord_ids": [
+    "1219712658459070664"
+   ]
+  },
+  {
+   "id": "1218139527231701103",
+   "k": "L",
+   "date": "2024-03-15",
+   "time": "11:11",
+   "title": "Przyłączenie ul. Rzecznej do ul. 12 lutego",
+   "text": "W Kostonii, po zmianie układu ruchu przy straży ul. Rzeczna zostaje przyłączona do ul. 12 lutego.",
+   "images": [],
+   "src": "discord"
   },
   {
    "id": "arch-47",
@@ -416,7 +982,61 @@
    "date": "2024-03-03",
    "title": "Pakt obronny trzech państw",
    "text": "W Bratoszycach Ligoria, Brocit i Autaria podpisują pakt gwarantujący sobie nawzajem niepodległość.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1213924709281038420-0.jpg"
+   ],
+   "discord_ids": [
+    "1213924709281038420"
+   ]
+  },
+  {
+   "id": "1213430132060983306",
+   "k": "L",
+   "date": "2024-03-02",
+   "time": "11:18",
+   "title": "Awaria serwera",
+   "text": "Przez wpisanie przeze mnie złej komendy, serwer zostaje zamknięty, a świat zostaje cofnięty do 01.03.2024, godz. 18:00.",
+   "images": [],
+   "src": "discord"
+  },
+  {
+   "id": "1213231535944237076",
+   "k": "L",
+   "date": "2024-03-01",
+   "time": "22:08",
+   "title": "Remont Kostońskiej przychodni",
+   "text": "Przychodnia lekarska w Kostonii (Rzeczna 2) przeszła remont. Poprzedni budynek był zbyt mały na przychodnię, więc został powiększony i dodane zostało piętro. Jest tam 5 standardowych gabinetów lekarskich, okulista, możliwość poboru krwi w laboratorium i szczepień.",
+   "images": [
+    "obrazy/L-1213231535944237076-0.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1211733765773066272",
+   "k": "L",
+   "date": "2024-02-26",
+   "time": "18:57",
+   "title": "Przedszkole w Kostonii",
+   "text": "Pod adresem 12 lutego 7a powstało pierwsze przedszkole w stolicy - Miejskie Przedszkole nr 1. Poniżej zdjęcia:",
+   "images": [
+    "obrazy/L-1211733765773066272-0.jpg",
+    "obrazy/L-1211733765773066272-1.jpg",
+    "obrazy/L-1211733765773066272-2.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1210952586824384562",
+   "k": "L",
+   "date": "2024-02-24",
+   "time": "15:13",
+   "title": "Powstaje LUP",
+   "text": "Z dniem dzisiejszym podpisana została ustawa o utworzeniu Ligorskiego Urzędu Pocztowego S.A. z siedzibą w Kostonii. Jest to sieć państwowych placówek pocztowych. Pierwsza placówka została już otwarta w stolicy - na os. Nadbrzeżnym, pod adresem al. Of. Zbr. Kierowcowickich 4.",
+   "images": [
+    "obrazy/L-1210952586824384562-0.jpg"
+   ],
+   "src": "discord"
   },
   {
    "id": "arch-48",
@@ -424,7 +1044,15 @@
    "date": "2024-02-21",
    "title": "Galeria River",
    "text": "W Kostonii otwarto pierwsze centrum handlowe w kraju.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1209925012702896128-0.jpg",
+    "obrazy/L-1209925012702896128-1.jpg",
+    "obrazy/L-1209925012702896128-2.jpg"
+   ],
+   "discord_ids": [
+    "1209925012702896128"
+   ]
   },
   {
    "id": "arch-49",
@@ -432,7 +1060,30 @@
    "date": "2024-02-18",
    "title": "Ambasady i porozumienie graniczne",
    "text": "Ligoria otwiera ambasady w Garnku i Bratoszycach. Prezydenci Brocitu i Ligorii zawierają w Magikowicach porozumienie o płocie granicznym.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1208746000122904637-0.jpg",
+    "obrazy/L-1208746000122904637-1.jpg",
+    "obrazy/L-1208798932575059979-0.jpg",
+    "obrazy/L-1208798932575059979-1.jpg"
+   ],
+   "discord_ids": [
+    "1208746000122904637",
+    "1208760684737728552",
+    "1208762678139420692",
+    "1208798932575059979",
+    "1208832105178464307"
+   ]
+  },
+  {
+   "id": "1208534252870959194",
+   "k": "L",
+   "date": "2024-02-17",
+   "time": "23:03",
+   "title": "Budowa Galerii River zakończona",
+   "text": "Dzisiaj, 17 lutego 2024r., budowa pierwszego centrum handlowego w państwie została zakończona. Otwarcie będzie miało miejsce 21 lutego 2024r.",
+   "images": [],
+   "src": "discord"
   },
   {
    "id": "arch-50",
@@ -440,7 +1091,14 @@
    "date": "2024-02-15",
    "title": "Przejście graniczne z Autarią",
    "text": "W Złocieniu Małym powstało pierwsze, bezwizowe przejście graniczne Ligorii z Autarią.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1207794585162489958-0.jpg",
+    "obrazy/L-1207794585162489958-1.jpg"
+   ],
+   "discord_ids": [
+    "1207794585162489958"
+   ]
   },
   {
    "id": "arch-51",
@@ -448,7 +1106,62 @@
    "date": "2024-02-12",
    "title": "Święto Niepodległości Ligorii",
    "text": "Życzenia z okazji święta nadesłali prezydenci III RK i Brocitu.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "discord_ids": [
+    "1206615236077953024",
+    "1206635554557530172"
+   ],
+   "images": [
+    "obrazy/L-1206635554557530172-0.jpg",
+    "obrazy/L-1206635554557530172-1.jpg"
+   ]
+  },
+  {
+   "id": "1199316672591429735",
+   "k": "L",
+   "date": "2024-01-23",
+   "time": "12:36",
+   "title": "Budowa pierwszego centrum handlowego",
+   "text": "W Kostonii, pod adresem 12 lutego 8, wczoraj rozpoczęła się budowa pierwszego w mieście (jak i państwie) centrum handlowego. Wiemy już, że jego nazwą będzie \"Galeria River\". Planowane otwarcie będzie 21 lutego 2024r.",
+   "images": [],
+   "src": "discord"
+  },
+  {
+   "id": "1198938760012894258",
+   "k": "L",
+   "date": "2024-01-22",
+   "time": "11:34",
+   "title": "Reszta nowych kiosków",
+   "text": "W Magikowicach na placu Jana Pata II i w Strzemieszycach na ul. Wojewódzkiej powstały dwa kolejne kioski marki \"Wnęka\". Tym samym ukończono początkowe plany na rozwój marki.",
+   "images": [
+    "obrazy/L-1198938760012894258-0.jpg",
+    "obrazy/L-1198938760012894258-1.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1198725879547822270",
+   "k": "L",
+   "date": "2024-01-21",
+   "time": "21:28",
+   "title": "Nowy kiosk",
+   "text": "Powstał pierwszy kiosk marki \"Wnęka\". Mieści się on na ulicy 12 lutego, przy stacji paliw Shell. W najbliższej przyszłości powstaną jeszcze dwa takie kioski - w Magikowicach i Strzemieszycach.",
+   "images": [
+    "obrazy/L-1198725879547822270-0.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1198600286260973648",
+   "k": "L",
+   "date": "2024-01-21",
+   "time": "13:09",
+   "title": "Święto Niepodległości Republiki Brocitu",
+   "text": "W dniu dzisiejszym (21.01) w Brocicie mają miejsce obchody tamtejszego Święta Niepodległości. Oto życzenia ode mnie, prezydenta R. Ligorii:\n> W imieniu całej Republiki Ligorii składam życzenia wam, brociczanom i prezydentowi Republiki Brocitu. Życzę wam, aby nasze relacje kierowały się tylko ku górze, i gratuluję wam tak długiej wytrwałości i świetnego rozwoju. Oby tak dalej, trzeba myśleć o przyszłości!",
+   "images": [
+    "obrazy/L-1198600286260973648-0.jpg"
+   ],
+   "src": "discord"
   },
   {
    "id": "arch-52",
@@ -456,7 +1169,56 @@
    "date": "2024-01-06",
    "title": "Rozmowy w Kierowcowicach",
    "text": "Brocit i Ligoria rozmawiają z III RK i Kolegolandią o odnowieniu stosunków i nieuznawaniu II Republiki Zabidy.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "discord_ids": [
+    "1193311444956094565",
+    "1193311883407655044"
+   ],
+   "images": [
+    "obrazy/L-1193311883407655044-0.jpg"
+   ]
+  },
+  {
+   "id": "1191155878385164351",
+   "k": "L",
+   "date": "2024-01-01",
+   "time": "00:08",
+   "title": "Życzenia noworoczne",
+   "text": "Z okazji nowego roku prezydent R. Ligorii życzy wam, naszym i zza granicy udanego nowego roku. W 2023 roku nie udało się przygotować imprezy ani świątecznej, ani noworocznej, ale mam nadzieję, że w następnym roku już uda się to załatwić. Z pewnością w nowym roku będzie dużo nowości, więc zachęcam do oczekiwania na nie. Dziękuję, że wy, jako mieszkańcy Ligorii ufacie mi, jak i sobie nawzajem.",
+   "images": [],
+   "src": "discord"
+  },
+  {
+   "id": "1188581921689698437",
+   "k": "L",
+   "date": "2023-12-24",
+   "time": "21:40",
+   "title": "Życzenia na święta",
+   "text": "Wesołych świąt! Życzy prezydent R. Ligorii @Acux6",
+   "images": [],
+   "src": "discord"
+  },
+  {
+   "id": "1185178783423143987",
+   "k": "L",
+   "date": "2023-12-15",
+   "time": "12:17",
+   "title": "Zmiana regulaminu",
+   "text": "Do regulaminu serwera Minecraft doszło parę poprawek. Prosimy o zapoznanie się ze zmianami na #kanał.",
+   "images": [],
+   "src": "discord"
+  },
+  {
+   "id": "1183052413691756585",
+   "k": "L",
+   "date": "2023-12-09",
+   "time": "15:27",
+   "title": "Remont ulicy Rzecznej",
+   "text": "Zakończył się remont ulicy Rzecznej. Teraz już nie jest ta droga taka dziurawa 😅",
+   "images": [
+    "obrazy/L-1183052413691756585-0.jpg"
+   ],
+   "src": "discord"
   },
   {
    "id": "arch-53",
@@ -464,7 +1226,15 @@
    "date": "2023-12-03",
    "title": "Pakt o nieagresji Ligoria–Brocit",
    "text": "Podpisany w Strzemieszycach pakt obowiązywał do 3 grudnia 2024 r.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "discord_ids": [
+    "1180912220708802661",
+    "1180942981855981739",
+    "1180943004454883399"
+   ],
+   "images": [
+    "obrazy/L-1180943004454883399-0.jpg"
+   ]
   },
   {
    "id": "arch-54",
@@ -472,7 +1242,10 @@
    "date": "2023-11-30",
    "title": "Nowy ustrój",
    "text": "Ligoria przyjmuje „demokrację dyktatorską”: obywatele wybierają prezydenta, który rządzi bez rządu.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "discord_ids": [
+    "1179807212374331444"
+   ]
   },
   {
    "id": "arch-55",
@@ -483,12 +1256,177 @@
    "src": "archiwum"
   },
   {
+   "id": "1178729541657702421",
+   "k": "L",
+   "date": "2023-11-27",
+   "time": "17:10",
+   "title": "Rozpoczęcie kursowania linii autobusowych w Kostonii",
+   "text": "Od jutra (28.11.2023) dzięki Kostońskiemu Przedsiębiorstwu Komunikacyjnemu zaczynają kursować 2 linie autobusowe po Kostonii i okolicznych miejscowościach. Linie można zobaczyć na kanale #kanał.",
+   "images": [
+    "obrazy/L-1178729541657702421-0.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1178392219217043476",
+   "k": "L",
+   "date": "2023-11-26",
+   "time": "18:49",
+   "title": "Koniec remontu na DK2",
+   "text": "Z dniem dzisiejszym remont na DK2 pomiędzy Kostonią i Żydami się zakończył. Na tym odcinku zostało zastosowane zostało nowe oznakowanie poziome. Poniżej zdjęcia wyremontowanego mostu który otrzymał nazwę - most Rewolucji Brzeskiej.",
+   "images": [
+    "obrazy/L-1178392219217043476-0.jpg",
+    "obrazy/L-1178392219217043476-1.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1177902374233329724",
+   "k": "L",
+   "date": "2023-11-25",
+   "time": "10:23",
+   "title": "Remont mostu na DK2",
+   "text": "Pomiędzy Kostonią i Żydami na trasie DK2 most przechodzi remont. Ten remont ma na celu przygotować trasę pod obwodnicę Kostonii aby szybciej dostać się do przyszłego śródmieścia. Jest on wykonywany już teraz, aby w Żydach mogły powstać pierwsze mieszkania i domy.\nDo granicy z Brocitem można dostać się jeszcze przez DK1 i DW100, przez miejscowości Strzemieszyce, Strzemieszyce-Kolonia i Ałucko.",
+   "images": [
+    "obrazy/L-1177902374233329724-0.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1170656940498636860",
+   "k": "L",
+   "date": "2023-11-05",
+   "time": "10:32",
+   "title": "Trzęsienie ziemi w Strzemieszycach",
+   "text": "W Strzemieszycach ok. godz. 10:21 miało miejsce trzęsienie ziemi. Jest to może powiedziane trochę na wyrost, ale mimo wszystko przez przewalone drzewo ruch drogowy na fragmencie DR101 musiał zostać wstrzymany.",
+   "images": [
+    "obrazy/L-1170656940498636860-0.jpg",
+    "obrazy/L-1170656940498636860-1.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1169300356669382716",
+   "k": "L",
+   "date": "2023-11-01",
+   "time": "16:42",
+   "title": "Remont bloku w Kostonii",
+   "text": "Wykonany został remont bloku przy ulicy 12 lutego 1. Zmniejszona została liczba mieszkań z 25 do 16, ale zlikwidowano dobudówkę WC i od teraz w każdym mieszkaniu znajduje się toaleta.",
+   "images": [],
+   "src": "discord"
+  },
+  {
+   "id": "1165206163692994610",
+   "k": "L",
+   "date": "2023-10-21",
+   "time": "10:33",
+   "title": "Nowy blok",
+   "text": "Przy ulicy 12 lutego 7 powstał nowy blok. Ma on tylko 6 mieszkań, ale ma na dole miejsca na placówki usługowe. Planowane jest przeniesienie tutaj Rybki lub Vodafone'a.",
+   "images": [
+    "obrazy/L-1165206163692994610-0.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1162089023150510140",
+   "k": "L",
+   "date": "2023-10-12",
+   "time": "20:06",
+   "title": "",
+   "text": "Wiadukt w Żydach został już naprawiony, więc tamtejsze przejście graniczne z Brocitem zostało ponownie otwarte.",
+   "images": [],
+   "src": "discord"
+  },
+  {
+   "id": "1162084449924681849",
+   "k": "L",
+   "date": "2023-10-12",
+   "time": "19:48",
+   "title": "",
+   "text": "Z powodu wad konstrukcyjnych wiaduktu w Żydach, tamtejsze przejście graniczne z R. Brocitu zostaje zamknięte do ukończenia remontu tego wiaduktu.",
+   "images": [],
+   "src": "discord"
+  },
+  {
+   "id": "1162080355717750876",
+   "k": "L",
+   "date": "2023-10-12",
+   "time": "19:32",
+   "title": "",
+   "text": "Ulica Leśna po jej remoncie zmienia nazwę! Jest to teraz al. Ofiar Zbrodni Kierowcowickich, aby ich upamiętnić. Przez drogę przebiega nowa droga krajowa nr 2.",
+   "images": [
+    "obrazy/L-1162080355717750876-0.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1157702150269456554",
+   "k": "L",
+   "date": "2023-09-30",
+   "time": "17:35",
+   "title": "",
+   "text": "Dzisiaj zostało otwarte pierwsze Gminne Przedszkole nr 1 w Wódce! Jest ono nieduże, lecz wystarczające. Mieści w sobie 3 sale, pokój dyrektora, szatnię, toaletę, kuchnię i pokój logopedy. Ma również swój plac zabaw. Poniżej zdjęcia:",
+   "images": [
+    "obrazy/L-1157702150269456554-0.jpg",
+    "obrazy/L-1157702150269456554-1.jpg",
+    "obrazy/L-1157702150269456554-2.jpg",
+    "obrazy/L-1157702150269456554-3.jpg"
+   ],
+   "src": "discord"
+  },
+  {
    "id": "arch-56",
    "k": "L",
    "date": "2023-09-24",
    "title": "Lipnik częścią Kostonii",
    "text": "Kostonia dzieli się na osiedla Lipnik i Nadbrzeżne.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1155439535832965200-0.jpg"
+   ],
+   "discord_ids": [
+    "1155439535832965200"
+   ]
+  },
+  {
+   "id": "1154817212826271846",
+   "k": "L",
+   "date": "2023-09-22",
+   "time": "18:31",
+   "title": "",
+   "text": "McDonald's w Magikowicach został ponownie otwarty! Oto zdjęcia restauracji po remoncie:",
+   "images": [
+    "obrazy/L-1154817212826271846-0.jpg",
+    "obrazy/L-1154817212826271846-1.jpg",
+    "obrazy/L-1154817212826271846-2.jpg",
+    "obrazy/L-1154817212826271846-3.jpg"
+   ],
+   "src": "discord"
+  },
+  {
+   "id": "1152669980815528066",
+   "k": "L",
+   "date": "2023-09-16",
+   "time": "20:18",
+   "title": "",
+   "text": "Granica z Republiką Brocitu została otwarta.",
+   "images": [],
+   "src": "discord"
+  },
+  {
+   "id": "1152565298617143437",
+   "k": "L",
+   "date": "2023-09-16",
+   "time": "13:23",
+   "title": "",
+   "text": "W Kostonii pod adresem Łączna 3a powstał nowy supermarket marki Aldi, dokładniej Aldi Süd.",
+   "images": [
+    "obrazy/L-1152565298617143437-0.jpg",
+    "obrazy/L-1152565298617143437-1.jpg",
+    "obrazy/L-1152565298617143437-2.jpg",
+    "obrazy/L-1152565298617143437-3.jpg"
+   ],
+   "src": "discord"
   },
   {
    "id": "arch-57",
@@ -496,7 +1434,26 @@
    "date": "2023-09-15",
    "title": "Zamknięta granica z Brocitem",
    "text": "Po ostrzeżeniu Brocitu o planowanej wojnie domowej granica była zamknięta do następnego dnia.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1152303663507849236-0.jpg"
+   ],
+   "discord_ids": [
+    "1152303663507849236"
+   ]
+  },
+  {
+   "id": "1151969679775109170",
+   "k": "L",
+   "date": "2023-09-14",
+   "time": "21:56",
+   "title": "",
+   "text": "Skończono przebudowę fragmentu DK1 w Lipinkach. Jest to budowa tunelu pod górą i małej drogi do domów u góry.",
+   "images": [
+    "obrazy/L-1151969679775109170-0.jpg",
+    "obrazy/L-1151969679775109170-1.jpg"
+   ],
+   "src": "discord"
   },
   {
    "id": "arch-58",
@@ -504,7 +1461,39 @@
    "date": "2023-09-09",
    "title": "Szkoła w Magikowicach",
    "text": "Po remoncie otwarto Szkołę Podstawową nr 1 w Magikowicach.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "images": [
+    "obrazy/L-1149984290881409105-0.jpg",
+    "obrazy/L-1149984290881409105-1.jpg",
+    "obrazy/L-1149984290881409105-2.jpg",
+    "obrazy/L-1149984290881409105-3.jpg"
+   ],
+   "discord_ids": [
+    "1149984290881409105"
+   ]
+  },
+  {
+   "id": "1149758899210166392",
+   "k": "L",
+   "date": "2023-09-08",
+   "time": "19:31",
+   "title": "",
+   "text": "Ulica Józefa Piłsudskiego i Górna od dziś noszą inną nazwę - 12 lutego. Jest to oczywiście dzień niepodległości Ligorii i tak ważna ulica w stolicy ma godne miano nosić taką nazwę.",
+   "images": [],
+   "src": "discord"
+  },
+  {
+   "id": "1149752863258595470",
+   "k": "L",
+   "date": "2023-09-08",
+   "time": "19:07",
+   "title": "",
+   "text": "Otwarte zostało nowe rondo Powstańców Acuxowickich na zbiegu ulic Leśnej i Ofiar Zbrodni Kierowcowickich.",
+   "images": [
+    "obrazy/L-1149752863258595470-0.jpg",
+    "obrazy/L-1149752863258595470-1.jpg"
+   ],
+   "src": "discord"
   },
   {
    "id": "arch-59",
@@ -512,7 +1501,10 @@
    "date": "2023-09-03",
    "title": "Powrót serwera",
    "text": "Ligoria wraca na serwer: ustawy i aktualności zostają zresetowane, świat zostaje ten sam.",
-   "src": "archiwum"
+   "src": "archiwum",
+   "discord_ids": [
+    "1147951469660749924"
+   ]
   }
  ]
 }
