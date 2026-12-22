@@ -58,7 +58,9 @@
   { "nazwa": "OptiMed", "opis": "Apteki; pierwsza firma w Autarii" },
   { "nazwa": "Safar", "opis": "Sklepy spożywcze" },
   { "nazwa": "Mordownia GYM", "opis": "Siłownia w Biernie" },
-  { "nazwa": "Sekret Berlina", "opis": "Kebaby; spółka brocicko-autarska" }
+  { "nazwa": "Sekret Berlina", "opis": "Kebaby; spółka brocicko-autarska" },
+  { "nazwa": "Kurier Biernieński", "opis": "Prywatna gazeta z Bierna; ukazuje się od 20 grudnia 2026" },
+  { "nazwa": "LUK logistics", "opis": "Firma logistyczna w Biernie" }
  ],
  "symbole": {
   "Flaga": "Poziome pasy: czarny, biały i czerwony, z pomarańczowym klinem przy drzewcu",
