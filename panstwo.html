@@ -228,6 +228,7 @@ main{padding-bottom:clamp(36px,5vw,72px)}
 .ev details summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 .ev details[open] summary{display:none}
 .pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:6px;margin-top:8px}
+.pics a{cursor:zoom-in}
 .pics img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .info{color:#8d9bb4;font-size:14px;margin:0}
 @media(max-width:700px){.ev{grid-template-columns:minmax(0,1fr)}}
@@ -393,30 +394,17 @@ footer strong{color:#fff;font:700 18px "Pixelify Sans",sans-serif}
     return fetch("data/galeria.json", {cache: "no-store"}).then(r => r.ok ? r.json() : {items: []}).catch(() => ({items: []})).then(g => {
       const sort = (a, b) => (b.date + (b.time || "")).localeCompare(a.date + (a.time || ""));
       const zdjecia = (g.items || []).filter(e => e.k === p.k).sort(sort)
-        .flatMap(e => (e.images || []).filter(ok).map(src => ({src, pod: e.caption || "", data: e.date})));
+        .flatMap(e => (e.images || []).filter(ok).map(src => ({src, pod: e.caption || "", data: M3(e.date)})));
       if (!zdjecia.length) {
         $("gal-opis").textContent = `Galeria ${p.miejscownik || p.nazwa} jest jeszcze pusta. Zdjęcia wrzucone przez władze na kanał galerii na Discordzie pojawią się tu same.`;
         pokaz("galeria", "Galeria");
         return;
       }
-      const lb = $("lb"); let biez = 0;
-      const pokazLb = i => {
-        biez = (i + zdjecia.length) % zdjecia.length;
-        const z = zdjecia[biez];
-        Object.assign($("lb-img"), {src: z.src, alt: z.pod || "Zdjęcie z galerii"});
-        $("lb-pod").replaceChildren(z.pod, el("small", {}, `${M3(z.data)} · ${biez + 1} z ${zdjecia.length}`));
-        if (!lb.open) lb.showModal();
-      };
-      $("lb-prev").onclick = () => pokazLb(biez - 1);
-      $("lb-next").onclick = () => pokazLb(biez + 1);
-      $("lb-close").onclick = () => lb.close();
-      lb.addEventListener("click", e => { if (e.target === lb) lb.close(); });
-      lb.addEventListener("keydown", e => { if (e.key === "ArrowLeft") pokazLb(biez - 1); if (e.key === "ArrowRight") pokazLb(biez + 1); });
       const kafel = (z, i) => {
         const b = el("button", {type: "button"},
           el("img", {src: z.src, alt: z.pod || "Zdjęcie z galerii", loading: "lazy"}),
-          el("span", {class: "pod"}, z.pod, el("small", {}, M3(z.data))));
-        b.addEventListener("click", () => pokazLb(i));
+          el("span", {class: "pod"}, z.pod, el("small", {}, z.data)));
+        b.addEventListener("click", () => pokazZdjecie(i, zdjecia));
         return b;
       };
       $("galeria-box").replaceChildren(...zdjecia.map(kafel));
