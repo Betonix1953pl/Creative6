@@ -25,6 +25,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 NEWS = ROOT / "data" / "news.json"
+GALERIA = ROOT / "data" / "galeria.json"
 CONFIG = ROOT / "config.json"
 OBRAZY = ROOT / "obrazy"
 API = "https://discord.com/api/v10"
@@ -128,6 +129,57 @@ def dopnij_do_archiwum(sesja, wpis, msg, k, obrazy_msg):
     return len(dodane)
 
 
+def pobierz_galerie(sesja, cfg):
+    """Zdjęcia z kanałów „galeria” (galeria_id w config.json) -> data/galeria.json.
+
+    Tylko dopisuje: nowe wiadomości ze zdjęciem trafiają do galerii, nic nie jest usuwane ani zmieniane.
+    Pierwsza linia tekstu wiadomości staje się podpisem zdjęcia.
+    """
+    gal = json.loads(GALERIA.read_text(encoding="utf-8")) if GALERIA.exists() else {"updated": "", "items": []}
+    znane = {it["id"] for it in gal["items"]}
+    nowe = []
+    for k, kan in cfg["kanaly"].items():
+        cid = str(kan.get("galeria_id", ""))
+        if not cid.isdigit():
+            continue
+        po = max([int(it["id"]) for it in gal["items"] if it.get("k") == k] + [0])
+        while True:
+            partia = zapytanie(sesja, f"{API}/channels/{cid}/messages", after=str(po), limit=100)
+            if not partia:
+                break
+            partia.sort(key=lambda m: int(m["id"]))
+            for msg in partia:
+                po = max(po, int(msg["id"]))
+                if msg["id"] in znane or msg.get("type", 0) not in (0, 19):
+                    continue
+                autorzy = [str(a) for a in kan.get("autorzy", [])]
+                if autorzy and msg["author"]["id"] not in autorzy:
+                    continue
+                if not any((z.get("content_type") or "").startswith("image/") for z in msg.get("attachments", [])):
+                    continue
+                obrazy = obrazy_bez_nadpisywania(sesja, msg, "g" + k)
+                if not obrazy:
+                    continue
+                tekst = oczysc_tekst(msg)
+                podpis = tekst.split("\n", 1)[0].strip()[:140]
+                kiedy = datetime.fromisoformat(msg["timestamp"]).astimezone(STREFA)
+                nowe.append({"id": msg["id"], "k": k, "date": kiedy.strftime("%Y-%m-%d"),
+                             "time": kiedy.strftime("%H:%M"), "caption": podpis, "images": obrazy})
+                znane.add(msg["id"])
+            if len(partia) < 100:
+                break
+        print(f"{kan['nazwa']}: galeria sprawdzona")
+    if not nowe:
+        return 0
+    gal["items"].extend(nowe)
+    gal["items"].sort(key=lambda it: (it["date"], it.get("time", "")), reverse=True)
+    gal["updated"] = datetime.now(timezone.utc).astimezone(STREFA).strftime("%d.%m.%Y, %H:%M")
+    GALERIA.parent.mkdir(exist_ok=True)
+    GALERIA.write_text(json.dumps(gal, ensure_ascii=False, indent=1), encoding="utf-8")
+    print(f"Galeria: dodano {len(nowe)} zdjęć/wiadomości.")
+    return len(nowe)
+
+
 def main():
     backfill = data_backfillu()
     token = os.environ.get("DISCORD_TOKEN")
@@ -201,6 +253,9 @@ def main():
     if backfill:
         print(f"Backfill od {backfill}: nowe wpisy: {len(nowe)}, dopięte do archiwum: {dopiete}, "
               f"do ręcznego sprawdzenia: {pominiete}.")
+    if not backfill:
+        pobierz_galerie(sesja, cfg)
+
     if not nowe and not dopiete:
         print("Brak nowych komunikatów.")
         return
