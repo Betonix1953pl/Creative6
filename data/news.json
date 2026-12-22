@@ -1,6 +1,19 @@
 {
- "updated": "20.12.2026, 21:39",
+ "updated": "22.12.2026, 14:20",
  "items": [
+  {
+   "id": "1584712538258542705",
+   "k": "L",
+   "date": "2026-12-22",
+   "time": "00:21",
+   "title": "Odwilż",
+   "text": "Po napiętym okresie relacji Ligorsko-Brocickich, udało się dojśc do porozumienia.\nDnia 21.12.2026r. około godziny 23:30 w sali konferencyjnej Brocickiej Akademii Nauk doszło do spotkania liderów Brocickiej Republiki Ludowo-Demokratycznej oraz Republiki Ligorii. Spotkanie nie trwało długo, lecz wystarczająco aby dojść do pożądanego porozumienia. Obaj liderzy podpisali umowę, w której zawarto:\n- pakt o nieagresji obowiązujący przez rok od 22.12.2026;\n- zobowiązanie się Republiki Ligorii do usunięcia flag Taczkolandii oraz Pomnika Taczki z parku w Złocieniu Małym (poza umową wiadomo już, że pomnik zostanie zastąpiony małą fontanną);\n- zobowiązanie się Brocickiej Republiki Ludowo-Demokratycznej do otwarcia granicy po swojej stronie między Złocieniem Dużym a Rodzynkowem oraz umożliwieniem Republice Ligorii wybudowania wybranego przez Ligorię wariantu fragmentu linii kolejowej pomiędzy Kostonią a Rodzynkowem.\nSłowa Prezydenta RL po spotkaniu:\n> Miejmy nadzieję, iż ten układ ustabilizuje nasze relacje. Głównym powodem tego spotkania było zamknięte przejście graniczne w Złocieniu Dużym, co utrudniało pracę i podwyższało koszty naszych przedsiębiorców w Brocicie, jak i vice versa. Oczywiście też i mieszkańcy obu narodów byli zaniepokojeni sytuacją, obawiając się eskalacji [konfliktu], ale póki co wszystko idzie ku dobremu.\nA więc, w niedługim czasie możemy również spodziewać się wzmożonego ruchu na granicy Brocicko-Ligorskiej, co odciąży przejścia graniczne z Autarią. W trochę dłuższym czasie również powstanie połączenie kolejowe między oboma krajami, lecz będzie to wymagało sporej ilości pracy po stronie Ligorskiej - za to prędzej można spodziewać się pierwszego połączenia kolejowego Ligoria-Autaria, gdzie po stronie Autarskiej już sfinalizowano prace.",
+   "images": [
+    "obrazy/L-1584712538258542705-0.jpg",
+    "obrazy/L-1584712538258542705-1.jpg"
+   ],
+   "src": "discord"
+  },
   {
    "id": "1584299728747757724",
    "k": "B",
@@ -8,6 +21,16 @@
    "time": "21:01",
    "title": "Test kroniki państwowej",
    "text": "Towarzysze! Rada Robotnicza Bratoszyc sprawdza nowy system kroniki na stronie serwera creative6. Od dziś każdy komunikat z tego kanału automatycznie trafi na stronę betonix1953pl.github.io/Creative6. Niech żyje BRLD!\n(testuje i za 15-30 minut pojawi się na stronie (strona nadal w pracy i bardzo dużo się zmieni)",
+   "images": [],
+   "src": "discord"
+  },
+  {
+   "id": "1582473768658280560",
+   "k": "L",
+   "date": "2026-12-15",
+   "time": "20:05",
+   "title": "Dodano plugin *squaremap*",
+   "text": "Na serwer dodano plugin *squaremap* umożliwiający podgląd mapy świata w przeglądarce. Mapa ta działa tylko kiedy serwer jest uruchomiony.\nAdres: https://creative6rl.aternos.me/",
    "images": [],
    "src": "discord"
   },
