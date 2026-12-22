@@ -149,6 +149,7 @@ nav .links a:focus-visible{background:#ffffff1f;outline:3px solid var(--gold);ou
 .ev details summary{cursor:pointer;color:var(--gold);font-size:14px;margin-top:4px}
 .ev details[open] summary{display:none}
 .pics{display:grid;grid-template-columns:repeat(auto-fill,minmax(130px,1fr));gap:6px;margin-top:8px}
+.pics a{cursor:zoom-in}
 .pics img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}
 .gap{color:#8d9bb4;font-size:14px;margin:-18px 0 30px 138px}
 @media(max-width:700px){.yr{grid-template-columns:minmax(0,1fr)}.yr h3{position:static}.ev{grid-template-columns:minmax(0,1fr)}.gap{margin-left:0}}
@@ -164,6 +165,22 @@ nav .links a:focus-visible{background:#ffffff1f;outline:3px solid var(--gold);ou
   </div>
   <div id="tl"></div>
 </div></section>
+
+<style>
+.lb{border:0;padding:0;background:transparent;max-width:min(96vw,1200px);max-height:96vh;color:#fff}
+.lb::backdrop{background:#000d}
+.lb figure{margin:0;display:grid;gap:8px;justify-items:center}
+.lb img{max-width:min(96vw,1200px);max-height:80vh;object-fit:contain;display:block}
+.lb figcaption{text-align:center;font-size:15px;max-width:70ch}
+.lb figcaption small{display:block;color:#b7c3d8}
+.lb .nav{display:flex;gap:10px;justify-content:center;margin-top:8px}
+.lb .nav button{min-width:44px;min-height:44px;padding:6px 14px;font:600 16px Rubik,sans-serif;background:#ffffff1f;color:#fff;border:2px solid #ffffff40;cursor:pointer}
+.lb .nav button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+</style>
+<dialog class="lb" id="lb" aria-label="Podgląd zdjęcia">
+  <figure><img id="lb-img" src="data:," alt=""><figcaption id="lb-pod"></figcaption></figure>
+  <div class="nav"><button type="button" id="lb-prev" aria-label="Poprzednie zdjęcie">←</button><button type="button" id="lb-close">Zamknij</button><button type="button" id="lb-next" aria-label="Następne zdjęcie">→</button></div>
+</dialog>
 
 <style>
 .rel{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px}

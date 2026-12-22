@@ -68,3 +68,42 @@ function doKotwicy() {
 // Fonty z Google i obrazki też potrafią zmienić wysokość strony po pierwszym przewinięciu.
 addEventListener("load", doKotwicy);
 if (document.fonts) document.fonts.ready.then(doKotwicy);
+
+// Okienko ze zdjęciem (<dialog id="lb">), wspólne dla galerii i zdjęć w komunikatach.
+// zdjecia: [{src, pod, data}], gdzie pod i data to gotowe napisy.
+let lbZdjecia = [], lbNr = 0;
+function pokazZdjecie(nr, zdjecia = lbZdjecia) {
+  const $ = id => document.getElementById(id);
+  const ile = zdjecia.length;
+  lbZdjecia = zdjecia;
+  lbNr = (nr + ile) % ile;
+  const z = zdjecia[lbNr];
+  Object.assign($("lb-img"), {src: z.src, alt: z.pod || "Zdjęcie"});
+  $("lb-pod").replaceChildren(z.pod, el("small", {}, ile > 1 ? `${z.data} · ${lbNr + 1} z ${ile}` : z.data));
+  $("lb-prev").hidden = $("lb-next").hidden = ile < 2;
+  if (!$("lb").open) $("lb").showModal();
+}
+if (document.getElementById("lb")) {
+  const $ = id => document.getElementById(id);
+  $("lb-prev").addEventListener("click", () => pokazZdjecie(lbNr - 1));
+  $("lb-next").addEventListener("click", () => pokazZdjecie(lbNr + 1));
+  $("lb-close").addEventListener("click", () => $("lb").close());
+  $("lb").addEventListener("click", e => { if (e.target === $("lb")) $("lb").close(); });
+  $("lb").addEventListener("keydown", e => {
+    if (e.key === "ArrowLeft") pokazZdjecie(lbNr - 1);
+    if (e.key === "ArrowRight") pokazZdjecie(lbNr + 1);
+  });
+  // Zdjęcia w komunikatach to zwykłe linki do plików. Kliknięcie otwiera okienko,
+  // a Ctrl/Shift + klik i środkowy przycisk nadal otwierają plik w nowej karcie.
+  document.addEventListener("click", e => {
+    const link = e.target.closest(".pics a");
+    if (!link || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return;
+    e.preventDefault();
+    const wpis = link.closest(".ev");
+    const pod = wpis.querySelector("h4")?.textContent || "";
+    const data = new Date(wpis.querySelector("time").dateTime)
+      .toLocaleDateString("pl-PL", {day: "numeric", month: "long", year: "numeric", timeZone: "UTC"});
+    const linki = [...link.closest(".pics").querySelectorAll("a")];
+    pokazZdjecie(linki.indexOf(link), linki.map(a => ({src: a.href, pod, data})));
+  });
+}
