@@ -129,6 +129,27 @@ def dopnij_do_archiwum(sesja, wpis, msg, k, obrazy_msg):
     return len(dodane)
 
 
+def obrazy_galerii(sesja, msg, k):
+    """Wszystkie zdjęcia z wiadomości na kanale galerii (do 10). Plików, które już są, nie pobiera od nowa."""
+    pliki = []
+    zdjecia = [z for z in msg.get("attachments", []) if (z.get("content_type") or "").startswith("image/")]
+    for i, zal in enumerate(zdjecia[:10]):
+        nazwa = f"g{k}-{msg['id']}-{i}.jpg"
+        if not (OBRAZY / nazwa).exists():
+            try:
+                from PIL import Image
+                dane = sesja.get(zal["url"], timeout=60).content
+                im = Image.open(io.BytesIO(dane)).convert("RGB")
+                im.thumbnail((1600, 1600))
+                OBRAZY.mkdir(exist_ok=True)
+                im.save(OBRAZY / nazwa, quality=85)
+            except Exception as e:  # obraz nie jest konieczny
+                print("Nie udało się zapisać obrazu z galerii:", e)
+                continue
+        pliki.append(f"obrazy/{nazwa}")
+    return pliki
+
+
 def pobierz_galerie(sesja, cfg):
     """Zdjęcia z kanałów „galeria” (galeria_id w config.json) -> data/galeria.json.
 
@@ -157,7 +178,7 @@ def pobierz_galerie(sesja, cfg):
                     continue
                 if not any((z.get("content_type") or "").startswith("image/") for z in msg.get("attachments", [])):
                     continue
-                obrazy = obrazy_bez_nadpisywania(sesja, msg, "g" + k)
+                obrazy = obrazy_galerii(sesja, msg, k)
                 if not obrazy:
                     continue
                 tekst = oczysc_tekst(msg)
