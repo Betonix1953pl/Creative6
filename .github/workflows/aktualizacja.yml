@@ -14,6 +14,11 @@ on:
         required: false
         type: boolean
         default: false
+      budzik:
+        description: "Wywołanie z zewnętrznego budzika cron-job.org (nie zaznaczaj ręcznie)"
+        required: false
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -64,11 +69,11 @@ jobs:
           fi
 
       - uses: actions/configure-pages@v5
-        if: steps.zapis.outputs.zmiany == 'tak' || github.event_name != 'schedule'
+        if: steps.zapis.outputs.zmiany == 'tak' || (github.event_name != 'schedule' && github.event.inputs.budzik != 'true')
       - uses: actions/upload-pages-artifact@v3
-        if: steps.zapis.outputs.zmiany == 'tak' || github.event_name != 'schedule'
+        if: steps.zapis.outputs.zmiany == 'tak' || (github.event_name != 'schedule' && github.event.inputs.budzik != 'true')
         with:
           path: .
       - id: wdrozenie
-        if: steps.zapis.outputs.zmiany == 'tak' || github.event_name != 'schedule'
+        if: steps.zapis.outputs.zmiany == 'tak' || (github.event_name != 'schedule' && github.event.inputs.budzik != 'true')
         uses: actions/deploy-pages@v4
