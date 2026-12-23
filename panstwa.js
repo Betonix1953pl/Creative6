@@ -79,6 +79,12 @@ function pokazZdjecie(nr, zdjecia = lbZdjecia) {
   lbNr = (nr + ile) % ile;
   const z = zdjecia[lbNr];
   Object.assign($("lb-img"), {src: z.src, alt: z.pod || "Zdjęcie"});
+  $("lb").classList.remove("cale");
+  // Od razu widać pomniejszone zdjęcie, a pełna wersja podmienia je po wczytaniu.
+  // Gdy jej nie ma (małe albo stare zdjęcie), zostaje pomniejszone.
+  const pelne = new Image();
+  pelne.onload = () => { if (lbZdjecia[lbNr] === z) $("lb-img").src = pelne.src; };
+  pelne.src = z.src.replace(/obrazy\/(?=[^/]+$)/, "obrazy/pelne/");
   $("lb-pod").replaceChildren(z.pod, el("small", {}, ile > 1 ? `${z.data} · ${lbNr + 1} z ${ile}` : z.data));
   $("lb-prev").hidden = $("lb-next").hidden = ile < 2;
   if (!$("lb").open) $("lb").showModal();
@@ -88,6 +94,13 @@ if (document.getElementById("lb")) {
   $("lb-prev").addEventListener("click", () => pokazZdjecie(lbNr - 1));
   $("lb-next").addEventListener("click", () => pokazZdjecie(lbNr + 1));
   $("lb-close").addEventListener("click", () => $("lb").close());
+  // Klik w zdjęcie: rozmiar 1:1 z przewijaniem, od razu w klikniętym miejscu. Drugi klik wraca do dopasowanego.
+  $("lb-img").addEventListener("click", e => {
+    const lb = $("lb"), img = $("lb-img"), r = img.getBoundingClientRect();
+    const x = (e.clientX - r.left) / r.width, y = (e.clientY - r.top) / r.height;
+    if (lb.classList.toggle("cale"))
+      lb.scrollTo(x * img.offsetWidth - lb.clientWidth / 2, y * img.offsetHeight - lb.clientHeight / 2);
+  });
   $("lb").addEventListener("click", e => { if (e.target === $("lb")) $("lb").close(); });
   $("lb").addEventListener("keydown", e => {
     if (e.key === "ArrowLeft") pokazZdjecie(lbNr - 1);

@@ -9,6 +9,11 @@ on:
         description: "Jednorazowo pobierz historię od tej daty (RRRR-MM-DD). Puste = normalna aktualizacja"
         required: false
         type: string
+      pelne_zdjecia:
+        description: "Jednorazowo dociągnij pełną rozdzielczość starych zdjęć"
+        required: false
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -38,6 +43,7 @@ jobs:
         env:
           DISCORD_TOKEN: ${{ secrets.DISCORD_TOKEN }}
           BACKFILL_OD: ${{ github.event.inputs.od_daty }}
+          PELNE_ZDJECIA: ${{ github.event.inputs.pelne_zdjecia }}
         run: |
           pip install --quiet requests pillow
           python scripts/pobierz_komunikaty.py

@@ -10,6 +10,9 @@ Wymaga zmiennej środowiskowej DISCORD_TOKEN z tokenem bota.
 Opcjonalna zmienna BACKFILL_OD (RRRR-MM-DD) włącza jednorazowe pobranie historii od tej daty.
 Wiadomość z dnia, w którym kanał ma już ręczny wpis z archiwum, nie tworzy wtedy nowego wpisu,
 tylko dopina do niego obrazki.
+
+Opcjonalna zmienna PELNE_ZDJECIA=true dociąga jednorazowo pełne wersje zdjęć zapisanych wcześniej
+tylko jako pomniejszone. Nowe zdjęcia dostają pełną wersję od razu.
 """
 import io
 import json
@@ -32,6 +35,7 @@ API = "https://discord.com/api/v10"
 DISCORD_EPOCH = 1420070400000
 STREFA = ZoneInfo("Europe/Warsaw")
 MAKS_OBRAZOW = 4  # tyle obrazków może mieć wpis z archiwum po dopięciu
+MAKS_ROZNICA = 10  # powyżej tej różnicy kolorów to już inne zdjęcie
 
 
 def snowflake_z_daty(data: str) -> int:
@@ -88,6 +92,24 @@ def podziel(tekst: str):
     return "", tekst
 
 
+def zapisz_pelny(im, mini, nazwa):
+    """Zdjęcie w pełnej rozdzielczości -> obrazy/pelne/ pod tą samą nazwą co pomniejszone.
+
+    Strona wczytuje je dopiero w okienku. Pliku, który już jest, ani zdjęcia, którego nie trzeba
+    było pomniejszać, nie zapisuje. Błąd nie może zatrzymać zapisu pomniejszonej wersji.
+    """
+    cel = OBRAZY / "pelne" / nazwa
+    if cel.exists() or im.size == mini.size:
+        return False
+    try:
+        cel.parent.mkdir(parents=True, exist_ok=True)
+        im.save(cel, quality=90)
+        return True
+    except Exception as e:
+        print("Nie udało się zapisać pełnej wersji zdjęcia:", e)
+        return False
+
+
 def zapisz_obrazy(sesja, msg, k):
     pliki = []
     for zal in msg.get("attachments", [])[:4]:
@@ -97,11 +119,13 @@ def zapisz_obrazy(sesja, msg, k):
             from PIL import Image
             dane = sesja.get(zal["url"], timeout=60).content
             im = Image.open(io.BytesIO(dane)).convert("RGB")
-            im.thumbnail((1200, 1200))
+            mini = im.copy()
+            mini.thumbnail((1200, 1200))
             nazwa = f"{k}-{msg['id']}-{len(pliki)}.jpg"
             OBRAZY.mkdir(exist_ok=True)
-            im.save(OBRAZY / nazwa, quality=82)
+            mini.save(OBRAZY / nazwa, quality=82)
             pliki.append(f"obrazy/{nazwa}")
+            zapisz_pelny(im, mini, nazwa)
         except Exception as e:  # obraz nie jest konieczny
             print("Nie udało się zapisać obrazu:", e)
     return pliki
@@ -140,9 +164,11 @@ def obrazy_galerii(sesja, msg, k):
                 from PIL import Image
                 dane = sesja.get(zal["url"], timeout=60).content
                 im = Image.open(io.BytesIO(dane)).convert("RGB")
-                im.thumbnail((1600, 1600))
+                mini = im.copy()
+                mini.thumbnail((1600, 1600))
                 OBRAZY.mkdir(exist_ok=True)
-                im.save(OBRAZY / nazwa, quality=85)
+                mini.save(OBRAZY / nazwa, quality=85)
+                zapisz_pelny(im, mini, nazwa)
             except Exception as e:  # obraz nie jest konieczny
                 print("Nie udało się zapisać obrazu z galerii:", e)
                 continue
@@ -199,6 +225,55 @@ def pobierz_galerie(sesja, cfg):
     GALERIA.write_text(json.dumps(gal, ensure_ascii=False, indent=1), encoding="utf-8")
     print(f"Galeria: dodano {len(nowe)} zdjęć/wiadomości.")
     return len(nowe)
+
+
+def roznica(im, mini):
+    """Średnia różnica kolorów (0-255) między oryginałem a pomniejszonym zdjęciem. To samo zdjęcie daje kilka."""
+    from PIL import ImageChops, ImageStat
+    return max(ImageStat.Stat(ImageChops.difference(im.resize(mini.size), mini)).mean)
+
+
+def uzupelnij_pelne(sesja, cfg):
+    """Dociąga pełne wersje zdjęć, które są w obrazy/ tylko pomniejszone.
+
+    Wiadomość znajduje po ID z nazwy pliku. Dopisuje wyłącznie nowe pliki w obrazy/pelne/,
+    nie zmienia pomniejszonych zdjęć ani wpisów.
+    """
+    from PIL import Image
+    brakuje = {}
+    for plik in sorted(OBRAZY.glob("*.jpg")):
+        nazwa = re.fullmatch(r"(g?)([^-]+)-(\d+)-\d+\.jpg", plik.name)
+        if not nazwa or (OBRAZY / "pelne" / plik.name).exists():
+            continue
+        cid = str(cfg["kanaly"].get(nazwa[2], {}).get("galeria_id" if nazwa[1] else "kanal_id", ""))
+        if cid.isdigit():
+            brakuje.setdefault((cid, nazwa[3]), []).append(plik)
+    dodane = bez_oryginalu = 0
+    for (cid, mid), pliki in brakuje.items():
+        try:
+            msg = zapytanie(sesja, f"{API}/channels/{cid}/messages/{mid}") or {}
+        except Exception as e:  # błąd przy jednej wiadomości nie zatrzymuje reszty
+            print(f"Nie udało się pobrać wiadomości {mid}:", e)
+            msg = {}
+        oryginaly = []
+        for zal in msg.get("attachments", []):
+            if not (zal.get("content_type") or "").startswith("image/"):
+                continue
+            try:
+                dane = sesja.get(zal["url"], timeout=60).content
+                oryginaly.append(Image.open(io.BytesIO(dane)).convert("RGB"))
+            except Exception as e:
+                print(f"Nie udało się pobrać zdjęcia z wiadomości {mid}:", e)
+        for plik in pliki:
+            # numer w nazwie nie wystarczy: gdy któreś zdjęcie się kiedyś nie zapisało, następne mają numer o 1 mniejszy
+            mini = Image.open(plik).convert("RGB")
+            pary = [(roznica(im, mini), nr) for nr, im in enumerate(oryginaly)]
+            if not pary or min(pary)[0] > MAKS_ROZNICA:
+                bez_oryginalu += 1
+                print(f"{plik.name}: nie znaleziono oryginału, zostaje pomniejszone")
+                continue
+            dodane += zapisz_pelny(oryginaly[min(pary)[1]], mini, plik.name)
+    print(f"Pełne wersje zdjęć: dodano {dodane}, bez oryginału: {bez_oryginalu}.")
 
 
 def main():
@@ -276,6 +351,8 @@ def main():
               f"do ręcznego sprawdzenia: {pominiete}.")
     if not backfill:
         pobierz_galerie(sesja, cfg)
+    if os.environ.get("PELNE_ZDJECIA") == "true":
+        uzupelnij_pelne(sesja, cfg)
 
     if not nowe and not dopiete:
         print("Brak nowych komunikatów.")
