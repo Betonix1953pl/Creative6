@@ -74,7 +74,9 @@ Od teraz wszystko dzieje się samo co 15 minut. Każdą zmianę w plikach (np. w
 - **Edycja i usuwanie:** jeśli ktoś poprawi albo usunie wiadomość na Discordzie, w kronice zostaje pierwsza wersja. Poprawisz ją ręcznie w `data/news.json`, przyciskiem z ołówkiem na GitHubie.
 - **Nic nie znika samo:** skrypt tylko dopisuje nowe wpisy i dopina obrazki. Usunięta wiadomość, zbanowane konto, skasowany kanał ani błąd Discorda niczego ze strony nie usuną. Wpisy w `data/news.json` i zdjęcia w `obrazy/` usuwa się tylko ręcznie.
 - **Tytuł wpisu:** jeśli pierwsza linia wiadomości jest krótka (do 90 znaków), zostaje tytułem. Tak jak w komunikatach Ligorii: „Remont DK2”, a pod spodem treść.
-- **Zdjęcia:** do 4 zdjęć z wiadomości zapisuje się w folderze `obrazy/`, pomniejszone do 1200 px.
+- **Zdjęcia:** do 4 zdjęć z wiadomości zapisuje się w folderze `obrazy/`, pomniejszone do 1200 px. Pełna rozdzielczość trafia do `obrazy/pelne/` i wczytuje się dopiero po otwarciu zdjęcia w okienku.
+- **Pełna rozdzielczość starych zdjęć:** **Actions → Aktualizacja kroniki → Run workflow**, zaznacz „Jednorazowo dociągnij pełną rozdzielczość starych zdjęć”, a datę zostaw pustą. Wystarczy raz. Zdjęcia usunięte z Discorda zostaną pomniejszone.
+- **Miejsce:** strona na GitHub Pages może mieć do 1 GB. Rozmiar zdjęć sprawdzisz w folderze `obrazy/`.
 - **60 dni ciszy:** GitHub wyłącza zaplanowane zadania w repozytorium, w którym przez 60 dni nic się nie zmieniło. Jeśli na żadnym kanale nie będzie nowych komunikatów przez 2 miesiące, wejdź w **Actions** i kliknij **Enable workflow**.
 - **Bezpieczeństwo:** token jest tylko w *Secrets* i nie widać go w repozytorium. Gdyby gdzieś wyciekł, kliknij **Reset Token** w Developer Portal i wpisz nowy do sekretu.
 - **Test bez czekania:** **Actions → Aktualizacja kroniki → Run workflow**. W logu zobaczysz, ile komunikatów dodano, albo informację „Brak dostępu”, jeśli bot nie widzi któregoś kanału.

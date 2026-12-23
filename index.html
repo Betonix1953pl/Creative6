@@ -167,10 +167,12 @@ nav .links a:focus-visible{background:#ffffff1f;outline:3px solid var(--gold);ou
 </div></section>
 
 <style>
-.lb{border:0;padding:0;background:transparent;max-width:min(96vw,1200px);max-height:96vh;color:#fff}
+.lb{border:0;padding:0;background:transparent;max-width:98vw;max-height:98vh;color:#fff}
 .lb::backdrop{background:#000d}
 .lb figure{margin:0;display:grid;gap:8px;justify-items:center}
-.lb img{max-width:min(96vw,1200px);max-height:80vh;object-fit:contain;display:block}
+.lb img{max-width:98vw;max-height:84vh;object-fit:contain;display:block;cursor:zoom-in}
+.lb.cale img{max-width:none;max-height:none;cursor:zoom-out}
+.lb.cale figure{justify-items:start}
 .lb figcaption{text-align:center;font-size:15px;max-width:70ch}
 .lb figcaption small{display:block;color:#b7c3d8}
 .lb .nav{display:flex;gap:10px;justify-content:center;margin-top:8px}
