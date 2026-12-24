@@ -1,6 +1,19 @@
 {
- "updated": "24.12.2026, 01:31",
+ "updated": "24.12.2026, 02:45",
  "items": [
+  {
+   "id": "1585471285322842304",
+   "k": "L",
+   "date": "2026-12-24",
+   "time": "02:36",
+   "title": "Remont skrzyżowania al. OZK z ul. Łączną",
+   "text": "Po przebudowie stacji kolejowej Kostonia Północ przyszedł czas na remont dróg w pobliżu. Poszerzono o dodatkowy pas przy samym skrzyżowaniu każdą ulicę (z wyjątkiem północnej części Łącznej) oraz zainstalowano sygnalizację świetlną, co usprawni ruch w tej części stolicy.",
+   "images": [
+    "obrazy/L-1585471285322842304-0.jpg",
+    "obrazy/L-1585471285322842304-1.jpg"
+   ],
+   "src": "discord"
+  },
   {
    "id": "1585452659303911424",
    "k": "A",
