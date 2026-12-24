@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Szukaj · creative6</title>
+<meta name="description" content="Wyszukiwarka serwera Minecraft creative6: komunikaty, miejscowości, firmy, władze, historia i konstytucje Ligorii, Autarii i BRLD.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Pixelify+Sans:wght@500;700&family=Rubik:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#f4f1ea,#12151c);--ink:light-dark(#1b1d22,#eceae4);--soft:light-dark(#5b5e66,#a9acb4);--card:light-dark(#fff,#1b1f28);--line:light-dark(#ddd8cc,#2a2f3a);--night:#16233b;--br:#c8202b;--au:#e8730c;--li:#2563c9;--gold:#f2b632;--c:var(--gold)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px;scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Rubik,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Pixelify Sans",Rubik,sans-serif;line-height:1.05;margin:0;font-weight:700}
+h2{font-size:clamp(30px,4.4vw,46px);margin-bottom:12px}
+a{color:inherit}
+.band{padding-block:clamp(36px,5vw,72px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.lede{color:var(--soft);max-width:62ch;margin:0 0 28px}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+nav{position:sticky;top:0;z-index:5;background:#0f1a2e;color:#fff;border-bottom:4px solid #0a1220}
+nav .wrap{display:flex;align-items:center;gap:18px;padding:10px max(5vw,16px)}
+.logo{font:700 22px "Pixelify Sans",sans-serif;text-decoration:none;display:flex;align-items:center;gap:10px;margin-right:auto;flex:none;white-space:nowrap}
+.logo i{display:flex;gap:3px}
+.logo i{align-items:center}.logo i img{height:12px;width:21px;object-fit:fill}
+.logo:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+nav .links{display:flex;gap:4px;flex-wrap:nowrap;overflow-x:auto}
+nav .links a{text-decoration:none;padding:10px 12px;font-weight:500;border-radius:4px;flex:none;white-space:nowrap}
+nav .links a:hover{background:#ffffff1f}
+nav .links a:focus-visible{background:#ffffff1f;outline:3px solid var(--gold);outline-offset:-3px}
+@media(max-width:760px){nav .wrap{gap:10px;padding-inline:12px 0}.logo{font-size:18px;gap:7px}.logo i img{height:10px;width:17px}nav .links{scrollbar-width:none;padding-right:28px;mask-image:linear-gradient(to right,#000 calc(100% - 32px),#0000)}nav .links::-webkit-scrollbar{display:none}nav .links a{padding:10px 9px}}
+</style>
+<nav><div class="wrap">
+  <a class="logo" href="index.html"><i><img src="flagi/ligoria.png" alt=""><img src="flagi/autaria.png" alt=""><img src="flagi/brld.png" alt=""></i>creative6</a>
+  <div class="links">
+    <a href="index.html#start">Start</a><a href="index.html#panstwa">Państwa</a><a href="index.html#mapa">Mapa</a><a href="index.html#kronika">Kronika</a><a href="os-czasu.html">Oś czasu</a><a href="index.html#dyplomacja">Dyplomacja</a><a href="index.html#prasa">Prasa</a><a href="szukaj.html" aria-current="page">Szukaj</a>
+  </div>
+</div></nav>
+<style>
+.hero{background:linear-gradient(#0f1a2e,#1d3357 70%,#24406a);color:#fff;border-bottom:6px solid var(--gold)}
+.hero h1{font-size:clamp(38px,5.6vw,60px)}
+.hero .lede{color:#cfd8e8;margin:12px 0 22px}
+.pole{display:flex;max-width:760px;background:#fff;border:3px solid #0a1220;box-shadow:5px 5px 0 #0a1220}
+.pole:focus-within{outline:3px solid var(--gold);outline-offset:3px}
+.pole svg{flex:none;width:26px;height:26px;margin:15px 0 0 14px;color:#5b5e66}
+.pole input{flex:1;min-height:56px;padding:10px 14px;border:0;background:none;font:500 20px Rubik,sans-serif;color:#1b1d22;outline:0}
+.pole input::-webkit-search-cancel-button{cursor:pointer}
+.filtry{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.filtry button{display:flex;align-items:center;gap:9px;min-height:44px;padding:8px 14px;font:500 15px Rubik,sans-serif;color:#fff;background:#ffffff14;border:2px solid #ffffff2a;cursor:pointer}
+.filtry button img{width:24px;height:14px;object-fit:fill}
+.filtry button[aria-pressed=true]{background:#fff;color:#0f1a2e;border-color:#fff}
+.filtry button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.podp{margin:16px 0 0;color:#cfd8e8;font-size:15px}
+.podp button{font:inherit;color:#fff;background:none;border:0;border-bottom:2px dotted #ffffff80;padding:0 1px;margin:0 2px;cursor:pointer}
+.podp button:hover{border-bottom-color:var(--gold)}
+.podp button:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.wyniki{max-width:960px}
+.licznik{margin:0 0 20px;color:var(--soft);font-weight:500}
+.typ{margin:0 0 34px}
+.typ h2{font-size:clamp(24px,3vw,32px);display:flex;align-items:baseline;gap:10px}
+.typ h2 small{font:600 15px Rubik,sans-serif;color:var(--soft)}
+.w{position:relative;display:block;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);padding:12px 16px;margin:0 0 10px;text-decoration:none;box-shadow:3px 3px 0 #0000000f}
+a.w:hover{border-color:var(--c)}
+a.w:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.w .meta{display:flex;flex-wrap:wrap;align-items:center;gap:4px 10px;font:700 13px Rubik,sans-serif;text-transform:uppercase;letter-spacing:.04em;color:var(--c);margin-bottom:4px}
+.w .meta img{width:22px;height:12px;object-fit:fill;border:1px solid var(--line)}
+.w .meta span{color:var(--soft);font-weight:600;text-transform:none;letter-spacing:0}
+.w h3{font:600 18px Rubik,sans-serif;margin:0 0 4px}
+.w p{margin:0;color:var(--ink)}
+.w .zdj{display:flex;gap:6px;margin-top:10px}
+.w .zdj img{width:96px;height:64px;object-fit:cover;border:1px solid var(--line);background:var(--line)}
+.w details summary{cursor:pointer;color:var(--soft);font-size:14px;margin-top:6px;width:max-content}
+.w details summary:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.w details[open] summary{display:none}
+.w details p{white-space:pre-line}
+.w:has(details[open])>p.skrot{display:none}
+mark{background:light-dark(#ffe08a,#7a5b00);color:inherit;padding:0 1px}
+.wiecej{min-height:44px;padding:8px 16px;font:600 15px Rubik,sans-serif;color:var(--ink);background:var(--card);border:2px solid var(--line);cursor:pointer}
+.wiecej:hover{border-color:var(--ink)}
+.wiecej:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.puste{color:var(--soft)}
+footer{background:#0f1a2e;color:#b7c3d8;font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between;align-items:center}
+footer strong{color:#fff;font:700 18px "Pixelify Sans",sans-serif}
+</style>
+<header class="hero band"><div class="wrap">
+  <h1>Szukaj</h1>
+  <p class="lede">Przeszukaj komunikaty z kroniki, miejscowości, firmy, władze, historię i konstytucje wszystkich państw. Polskie znaki nie są potrzebne: „zlocien” znajdzie Złocień.</p>
+  <form class="pole" role="search" id="formularz">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m15.5 15.5 5 5"/></svg>
+    <input type="search" id="q" name="q" placeholder="np. kolej, Rodzynkowo, Sokołowski…" aria-label="Czego szukasz?" autocomplete="off" spellcheck="false">
+  </form>
+  <div class="filtry" role="group" aria-label="Szukaj w państwach">
+    <button type="button" data-k="all" aria-pressed="true">Wszystkie</button>
+    <button type="button" data-k="L" aria-pressed="false"><img src="flagi/ligoria.png" alt="">Ligoria</button>
+    <button type="button" data-k="A" aria-pressed="false"><img src="flagi/autaria.png" alt="">Autaria</button>
+    <button type="button" data-k="B" aria-pressed="false"><img src="flagi/brld.png" alt="">BRLD</button>
+  </div>
+  <p class="podp" id="podpowiedzi">Spróbuj: <button type="button">kolej</button> <button type="button">granica</button> <button type="button">kebab</button> <button type="button">Rębecki</button> <button type="button">waluta</button></p>
+</div></header>
+<main class="band"><div class="wrap"><div class="wyniki">
+  <p class="licznik" id="licznik" aria-live="polite">Wczytuję dane…</p>
+  <div id="wyniki"></div>
+</div></div></main>
+<footer class="band" style="padding-block:28px"><div class="wrap">
+  <strong>creative6</strong>
+  <span>Wyszukiwarka przegląda te same dane co reszta strony, więc nowe komunikaty z Discorda są w niej od razu.</span>
+</div></footer>
+<script src="panstwa.js"></script>
+<script>
+{
+  const $ = id => document.getElementById(id);
+  const NAZWY = {L: "Ligoria", A: "Autaria", B: "BRLD", X: "Wspólne"};
+  const PLIK = {L: "ligoria", A: "autaria", B: "brld"};
+  const TYPY = [
+    ["kom", "Komunikaty"], ["miejsc", "Miejscowości"], ["firma", "Firmy"], ["wladze", "Władze"],
+    ["hist", "Historia"], ["dane", "Dane i symbole"], ["konst", "Konstytucje"], ["gal", "Galeria"]
+  ];
+  const NA_START = 6;      // tyle wyników w grupie widać od razu, resztę pod „Pokaż więcej”
+  const MIESIACE = ["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
+
+  // Małe litery bez polskich znaków, z zachowaniem długości (ł -> l itd.), żeby pozycje trafień
+  // w tekście uproszczonym pasowały do tekstu oryginalnego przy podświetlaniu.
+  const ZNAKI = {"ą":"a","ć":"c","ę":"e","ł":"l","ń":"n","ó":"o","ś":"s","ź":"z","ż":"z"};
+  const bezpieczneUprosc = s => Array.from(String(s), z => { const m = z.toLowerCase(); return m.length === 1 ? (ZNAKI[m] || m) : z; }).join("");
+
+  const data = s => { const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s || ""); return m ? `${+m[3]} ${MIESIACE[+m[2] - 1]} ${m[1]}` : ""; };
+
+  // Zamienia tekst na węzły z <mark> wokół trafień (bez innerHTML – tekst zostaje tekstem).
+  function podswietl(tekst, slowa) {
+    tekst = String(tekst ?? "");
+    if (!slowa.length) return [tekst];
+    const u = bezpieczneUprosc(tekst);
+    const zakresy = [];
+    for (const s of slowa) { let i = u.indexOf(s); while (i !== -1) { let b = i + s.length; while (b < u.length && /[\p{L}\p{N}]/u.test(u[b])) b++; zakresy.push([i, b]); i = u.indexOf(s, i + s.length); } }
+    if (!zakresy.length) return [tekst];
+    zakresy.sort((a, b) => a[0] - b[0]);
+    const wynik = []; let poz = 0;
+    for (const [a, b] of zakresy) {
+      if (b <= poz) continue;
+      const od = Math.max(a, poz);
+      if (od > poz) wynik.push(tekst.slice(poz, od));
+      wynik.push(el("mark", {}, tekst.slice(od, b)));
+      poz = b;
+    }
+    if (poz < tekst.length) wynik.push(tekst.slice(poz));
+    return wynik;
+  }
+
+  // Fragment długiego tekstu wokół pierwszego trafienia
+  function wycinek(tekst, slowa, dl = 220) {
+    tekst = String(tekst ?? "").replace(/\s+/g, " ").trim();
+    if (tekst.length <= dl) return tekst;
+    const u = bezpieczneUprosc(tekst);
+    let i = Math.min(...slowa.map(s => { const x = u.indexOf(s); return x === -1 ? Infinity : x; }));
+    if (!isFinite(i)) i = 0;
+    let od = Math.max(0, i - 60);
+    if (od > 0) { const sp = tekst.indexOf(" ", od); if (sp !== -1 && sp < i) od = sp + 1; }
+    let doo = Math.min(tekst.length, od + dl);
+    if (doo < tekst.length) { const sp = tekst.lastIndexOf(" ", doo); if (sp > od + 40) doo = sp; }
+    return (od > 0 ? "… " : "") + tekst.slice(od, doo) + (doo < tekst.length ? " …" : "");
+  }
+
+  // ---- budowanie indeksu ----
+  const indeks = [];
+  const dodaj = w => { w.szuk = bezpieczneUprosc([w.tytul, w.tekst, w.extra].filter(Boolean).join(" \n ")); w.szukTytul = bezpieczneUprosc(w.tytul || ""); indeks.push(w); };
+
+  function indeksujPanstwo(id, p) {
+    const k = p.k, link = sek => `panstwo.html?p=${id}#${sek}`;
+    for (const [pole, w] of Object.entries(p.dane || {})) if (w) dodaj({typ: "dane", k, tytul: pole, tekst: String(w), href: link("dane")});
+    for (const [pole, w] of Object.entries(p.symbole || {})) if (w) dodaj({typ: "dane", k, tytul: pole, tekst: String(w), href: link("symbole")});
+    for (const g of p.wladze || []) for (const [stan, kto] of Object.entries(g.osoby || {})) {
+      if (kto) dodaj({typ: "wladze", k, tytul: g.grupa ? `${stan}` : `${stan}: ${kto}`, tekst: g.grupa ? String(kto) : "", extra: g.grupa, pod: g.grupa, href: link("wladze")});
+    }
+    for (const m of p.miejscowosci || []) dodaj({typ: "miejsc", k, tytul: m.nazwa, tekst: [m.typ, m.ludnosc ? `${m.ludnosc} mieszkańców` : "", m.opis].filter(Boolean).join(" · "), href: link("miejscowosci")});
+    for (const f of p.firmy || []) dodaj({typ: "firma", k, tytul: f.nazwa, tekst: f.opis || "", href: link("firmy")});
+    for (const h of p.historia || []) dodaj({typ: "hist", k, tytul: h.data, tekst: h.tekst, href: link("historia")});
+    const kon = p.konstytucja || {};
+    if (kon.wstep) dodaj({typ: "konst", k, tytul: "Preambuła", tekst: kon.wstep, href: link("konstytucja")});
+    for (const r of kon.rozdzialy || []) for (const a of r.artykuly || []) {
+      const czesci = [a.tekst, ...(a.punkty || []).map((x, i) => `${i + 1}) ${typeof x === "string" ? x : JSON.stringify(x)}`)];
+      if (a.tabela && Array.isArray(a.tabela.wiersze)) czesci.push(...a.tabela.wiersze.map(w => [].concat(w).join(": ")));
+      dodaj({typ: "konst", k, tytul: `${a.nr} ${r.podtytul ? "(" + r.tytul + ": " + r.podtytul + ")" : ""}`.trim(), tekst: czesci.filter(Boolean).join("\n"), href: link("konstytucja")});
+    }
+  }
+
+  const gotowe = Promise.all([
+    ...PANSTWA.map(id => wczytajPanstwo(id).then(p => indeksujPanstwo(id, p)).catch(() => {})),
+    fetch("data/news.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
+      for (const n of d.items || []) dodaj({typ: "kom", k: n.k, tytul: n.title, tekst: n.text, data: n.date, zdj: n.images || [], href: null});
+    }).catch(() => {}),
+    fetch("data/galeria.json", {cache: "no-cache"}).then(r => r.json()).then(d => {
+      for (const g of d.items || []) if (g.caption) dodaj({typ: "gal", k: g.k, tytul: g.caption, tekst: "", data: g.date, zdj: g.images || [], href: `panstwo.html?p=${PLIK[g.k]}#galeria`});
+    }).catch(() => {})
+  ]);
+
+  // ---- szukanie ----
+  // Prosta odmiana: „granica” ma znaleźć też „granicy”, a „kolejowa” – „kolej”. Ucinamy typowe końcówki,
+  // jeśli zostają co najmniej 4 litery (już bez polskich znaków).
+  const KONCOWKI = ["owego","owych","owymi","owej","owa","owe","owy","owi","ami","ach","ego","emu","ich","imi","ymi","ych","iej","ow","om","ej","ia","ie","iu","a","e","i","o","u","y"];
+  const rdzen = s => { for (const k of KONCOWKI) if (s.endsWith(k) && s.length - k.length >= 4) return s.slice(0, -k.length); return s; };
+  let kraj = "all";
+  function szukaj(zapytanie) {
+    const slowa = [...new Set(bezpieczneUprosc(zapytanie).split(/[\s,.;:!?„”"'()]+/).filter(s => s.length >= 2).map(rdzen))];
+    if (!slowa.length) return {slowa, grupy: []};
+    const trafienia = [];
+    for (const w of indeks) {
+      if (kraj !== "all" && w.k !== kraj) continue;
+      if (!slowa.every(s => w.szuk.includes(s))) continue;
+      let pkt = 0;
+      for (const s of slowa) {
+        if (w.szukTytul.includes(s)) pkt += 10;
+        if (w.szukTytul.startsWith(s) || w.szukTytul.includes(" " + s)) pkt += 5;
+        pkt += Math.min(5, w.szuk.split(s).length - 1);
+      }
+      trafienia.push([pkt, w]);
+    }
+    const grupy = TYPY.map(([typ, nazwa]) => {
+      const lista = trafienia.filter(([, w]) => w.typ === typ)
+        .sort((a, b) => typ === "kom" || typ === "gal" ? (b[0] - a[0]) || String(b[1].data).localeCompare(String(a[1].data)) : b[0] - a[0])
+        .map(([, w]) => w);
+      return {typ, nazwa, lista};
+    }).filter(g => g.lista.length);
+    return {slowa, grupy};
+  }
+
+  function karta(w, slowa) {
+    const plik = PLIK[w.k];
+    const meta = el("div", {class: "meta"},
+      plik ? el("img", {src: `flagi/${plik}.png`, alt: ""}) : null, NAZWY[w.k] || "",
+      w.data ? el("span", {}, data(w.data)) : null, w.pod ? el("span", {}, w.pod) : null);
+    const krotki = wycinek(w.tekst, slowa);
+    const tresc = [el("h3", {}, podswietl(w.tytul, slowa))];
+    if (w.tekst) {
+      if (w.typ === "kom" && krotki !== String(w.tekst).replace(/\s+/g, " ").trim()) {
+        tresc.push(el("p", {class: "skrot"}, podswietl(krotki, slowa)),
+          el("details", {}, el("summary", {}, "Czytaj całość"), el("p", {}, podswietl(w.tekst, slowa))));
+      } else tresc.push(el("p", {}, podswietl(krotki, slowa)));
+    }
+    if (w.zdj && w.zdj.length) tresc.push(el("div", {class: "zdj"}, w.zdj.slice(0, 4).map(src =>
+      /^obrazy\/[\w.-]+$/.test(src) ? el("img", {src, alt: "", loading: "lazy", decoding: "async"}) : null)));
+    const styl = `--c:${kolor(w.k)}`;
+    return w.href ? el("a", {class: "w", href: w.href, style: styl}, meta, ...tresc) : el("article", {class: "w", style: styl}, meta, ...tresc);
+  }
+
+  function pokaz() {
+    const q = $("q").value.trim();
+    const adres = new URL(location.href);
+    q ? adres.searchParams.set("q", q) : adres.searchParams.delete("q");
+    kraj === "all" ? adres.searchParams.delete("k") : adres.searchParams.set("k", kraj);
+    history.replaceState(null, "", adres);
+    document.title = q ? `„${q}” · Szukaj · creative6` : "Szukaj · creative6";
+
+    const box = $("wyniki");
+    if (!q) { $("licznik").textContent = `Wpisz co najmniej 2 litery. W wyszukiwarce jest ${indeks.length} wpisów.`; box.replaceChildren(); return; }
+    const {slowa, grupy} = szukaj(q);
+    if (!slowa.length) { $("licznik").textContent = "Wpisz co najmniej 2 litery."; box.replaceChildren(); return; }
+    const ile = grupy.reduce((s, g) => s + g.lista.length, 0);
+    const odm = n => n === 1 ? "wynik" : (n % 10 >= 2 && n % 10 <= 4 && (n % 100 < 10 || n % 100 >= 20)) ? "wyniki" : "wyników";
+    $("licznik").textContent = ile ? `${ile} ${odm(ile)} dla „${q}”${kraj !== "all" ? " w: " + NAZWY[kraj] : ""}` : `Nic nie znaleziono dla „${q}”${kraj !== "all" ? " w: " + NAZWY[kraj] + ". Spróbuj we wszystkich państwach" : ". Spróbuj krótszego albo innego słowa"}.`;
+    box.replaceChildren(...grupy.map(g => {
+      const sek = el("section", {class: "typ"}, el("h2", {}, g.nazwa, el("small", {}, String(g.lista.length))));
+      const lista = el("div");
+      lista.append(...g.lista.slice(0, NA_START).map(w => karta(w, slowa)));
+      sek.append(lista);
+      if (g.lista.length > NA_START) {
+        const b = el("button", {type: "button", class: "wiecej"}, `Pokaż jeszcze ${g.lista.length - NA_START}`);
+        b.addEventListener("click", () => { lista.append(...g.lista.slice(NA_START).map(w => karta(w, slowa))); b.remove(); });
+        sek.append(b);
+      }
+      return sek;
+    }));
+  }
+
+  let czasomierz;
+  $("q").addEventListener("input", () => { clearTimeout(czasomierz); czasomierz = setTimeout(pokaz, 150); });
+  $("formularz").addEventListener("submit", e => { e.preventDefault(); clearTimeout(czasomierz); pokaz(); $("q").blur(); });
+  for (const b of document.querySelectorAll(".filtry button")) b.addEventListener("click", () => {
+    kraj = b.dataset.k;
+    for (const x of document.querySelectorAll(".filtry button")) x.setAttribute("aria-pressed", String(x === b));
+    pokaz();
+  });
+  for (const b of document.querySelectorAll("#podpowiedzi button")) b.addEventListener("click", () => { $("q").value = b.textContent; pokaz(); $("q").focus(); });
+
+  const start = new URLSearchParams(location.search);
+  if (start.get("q")) $("q").value = start.get("q");
+  if (["L", "A", "B"].includes(start.get("k"))) document.querySelector(`.filtry button[data-k="${start.get("k")}"]`).click();
+  gotowe.then(() => { pokaz(); if (!$("q").value) $("q").focus(); });
+}
+</script>
+</body>
+</html>
