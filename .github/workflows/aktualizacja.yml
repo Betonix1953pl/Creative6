@@ -14,6 +14,11 @@ on:
         required: false
         type: boolean
         default: false
+      mapa_teraz:
+        description: "Odśwież mapę świata od razu (gdy serwer jest włączony)"
+        required: false
+        type: boolean
+        default: false
       budzik:
         description: "Wywołanie z zewnętrznego budzika cron-job.org (nie zaznaczaj ręcznie)"
         required: false
@@ -53,6 +58,11 @@ jobs:
           pip install --quiet requests pillow
           python scripts/pobierz_komunikaty.py
 
+      - name: Odśwież mapę świata z mapy na żywo
+        env:
+          MAPA_TERAZ: ${{ github.event.inputs.mapa_teraz }}
+        run: python scripts/mapa.py
+
       - name: Zapisz zmiany w repozytorium
         id: zapis
         run: |
@@ -66,6 +76,15 @@ jobs:
             git commit -m "Nowe komunikaty z Discorda"
             git push
             echo "zmiany=tak" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Dołącz najnowszą mapę do strony
+        run: |
+          if git fetch --depth 1 origin +mapa:refs/remotes/origin/mapa 2>/dev/null; then
+            git show origin/mapa:mapa.jpg > mapa.jpg
+            git show origin/mapa:mapa-mala.jpg > mapa-mala.jpg
+          else
+            cp mapa.jpg mapa-mala.jpg
           fi
 
       - uses: actions/configure-pages@v5
