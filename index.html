@@ -128,12 +128,12 @@ nav .links a:focus-visible{background:#ffffff1f;outline:3px solid var(--gold);ou
 @media(max-width:820px){.world .wrap{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="band world" id="mapa"><div class="wrap">
-  <a href="mapa.jpg" target="_blank" rel="noopener" title="Otwórz mapę w pełnym rozmiarze"><img src="mapa.jpg" alt="Cały odkryty świat serwera creative6 na mapie squaremap" width="2400" height="2165" loading="lazy" decoding="async"></a>
+  <a href="mapa.jpg" target="_blank" rel="noopener" title="Otwórz mapę w pełnym rozmiarze"><img src="mapa-mala.jpg" onerror="this.onerror=null;this.src='mapa.jpg'" alt="Cały odkryty świat serwera creative6 na mapie squaremap" width="2400" height="2165" loading="lazy" decoding="async"></a>
   <div>
     <h2>Mapa świata</h2>
-    <p class="stan">Stan na grudzień 2026</p>
+    <p class="stan" id="mapa-stan">Stan na grudzień 2026</p>
     <p>Cały odkryty świat creative6: duży ląd z zatokami i rzekami. Państwa i miasta leżą w jego centrum, wokół wielkiej zatoki.</p>
-    <p>Mapa na żywo pokazuje każdy blok, aktualnych graczy i współrzędne.</p>
+    <p>Obraz odświeża się sam z mapy na żywo, gdy serwer jest włączony, więc pokazuje świat z ostatniego razu, gdy ktoś grał. Mapa na żywo pokazuje każdy blok, aktualnych graczy i współrzędne.</p>
     <a class="btn" href="https://creative6rl.aternos.me/">Otwórz mapę na żywo</a>
   </div>
 </div></section>
@@ -237,6 +237,15 @@ footer strong{color:#fff;font:700 18px "Pixelify Sans",sans-serif}
   <span>Strona fanowska serwera. Treści o każdym państwie pochodzą od jego władz; kronika aktualizuje się z Discorda.</span>
 </div></footer>
 
+<script>
+// „Stan na …” z data/mapa.json (zapisuje go bot po każdym odczytaniu mapy na żywo)
+fetch("data/mapa.json", {cache: "no-cache"}).then(r => r.ok ? r.json() : null).then(s => {
+  const m = s && /^(\d{4})-(\d{2})-(\d{2}) (\d{2}:\d{2})$/.exec(s.stan_na || "");
+  if (!m) return;
+  const M = ["stycznia","lutego","marca","kwietnia","maja","czerwca","lipca","sierpnia","września","października","listopada","grudnia"];
+  document.getElementById("mapa-stan").textContent = `Stan na ${+m[3]} ${M[+m[2] - 1]} ${m[1]}, ${m[4]}`;
+}).catch(() => {});
+</script>
 <script src="panstwa.js"></script>
 <script>
 {
